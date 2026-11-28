@@ -87,16 +87,17 @@ header{position:sticky;top:0;z-index:50;background:rgba(36,65,47,.95);backdrop-f
 
 /* Transformaciones */
 .trans-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
-.comparador{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:3/5;border-radius:26px;overflow:hidden;background:#111;box-shadow:0 40px 70px -40px rgba(42,26,20,.7);user-select:none;touch-action:pan-y}
-.comparador .capa{position:absolute;inset:0;background-repeat:no-repeat;background-size:200% auto}
-.comparador .despues{background-position:100% 50%}
-.comparador .antes{background-position:0% 50%;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
-.comparador .barra{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:var(--crema);transform:translateX(-50%);pointer-events:none}
-.comparador .barra::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--crema);color:var(--terracota);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
-.comparador .et{position:absolute;top:16px;font:500 12px var(--texto);letter-spacing:.2em;text-transform:uppercase;background:rgba(42,26,20,.75);color:var(--crema);padding:6px 12px;border-radius:999px;pointer-events:none}
-.comparador .et.a{left:16px}
-.comparador .et.d{right:16px;background:var(--terracota)}
-.comparador input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+/* Antes y después lado a lado: cada foto original trae el antes a la izquierda y el después a la derecha */
+.par{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:0 auto;position:relative}
+.cara{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;max-width:100%;background:#111 no-repeat;background-size:200% auto;box-shadow:0 30px 60px -36px rgba(42,26,20,.7);transition:opacity .35s}
+.cara.antes{background-position:0% 55%}
+.cara.despues{background-position:100% 55%;box-shadow:0 0 0 3px var(--terracota),0 30px 60px -30px rgba(200,96,47,.6)}
+.cara .et{position:absolute;left:12px;bottom:12px;font:500 12px var(--texto);letter-spacing:.2em;text-transform:uppercase;background:rgba(42,26,20,.78);color:var(--crema);padding:6px 12px;border-radius:999px}
+.cara.despues .et{background:var(--terracota)}
+.flecha{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:50px;height:50px;border-radius:50%;background:var(--crema);color:var(--terracota);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.3);z-index:1}
+.par.cambiando .cara{opacity:.2}
+.navpar{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:18px;font-size:14.5px;color:var(--suave)}
+.navpar button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--terracota);background:var(--blanco);color:var(--terracota);cursor:pointer;font-size:18px}
 .miniaturas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:26px}
 .miniaturas button{aspect-ratio:1;border-radius:14px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background-size:200% auto;background-position:100% 50%;transition:border-color .2s,transform .2s}
 .miniaturas button:hover{transform:translateY(-2px)}
@@ -238,19 +239,18 @@ footer .frase{font:italic 300 22px var(--serif);color:var(--dorado);margin-botto
     <div class="wrap trans-grid">
       <div>
         <span class="eyebrow">Transformaciones</span>
-        <h2>Deslizá y mirá el <em>cambio</em></h2>
-        <p class="lead" style="margin-top:14px">Cada clienta llega con una historia y se va con otra. Arrastrá la barra para ver el antes y el después.</p>
+        <h2>Mirá el <em>cambio</em></h2>
+        <p class="lead" style="margin-top:14px">Cada clienta llega con una historia y se va con otra. Así entraron y así se fueron.</p>
         <div class="miniaturas" id="miniaturas" role="group" aria-label="Elegí una transformación"></div>
-        <p class="tip">👆 Tocá una foto para verla en grande</p>
+        <p class="tip">👆 Tocá una foto o usá las flechas para ver cada transformación</p>
       </div>
       <div>
-        <div class="comparador" id="comparador">
-          <div class="capa despues" id="c-despues" role="img" aria-label="Después de la transformación"></div>
-          <div class="capa antes" id="c-antes" role="img" aria-label="Antes de la transformación"></div>
-          <span class="barra" aria-hidden="true"></span>
-          <span class="et a">Antes</span><span class="et d">Después</span>
-          <input type="range" min="0" max="100" value="50" id="deslizador" aria-label="Deslizá para comparar antes y después">
+        <div class="par" id="par" aria-live="polite">
+          <div class="cara antes" id="c-antes" role="img" aria-label="Antes de la transformación"><span class="et">Antes</span></div>
+          <span class="flecha" aria-hidden="true">→</span>
+          <div class="cara despues" id="c-despues" role="img" aria-label="Después de la transformación"><span class="et">Después</span></div>
         </div>
+        <div class="navpar"><button type="button" id="prev" aria-label="Transformación anterior">←</button><span id="contador">1 de 10</span><button type="button" id="next" aria-label="Transformación siguiente">→</button></div>
       </div>
     </div>
   </section>
@@ -362,20 +362,28 @@ footer .frase{font:italic 300 22px var(--serif);color:var(--dorado);margin-botto
   document.addEventListener("keydown",function(e){if(e.key==="Escape")cerrarMenu()});
 
   /* Antes y después: cada foto tiene el antes a la izquierda y el después a la derecha */
-  var comp=$("#comparador"),des=$("#deslizador"),mini=$("#miniaturas");
-  function mostrar(id){
+  var par=$("#par"),mini=$("#miniaturas"),actualI=0;
+  function mostrar(i){
+    actualI=(i+FOTOS.length)%FOTOS.length;var id=FOTOS[actualI];
     var url="url(img/"+id+".jpg)";
-    $("#c-antes").style.backgroundImage=url;$("#c-despues").style.backgroundImage=url;
+    par.classList.add("cambiando");
+    setTimeout(function(){$("#c-antes").style.backgroundImage=url;$("#c-despues").style.backgroundImage=url;par.classList.remove("cambiando")},150);
     $$("button",mini).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-f")===id?"true":"false")});
-    des.value=50;comp.style.setProperty("--p","50%");
+    $("#contador").textContent=(actualI+1)+" de "+FOTOS.length;
   }
   FOTOS.forEach(function(id,i){
     var b=document.createElement("button");b.type="button";b.setAttribute("data-f",id);
     b.setAttribute("aria-label","Transformación "+(i+1));b.style.backgroundImage="url(img/"+id+".jpg)";
-    b.addEventListener("click",function(){mostrar(id)});mini.appendChild(b);
+    b.addEventListener("click",function(){mostrar(i)});mini.appendChild(b);
   });
-  des.addEventListener("input",function(){comp.style.setProperty("--p",des.value+"%")});
-  mostrar(FOTOS[0]);
+  $("#prev").addEventListener("click",function(){mostrar(actualI-1)});
+  $("#next").addEventListener("click",function(){mostrar(actualI+1)});
+  /* En el celu también se puede deslizar con el dedo para pasar de transformación */
+  var x0=null;
+  par.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+  par.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)mostrar(actualI+(dx<0?1:-1));x0=null});
+  $("#c-antes").style.backgroundImage=$("#c-despues").style.backgroundImage="url(img/"+FOTOS[0]+".jpg)";
+  mostrar(0);
 
   /* Pedido de turno */
   var paso=1,serv=null,sig=$("#siguiente"),atras=$("#atras"),err=$("#error");
