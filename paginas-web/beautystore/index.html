@@ -448,7 +448,7 @@ footer p{font-size:14px}
   var WHATSAPP="";
   // PLANILLA DE PRODUCTOS: link de Google Sheets "Publicar en la web" en formato CSV.
   // Vacío (o si la planilla no carga) = se ven los productos de muestra que están escritos en la página.
-  var PLANILLA="";
+  var PLANILLA="https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv";
   // Mayorista: desde cuántas unidades en total y cuánto % menos (a confirmar con Juli y Ro).
   var MAYOR_MIN=60, MAYOR_DESC=20;
   var HORARIO={0:null,1:[[9,14],[16,20]],2:[[9,14],[16,20]],3:[[9,14],[16,20]],4:[[9,14],[16,20]],5:[[9,14],[16,20]],6:[[9,14],[16,20]]};
@@ -492,7 +492,7 @@ footer p{font-size:14px}
   $$("[data-filtro]").forEach(function(a){a.addEventListener("click",function(){filtrar(a.getAttribute("data-filtro"))})});
 
   /* Catálogo: nombre -> precios. Arranca con los productos de muestra; la planilla lo reemplaza */
-  var CAT={};
+  var CAT={},conPlanilla=false;
   function slug(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
   function num(s){s=String(s||"").replace(/[^\d,.]/g,"");if(!s)return null;s=s.replace(/\./g,"").replace(",",".");var n=parseFloat(s);return isNaN(n)||n<=0?null:n}
   function plata(n){return "$ "+Math.round(n).toLocaleString("es-AR")}
@@ -548,7 +548,7 @@ footer p{font-size:14px}
         lista.push({nombre:nombre,marca:col(fila,"marca"),desc:col(fila,"descripcion"),precio:num(col(fila,"precio")),mayor:num(col(fila,"precio-mayorista")),cats:cs.map(slug),foto:foto(col(fila,"foto")),agotado:m==="agotado"});
       });
       if(!lista.length)return;
-      CAT={};pedido={};
+      CAT={};pedido={};conPlanilla=true;
       var cont=$("#prods");cont.innerHTML="";
       lista.forEach(function(p){if(!p.agotado)CAT[p.nombre]={precio:p.precio,mayor:p.mayor};cont.appendChild(tarjeta(p))});
       var fil=$("#filtros");fil.innerHTML='<button type="button" data-f="todos" aria-pressed="true">Todos</button>';
@@ -577,7 +577,7 @@ footer p{font-size:14px}
       tot.innerHTML="";
       if(cu.suma){var t=document.createElement("div");t.innerHTML="Total: <b></b>";t.querySelector("b").textContent=plata(cu.suma)+(cu.falta?" + a consultar":"");tot.appendChild(t)}
       var m=document.createElement("span");m.className="may"+(cu.may?" on":"");
-      m.textContent=cu.may?"✓ Precio mayorista aplicado ("+MAYOR_DESC+"% menos)":"Desde "+MAYOR_MIN+" productos, precio mayorista: "+MAYOR_DESC+"% menos. Te faltan "+(MAYOR_MIN-n)+".";
+      m.textContent=cu.may?"✓ Precio mayorista aplicado":"Desde "+MAYOR_MIN+" productos, precio mayorista: "+MAYOR_DESC+"% menos. Te faltan "+(MAYOR_MIN-n)+".";
       tot.appendChild(m);
     }
     var ul=$("#items");ul.innerHTML="";
@@ -628,8 +628,8 @@ footer p{font-size:14px}
     $("#resultado").hidden=false;$("#r-add").textContent="Agregar al pedido";
   });
   // La ampolla del test se busca en el catálogo (así toma el precio de la planilla)
-  function buscarAmpolla(clave,nombre){var ks=Object.keys(CAT);for(var i=0;i<ks.length;i++){var s=slug(ks[i]);if(s.indexOf(clave)>-1&&(s.indexOf("ampolla")>-1||clave==="complejo"))return ks[i]}return nombre}
-  $("#r-add").addEventListener("click",function(){if(actual){agregar(buscarAmpolla(actual.k,actual.n));this.textContent="✓ Agregada"}});
+  function buscarAmpolla(clave,nombre){var ks=Object.keys(CAT);for(var i=0;i<ks.length;i++){var s=slug(ks[i]);if(s.indexOf(clave)>-1&&(s.indexOf("ampolla")>-1||clave==="complejo"))return ks[i]}return conPlanilla?null:nombre}
+  $("#r-add").addEventListener("click",function(){if(!actual)return;var a=buscarAmpolla(actual.k,actual.n);if(!a){this.textContent="No disponible por ahora";return}agregar(a);this.textContent="✓ Agregada"});
   cargarPlanilla();
 })();
 </script>

@@ -26,7 +26,7 @@ Paso a paso completo (para vos y para ellas): [BeautyStore-planilla-instruccione
 
 **Qué decir sobre el mantenimiento:** con la planilla no lo necesitan para productos y precios. Los $15.000/mes quedan para cambios de diseño, promos o secciones nuevas.
 
-> Probado el 2026-11-28 con una planilla de prueba en la compu: precios, total, "Sin stock", productos ocultos, foto rota y mayorista. **Falta probarlo con la planilla real de Google** (se hace cuando la crees y me pases el link). Hasta entonces, mostralo como "así va a funcionar".
+> Probado el 2026-11-28 con una planilla de prueba en la compu: precios, total, "Sin stock", productos ocultos, foto rota y mayorista. **Conectado y probado el 2026-11-28 con una planilla de muestra de Google** (precios de ejemplo): https://docs.google.com/spreadsheets/d/10MseOZEuF3_Z0rM1faZr2pPPbw1AUMR8x_cn3vJsMGY/edit · Falta probar las fotos de Drive. La página sigue solo en la compu.
 
 ### ⚠️ "¿Qué es el 1.er año incluido?"
 Es **solo para el plan con dominio** ($190.000):

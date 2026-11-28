@@ -48,7 +48,7 @@ Una fila = un producto. Las columnas:
 Si la foto no carga (por ejemplo, porque no está compartida), en su lugar aparece el logo de Beauty Store. Mejor fotos **cuadradas con fondo blanco**.
 
 ### ¿Cuánto tarda en verse?
-Google actualiza el link publicado cada **5 minutos más o menos** *(sin confirmar con la planilla real)*. Si no ven el cambio, esperen un rato y recarguen la página.
+En las pruebas del 2026-11-28 apareció a los 47 segundos, volvió a verse el precio viejo unos 2 minutos, y desde los 4 a 5 minutos quedó fijo el nuevo. Contar **unos 5 minutos** (una sola medición). Si no ven el cambio, esperen un rato y recarguen la página.
 
 ---
 
