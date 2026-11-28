@@ -8,7 +8,7 @@
 - **Hosting:** el lugar de internet donde se guarda la página (Netlify).
 
 ## Antes de salir
-- [ ] Probar la página en casa con doble clic: se ven los precios
+- [ ] Probar en casa BeautyStore-demo-sin-internet.html (doble clic): se ven los precios. NO abrir index.html con doble clic. Con internet y planilla: ABRIR-BeautyStore.bat
 - [ ] Notebook cargada y cargador
 - [ ] Datos en el celu para compartir internet
 - [ ] Planilla y página abiertas en dos pestañas
