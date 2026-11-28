@@ -27,7 +27,7 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 ## Skala (@skala_bienestar)
 
 - Medicina estética integral, hombre y mujer. Sedes: La Plata centro (Diagonal 73 n.º 1479 según AgendaPro) y Sicardi. HIFU 7D, ThermoBike, depilación definitiva IHR-SHR, bótox, hialurónico, plasma, masajes, limpieza facial, gift cards, promos. 1.633 seguidores (2026-11-28). Sin ningún link en la bio (ni web ni WhatsApp).
-- 2026-11-28: propuesta armada con sus fotos (`Skala-propuesta.html`): "¿Qué zona querés tratar?", promos, masajes, gift cards, elegir sede al pedir turno. Sin enviar todavía. Las promos tienen precios de posteos viejos: se muestran como imagen y con "consultá vigencia".
+- 2026-11-28: propuesta armada con sus fotos (`Skala-propuesta.html`): "¿Qué zona querés tratar?", promos, masajes, gift cards, elegir sede al pedir turno. Enviada el 2026-11-28. **Respuesta (Julia, 2026-11-28): "por el momento no vamos a avanzar con servicios de diseño web".** Cerrado por ahora; volver a ofrecer en unos meses. Las promos tienen precios de posteos viejos: se muestran como imagen y con "consultá vigencia".
 
 ## Interesada de la encuesta (historia del 2026-11-27)
 
