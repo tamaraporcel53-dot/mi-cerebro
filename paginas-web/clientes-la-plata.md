@@ -24,6 +24,11 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## Mumy Studio (@spamumytalooks) — dueña: María Martínez (@mumytalooks, 524 mil seguidores)
+
+- Spa capilar y transformaciones ("Cambio de ADN"). Salón privado en Lanús Oeste centro (no es La Plata). 75,1 mil seguidores el spa (2026-11-28). Turnos únicamente por mensaje directo. Sin web. Estilo del salón: paredes terracota, hojas verdes, velas. Frases de su bio: "La transformación empieza en el alma", "Dios transforma".
+- 2026-11-28: propuesta armada con 10 antes y después reales (`Mumy-propuesta.html`): deslizador antes/después, servicios, el salón, y un pedido de turno en 3 pasos que arma el mensaje y abre su mensaje directo de Instagram. Sin enviar todavía.
+
 ## Éclat Estética (@eclat.estetica)
 
 - Centro de estética, Calle 34 esq. 14, La Plata (única sucursal). Lun a sáb 8:30–20:30. 9.200 seguidores (2026-11-28). Faciales, masajes, drenaje linfático, Experiencia Dúo Relax, combos (Esplendor), manos y pies, podología, cejas y pestañas, bronceado, depilación, corporales. Hashtag #CasaÉclat. Sin web: el linktree solo tiene WhatsApp (54 221 428-3739), ubicación/reseñas de Google e Instagram.

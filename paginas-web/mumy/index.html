@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumy Studio · El paraíso de la mujer · Propuesta de diseño</title>
+<meta name="description" content="Mumy Studio, el paraíso de la mujer. Spa capilar y transformaciones únicas en un salón privado en Lanús Oeste. Mirá los antes y después y pedí tu turno.">
+<meta name="theme-color" content="#24412F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: el "paraíso" del salón — verde selva, terracota de sus paredes y luz de vela; las transformaciones son el corazón de la página */
+:root{
+  --selva:#24412F;
+  --selva-hondo:#172B1F;
+  --terracota:#C8602F;
+  --terracota-claro:#F3D6C2;
+  --crema:#FBF3EA;
+  --dorado:#C9A24D;
+  --tinta:#2A1A14;
+  --suave:#6E5B50;
+  --blanco:#FFFFFF;
+  --linea:#EADBCB;
+  --error:#A3243B;
+  --serif:"Fraunces", Georgia, serif;
+  --texto:"Outfit", "Segoe UI", system-ui, sans-serif;
+  --max:1180px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--crema);color:var(--tinta);font:300 17px/1.65 var(--texto);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--terracota);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(20px,5vw);padding-right:max(20px,5vw)}
+@media (min-width:1300px){.wrap{padding-left:40px;padding-right:40px}}
+section{padding-block:clamp(70px,9vw,120px);position:relative}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(38px,5vw,62px)}
+h1 em,h2 em{font-style:italic;font-weight:300;color:var(--terracota)}
+.eyebrow{display:inline-block;font:500 12.5px var(--texto);letter-spacing:.3em;text-transform:uppercase;color:var(--terracota);margin-bottom:14px}
+.lead{color:var(--suave);font-size:18px;max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:500 15px var(--texto);letter-spacing:.04em;text-decoration:none;border:1.5px solid currentColor;cursor:pointer;transition:background .25s,color .25s,transform .2s;background:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-terracota{background:var(--terracota);border-color:var(--terracota);color:var(--blanco)}
+.btn-terracota:hover{background:#A94C22;border-color:#A94C22}
+.btn-crema{background:var(--crema);border-color:var(--crema);color:var(--selva)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:14px}
+.hoja{position:absolute;pointer-events:none}
+
+.propuesta{background:var(--selva-hondo);color:#CFE0D2;font-size:13px;text-align:center;padding:8px 16px}
+.propuesta b{color:var(--blanco);font-weight:500}
+
+header{position:sticky;top:0;z-index:50;background:rgba(36,65,47,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--crema)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:50px;height:50px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--dorado)}
+.logo b{display:block;font:italic 500 26px/1 var(--serif)}
+.logo small{display:block;font:400 10.5px var(--texto);letter-spacing:.3em;text-transform:uppercase;color:var(--dorado);margin-top:4px}
+.menu{display:flex;align-items:center;gap:28px;list-style:none}
+.menu a:not(.btn){text-decoration:none;font-size:15px;padding:6px 0;border-bottom:1.5px solid transparent}
+.menu a:not(.btn):hover,.menu a.activo{border-color:var(--dorado)}
+.burger{display:none;width:46px;height:46px;border:0;background:none;cursor:pointer}
+.burger span{display:block;width:24px;height:1.5px;background:var(--crema);margin:6px auto;transition:transform .3s,opacity .3s}
+
+/* Hero */
+.hero{background:var(--selva);color:var(--crema);overflow:hidden;padding-block:clamp(56px,7vw,100px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center;position:relative;z-index:1}
+.hero .frase{display:block;font:italic 300 20px var(--serif);color:var(--dorado);margin-bottom:16px}
+.hero h1{font-size:clamp(46px,6.6vw,88px);margin-bottom:22px}
+.hero h1 em{color:var(--terracota-claro)}
+.hero p{font-size:18.5px;color:#D6E2D8;max-width:42ch;margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-cta .btn-linea{color:var(--crema)}
+.cifras{display:flex;flex-wrap:wrap;gap:16px 40px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(251,243,234,.2)}
+.cifras b{display:block;font:300 36px/1 var(--serif);color:var(--terracota-claro)}
+.cifras span{font-size:14px;color:#B9CCBD}
+.ventana{position:relative;max-width:470px;width:100%;margin:0 auto}
+.ventana .arco{border-radius:999px 999px 30px 30px;overflow:hidden;aspect-ratio:9/14;border:1px solid rgba(201,162,77,.6);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.ventana .arco img{width:100%;height:100%;object-fit:cover}
+.ventana .chip{position:absolute;left:-6%;bottom:12%;background:var(--crema);color:var(--tinta);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);font-size:14px;line-height:1.3;max-width:220px}
+.ventana .chip b{display:block;font:italic 500 22px var(--serif);color:var(--terracota)}
+
+/* Transformaciones */
+.trans-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.comparador{position:relative;width:100%;max-width:440px;margin:0 auto;aspect-ratio:3/5;border-radius:26px;overflow:hidden;background:#111;box-shadow:0 40px 70px -40px rgba(42,26,20,.7);user-select:none;touch-action:pan-y}
+.comparador .capa{position:absolute;inset:0;background-repeat:no-repeat;background-size:200% auto}
+.comparador .despues{background-position:100% 50%}
+.comparador .antes{background-position:0% 50%;clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.comparador .barra{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:var(--crema);transform:translateX(-50%);pointer-events:none}
+.comparador .barra::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:var(--crema);color:var(--terracota);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.comparador .et{position:absolute;top:16px;font:500 12px var(--texto);letter-spacing:.2em;text-transform:uppercase;background:rgba(42,26,20,.75);color:var(--crema);padding:6px 12px;border-radius:999px;pointer-events:none}
+.comparador .et.a{left:16px}
+.comparador .et.d{right:16px;background:var(--terracota)}
+.comparador input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.miniaturas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:26px}
+.miniaturas button{aspect-ratio:1;border-radius:14px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background-size:200% auto;background-position:100% 50%;transition:border-color .2s,transform .2s}
+.miniaturas button:hover{transform:translateY(-2px)}
+.miniaturas button[aria-pressed="true"]{border-color:var(--terracota)}
+.tip{display:flex;gap:10px;align-items:center;font-size:14.5px;color:var(--suave);margin-top:16px}
+
+/* Servicios */
+.servicios{background:var(--blanco)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 60px;flex-wrap:wrap;margin-bottom:46px}
+.servs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.serv{border-radius:26px;overflow:hidden;background:var(--crema);display:flex;flex-direction:column}
+.serv figure{aspect-ratio:4/3;overflow:hidden;background-size:200% auto;background-position:100% 30%}
+.serv figure img{width:100%;height:100%;object-fit:cover}
+.serv .info{padding:24px;display:flex;flex-direction:column;flex:1}
+.serv h3{font-size:30px;margin-bottom:8px}
+.serv h3 em{font-style:italic;color:var(--terracota)}
+.serv p{color:var(--suave);font-size:15.5px;margin-bottom:18px;flex:1}
+
+/* Paraíso */
+.paraiso{background:var(--selva);color:var(--crema);overflow:hidden}
+.paraiso .lead{color:#D6E2D8}
+.paraiso h2 em{color:var(--terracota-claro)}
+.paraiso-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.duo div{border-radius:24px;overflow:hidden;aspect-ratio:9/14}
+.duo div:nth-child(2){margin-top:50px}
+.duo img{width:100%;height:100%;object-fit:cover}
+.rasgos{list-style:none;display:grid;gap:16px;margin:26px 0 30px}
+.rasgos li{display:flex;gap:14px;align-items:flex-start}
+.rasgos i{font-style:normal;font-size:22px;line-height:1.3}
+.rasgos b{display:block;font-weight:500}
+.rasgos span{color:#B9CCBD;font-size:15.5px}
+
+/* Turno */
+.turno-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.porque{margin-top:26px;border-left:3px solid var(--terracota);padding:4px 0 4px 18px;color:var(--suave);font-size:15.5px}
+.form{background:var(--blanco);border-radius:30px;padding:clamp(22px,4vw,38px);box-shadow:0 40px 70px -50px rgba(42,26,20,.6)}
+.pasos{display:flex;gap:10px;margin-bottom:24px;list-style:none}
+.pasos li{flex:1;font:500 12px var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--suave);padding-top:10px;border-top:3px solid var(--linea)}
+.pasos li.on{color:var(--tinta);border-color:var(--terracota)}
+.paso{display:none}
+.paso.on{display:block}
+.paso h3{font-size:28px;margin-bottom:18px}
+.opciones{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opciones button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:2px;border:1.5px solid var(--linea);border-radius:16px;padding:14px 16px;background:var(--blanco);cursor:pointer;font-weight:500;font-size:15.5px}
+.opciones button small{font-weight:300;font-size:13px;color:var(--suave)}
+.opciones button[aria-pressed="true"]{border-color:var(--terracota);background:var(--crema)}
+.campo{margin-bottom:16px}
+.campo label{display:block;font-weight:500;font-size:14.5px;margin-bottom:8px}
+.campo input,.campo textarea{width:100%;height:50px;padding:0 14px;border:1.5px solid var(--linea);border-radius:14px;font:16px var(--texto);color:var(--tinta);background:var(--blanco)}
+.campo textarea{height:90px;padding:10px 14px;resize:vertical}
+.campo input:focus,.campo textarea:focus{border-color:var(--terracota);outline:none}
+.acciones{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.error{color:var(--error);font-size:14.5px;min-height:22px;margin-top:10px;font-weight:500}
+.listo{text-align:center}
+.listo p{color:var(--suave);margin:8px auto 0;max-width:40ch}
+.listo pre{white-space:pre-wrap;text-align:left;background:var(--crema);border-radius:16px;padding:16px;margin:18px 0;font:15px/1.5 var(--texto)}
+.listo .acc{display:grid;gap:10px}
+.copiado{font-size:14px;color:var(--selva);min-height:20px;margin-top:8px}
+
+footer{background:var(--selva-hondo);color:#B9CCBD;padding-block:56px 34px;text-align:center}
+footer .logo{justify-content:center;color:var(--crema);margin-bottom:14px}
+footer p{font-size:14.5px}
+footer .frase{font:italic 300 22px var(--serif);color:var(--dorado);margin-bottom:12px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:1000px){.servs{grid-template-columns:1fr 1fr}}
+@media (max-width:880px){
+  .burger{display:block}
+  .menu{position:absolute;top:80px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--selva);padding:8px max(20px,5vw) 24px;transform:translateY(-10px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .menu.open{opacity:1;transform:none;pointer-events:auto}
+  .menu li a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid rgba(251,243,234,.15)}
+  .menu li:last-child{margin-top:16px}
+  .menu .btn{width:100%}
+  .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .hero-grid,.trans-grid,.paraiso-grid,.turno-grid{grid-template-columns:1fr}
+  .ventana{max-width:360px}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .servs{grid-template-columns:1fr}
+  .opciones{grid-template-columns:1fr}
+  .miniaturas{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  .ventana .chip{left:0}
+  .logo b{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hoja" viewBox="0 0 100 100"><path d="M50 95C20 80 8 50 20 20 40 30 60 30 80 20c12 30 0 60-30 75Z" fill="currentColor"/><path d="M50 92V28" stroke="rgba(0,0,0,.2)" stroke-width="2" fill="none"/></symbol>
+</svg>
+
+<div class="propuesta"><b>Propuesta de diseño</b> para Mumy Studio · Con fotos de su Instagram · Precios y textos se ajustan con ustedes</div>
+
+<header id="header">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="logo" aria-label="Mumy Studio, ir al inicio"><img src="img/perfil.jpg" alt=""><span><b>Mumy Studio</b><small>El paraíso de la mujer</small></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#transformaciones">Transformaciones</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#paraiso">El salón</a></li>
+      <li><a href="#turno" class="btn btn-terracota btn-sm">Pedir turno</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <svg class="hoja" style="width:160px;height:160px;right:4%;top:-30px;color:#2F5A3F;transform:rotate(200deg)" aria-hidden="true"><use href="#hoja"/></svg>
+    <svg class="hoja" style="width:120px;height:120px;left:-30px;bottom:30px;color:#2F5A3F;transform:rotate(40deg)" aria-hidden="true"><use href="#hoja"/></svg>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="frase">La transformación empieza en el alma ✨</span>
+        <h1>El paraíso <em>de la mujer</em></h1>
+        <p>Spa capilar y transformaciones únicas en un salón privado de Lanús Oeste. Entrás de una forma y salís siendo vos, en tu mejor versión.</p>
+        <div class="hero-cta">
+          <a href="#transformaciones" class="btn btn-terracota">Ver transformaciones</a>
+          <a href="#turno" class="btn btn-linea">Pedir turno</a>
+        </div>
+        <div class="cifras">
+          <div><b>524 mil</b><span>siguen a Mumy</span></div>
+          <div><b>75 mil</b><span>siguen el spa</span></div>
+          <div><b>Salón privado</b><span>Lanús Oeste centro</span></div>
+        </div>
+      </div>
+      <div class="ventana">
+        <div class="arco"><img src="img/v07.jpg" alt="Spa capilar con paredes terracota, hojas verdes y velas"></div>
+        <div class="chip"><b>Spa capilar</b>Un ritual para tu pelo, rodeada de verde y velas</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transformaciones">
+    <div class="wrap trans-grid">
+      <div>
+        <span class="eyebrow">Transformaciones</span>
+        <h2>Deslizá y mirá el <em>cambio</em></h2>
+        <p class="lead" style="margin-top:14px">Cada clienta llega con una historia y se va con otra. Arrastrá la barra para ver el antes y el después.</p>
+        <div class="miniaturas" id="miniaturas" role="group" aria-label="Elegí una transformación"></div>
+        <p class="tip">👆 Tocá una foto para verla en grande</p>
+      </div>
+      <div>
+        <div class="comparador" id="comparador">
+          <div class="capa despues" id="c-despues" role="img" aria-label="Después de la transformación"></div>
+          <div class="capa antes" id="c-antes" role="img" aria-label="Antes de la transformación"></div>
+          <span class="barra" aria-hidden="true"></span>
+          <span class="et a">Antes</span><span class="et d">Después</span>
+          <input type="range" min="0" max="100" value="50" id="deslizador" aria-label="Deslizá para comparar antes y después">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="servicios" id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="eyebrow">Servicios</span><h2>Tu pelo, <em>tu nueva versión</em></h2></div>
+        <p class="lead">Cada turno arranca con una charla para entender qué querés y qué necesita tu pelo.</p>
+      </div>
+      <div class="servs">
+        <article class="serv"><figure style="background-image:url(img/p18.jpg)" role="img" aria-label="Clienta con color cobrizo después del cambio"></figure><div class="info"><h3>Cambio de <em>ADN</em></h3><p>Transformaciones completas de color y estilo, para cuando querés un cambio de verdad.</p><a class="btn btn-sm" href="#turno" data-servicio="Cambio de ADN (transformación)" style="color:var(--terracota)">Lo quiero</a></div></article>
+        <article class="serv"><figure><img src="img/v08.jpg" alt="Clienta en el lavacabezas del spa capilar" loading="lazy" style="object-position:center 70%"></figure><div class="info"><h3>Spa <em>capilar</em></h3><p>Un ritual de cuidado para recuperar el brillo y la suavidad de tu pelo.</p><a class="btn btn-sm" href="#turno" data-servicio="Spa capilar" style="color:var(--terracota)">Lo quiero</a></div></article>
+        <article class="serv"><figure style="background-image:url(img/p11.jpg)" role="img" aria-label="Clienta con rubio iluminado después del cambio"></figure><div class="info"><h3>Color y <em>looks</em></h3><p>Rubios, cobrizos, castaños luminosos: el color que va con vos.</p><a class="btn btn-sm" href="#turno" data-servicio="Color y looks" style="color:var(--terracota)">Lo quiero</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="paraiso" id="paraiso">
+    <svg class="hoja" style="width:200px;height:200px;right:-40px;bottom:-40px;color:#2F5A3F;transform:rotate(-30deg)" aria-hidden="true"><use href="#hoja"/></svg>
+    <div class="wrap paraiso-grid">
+      <div class="duo">
+        <div><img src="img/v07.jpg" alt="El salón con paredes de hojas y velas" loading="lazy"></div>
+        <div><img src="img/v08.jpg" alt="Clienta disfrutando del spa capilar" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="eyebrow" style="color:var(--dorado)">El salón</span>
+        <h2>Un paraíso <em>solo para vos</em></h2>
+        <ul class="rasgos">
+          <li><i>🌿</i><div><b>Salón privado</b><span>Atención personalizada, sin apuro y sin gente esperando.</span></div></li>
+          <li><i>🕯️</i><div><b>Un ambiente para desconectar</b><span>Hojas, velas y luz cálida para que te relajes desde que entrás.</span></div></li>
+          <li><i>☕</i><div><b>Cafetería Mumy</b><span>Un rinconcito para disfrutar mientras te transformás.</span></div></li>
+          <li><i>📍</i><div><b>Lanús Oeste centro</b><span>Te pasamos la dirección exacta al confirmar tu turno.</span></div></li>
+        </ul>
+        <a href="#turno" class="btn btn-terracota">Quiero mi turno</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="turno">
+    <div class="wrap turno-grid">
+      <div>
+        <span class="eyebrow">Turnos</span>
+        <h2>Pedí tu turno <em>sin perderte</em> en los mensajes</h2>
+        <p class="lead" style="margin-top:14px">Contanos qué querés en 3 pasos. Te armamos el mensaje con todo lo necesario y lo mandás por mensaje directo, así te respondemos más rápido.</p>
+        <p class="porque">Con tantas chicas escribiendo, un mensaje completo (qué querés, cómo tenés el pelo y cuándo podés) nos ayuda a darte turno antes.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <ol class="pasos" id="pasos" aria-label="Pasos"><li class="on">1. Servicio</li><li>2. Tu pelo</li><li>3. Tus datos</li></ol>
+        <div class="paso on" data-paso="1">
+          <h3>¿Qué te querés hacer?</h3>
+          <div class="opciones" id="opciones" role="group" aria-label="Servicio">
+            <button type="button" data-v="Cambio de ADN (transformación)">Cambio de ADN<small>Transformación completa</small></button>
+            <button type="button" data-v="Spa capilar">Spa capilar<small>Ritual de cuidado</small></button>
+            <button type="button" data-v="Color y looks">Color y looks<small>Rubios, cobrizos, castaños</small></button>
+            <button type="button" data-v="No sé, quiero asesoramiento">No sé todavía<small>Quiero que me asesoren</small></button>
+          </div>
+        </div>
+        <div class="paso" data-paso="2">
+          <h3>Contanos de tu pelo</h3>
+          <div class="campo"><label for="hoy">¿Cómo lo tenés hoy?</label><textarea id="hoy" placeholder="Por ejemplo: castaño con mechas viejas, largo hasta la espalda"></textarea></div>
+          <div class="campo"><label for="quiero">¿Qué te gustaría lograr?</label><textarea id="quiero" placeholder="Por ejemplo: un cobrizo como el de la foto 3"></textarea></div>
+        </div>
+        <div class="paso" data-paso="3">
+          <h3>Tus datos</h3>
+          <div class="campo"><label for="nombre">Tu nombre</label><input id="nombre" autocomplete="name"></div>
+          <div class="campo"><label for="dias">¿Qué días y horarios podés?</label><input id="dias" placeholder="Por ejemplo: martes o jueves a la tarde"></div>
+        </div>
+        <div class="paso" data-paso="4">
+          <div class="listo">
+            <h3>¡Tu mensaje está listo! ✨</h3>
+            <p>Copialo y mandalo por mensaje directo. Así tenemos toda la info y te respondemos más rápido.</p>
+            <pre id="mensaje"></pre>
+            <div class="acc">
+              <button type="button" class="btn btn-terracota" id="copiar">Copiar y abrir mensaje directo</button>
+              <button type="button" class="btn" id="otro" style="color:var(--terracota)">Empezar de nuevo</button>
+            </div>
+            <p class="copiado" id="copiado" aria-live="polite"></p>
+          </div>
+        </div>
+        <p class="error" id="error" role="alert"></p>
+        <div class="acciones" id="acciones">
+          <button type="button" class="btn" id="atras" hidden style="color:var(--terracota)">Atrás</button>
+          <button type="button" class="btn btn-terracota" id="siguiente" style="margin-left:auto">Siguiente</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="#inicio" class="logo"><img src="img/perfil.jpg" alt=""><span><b>Mumy Studio</b><small>El paraíso de la mujer</small></span></a>
+  <p class="frase">Dios transforma ✨</p>
+  <p>Spa capilar · Transformaciones únicas · Salón privado en Lanús Oeste centro</p>
+  <p style="margin-top:6px">@spamumytalooks · @mumytalooks · Propuesta de diseño</p>
+</footer>
+
+<script>
+(function(){
+  var DM="https://ig.me/m/spamumytalooks";
+  var FOTOS=["p11","p14","p18","p16","p10","p13","p09","p15","p17","p12"];
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  var burger=$("#burger"),menu=$("#menu");
+  function cerrarMenu(){menu.classList.remove("open");burger.classList.remove("open");burger.setAttribute("aria-expanded","false")}
+  burger.addEventListener("click",function(){var ab=menu.classList.toggle("open");burger.classList.toggle("open",ab);burger.setAttribute("aria-expanded",ab)});
+  $$("#menu a").forEach(function(a){a.addEventListener("click",cerrarMenu)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")cerrarMenu()});
+
+  /* Antes y después: cada foto tiene el antes a la izquierda y el después a la derecha */
+  var comp=$("#comparador"),des=$("#deslizador"),mini=$("#miniaturas");
+  function mostrar(id){
+    var url="url(img/"+id+".jpg)";
+    $("#c-antes").style.backgroundImage=url;$("#c-despues").style.backgroundImage=url;
+    $$("button",mini).forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-f")===id?"true":"false")});
+    des.value=50;comp.style.setProperty("--p","50%");
+  }
+  FOTOS.forEach(function(id,i){
+    var b=document.createElement("button");b.type="button";b.setAttribute("data-f",id);
+    b.setAttribute("aria-label","Transformación "+(i+1));b.style.backgroundImage="url(img/"+id+".jpg)";
+    b.addEventListener("click",function(){mostrar(id)});mini.appendChild(b);
+  });
+  des.addEventListener("input",function(){comp.style.setProperty("--p",des.value+"%")});
+  mostrar(FOTOS[0]);
+
+  /* Pedido de turno */
+  var paso=1,serv=null,sig=$("#siguiente"),atras=$("#atras"),err=$("#error");
+  $("#opciones").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;serv=b.getAttribute("data-v");$$("#opciones button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});err.textContent=""});
+  $$("[data-servicio]").forEach(function(a){a.addEventListener("click",function(){var v=a.getAttribute("data-servicio");$$("#opciones button").forEach(function(x){var s=x.getAttribute("data-v")===v;x.setAttribute("aria-pressed",s?"true":"false");if(s)serv=v})})});
+  function ir(n){paso=n;$$(".paso").forEach(function(el){el.classList.toggle("on",+el.getAttribute("data-paso")===n)});$$("#pasos li").forEach(function(li,i){li.classList.toggle("on",i===n-1)});atras.hidden=n===1;$("#acciones").hidden=n===4;sig.textContent=n===3?"Armar mi mensaje":"Siguiente";err.textContent=""}
+  function validar(){
+    if(paso===1&&!serv)return "Elegí qué te querés hacer.";
+    if(paso===2&&$("#quiero").value.trim().length<4)return "Contanos qué te gustaría lograr.";
+    if(paso===3&&$("#nombre").value.trim().length<2){$("#nombre").focus();return "Escribí tu nombre."}
+    return "";
+  }
+  function armar(){
+    var hoy=$("#hoy").value.trim(),dias=$("#dias").value.trim();
+    $("#mensaje").textContent="¡Hola Mumy! Soy "+$("#nombre").value.trim()+" y quiero pedir turno ✨\n💇‍♀️ "+serv+(hoy?"\n📍 Mi pelo hoy: "+hoy:"")+"\n💫 Quiero lograr: "+$("#quiero").value.trim()+(dias?"\n📅 Puedo: "+dias:"");
+  }
+  sig.addEventListener("click",function(){var e=validar();if(e){err.textContent=e;return}if(paso===3)armar();ir(paso+1)});
+  atras.addEventListener("click",function(){if(paso>1)ir(paso-1)});
+  $("#form").addEventListener("submit",function(e){e.preventDefault();sig.click()});
+  $("#copiar").addEventListener("click",function(){
+    var t=$("#mensaje").textContent,ok=$("#copiado");
+    function abrir(){window.open(DM,"_blank","noopener")}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(function(){ok.textContent="¡Copiado! Pegalo en el chat que se abrió.";abrir()},function(){ok.textContent="No se pudo copiar solo: mantené apretado el texto para copiarlo.";abrir()});
+    }else{ok.textContent="Mantené apretado el texto para copiarlo.";abrir()}
+  });
+  $("#otro").addEventListener("click",function(){$("#form").reset();serv=null;$$("#opciones button").forEach(function(x){x.setAttribute("aria-pressed","false")});$("#copiado").textContent="";ir(1)});
+})();
+</script>
+</body>
+</html>
