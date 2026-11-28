@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovey Estudio · Propuesta de diseño</title>
+<meta name="description" content="Lovey Estudio, estudio de maquillaje y cosmetología en La Plata. Maquillaje social, novias, 15 años, cosmetología y cursos de maquillaje. Reservá tu cita.">
+<meta name="theme-color" content="#F8C8DC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+/* Layout: retro rosa y rojo cereza como su logo; marcos con forma de nube, como los espejos del estudio */
+:root{
+  --rosa:#F8C8DC;
+  --rosa-claro:#FDEEF4;
+  --cereza:#D7262B;
+  --cereza-hondo:#A9171C;
+  --tinta:#1E1416;
+  --suave:#6E5A5E;
+  --blanco:#FFFFFF;
+  --linea:#F2D6E1;
+  --error:#A3243B;
+  --retro:"Bagel Fat One", "Arial Black", Impact, sans-serif;
+  --serif:"DM Serif Display", Georgia, serif;
+  --texto:"DM Sans", "Segoe UI", system-ui, sans-serif;
+  --max:1180px;
+  --nube:polygon(50% 0%,62% 3%,72% 1%,82% 6%,90% 14%,96% 24%,98% 36%,100% 50%,98% 64%,96% 76%,90% 86%,82% 94%,72% 99%,62% 97%,50% 100%,38% 97%,28% 99%,18% 94%,10% 86%,4% 76%,2% 64%,0% 50%,2% 36%,4% 24%,10% 14%,18% 6%,28% 1%,38% 3%);
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--blanco);color:var(--tinta);font:400 17px/1.65 var(--texto);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--cereza);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(20px,5vw);padding-right:max(20px,5vw)}
+@media (min-width:1300px){.wrap{padding-left:40px;padding-right:40px}}
+section{padding-block:clamp(70px,9vw,120px)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,60px)}
+h1 em,h2 em{font-style:italic;color:var(--cereza)}
+.eyebrow{display:inline-block;font:700 12.5px var(--texto);letter-spacing:.24em;text-transform:uppercase;color:var(--cereza);margin-bottom:14px}
+.lead{color:var(--suave);font-size:18px;max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;font:700 15px var(--texto);text-decoration:none;border:2px solid var(--tinta);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;background:var(--blanco);box-shadow:4px 4px 0 var(--tinta)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tinta)}
+.btn:active{transform:none;box-shadow:2px 2px 0 var(--tinta)}
+.btn-cereza{background:var(--cereza);color:var(--blanco)}
+.btn-rosa{background:var(--rosa)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:14px}
+
+.propuesta{background:var(--tinta);color:var(--rosa);font-size:13px;text-align:center;padding:8px 16px}
+.propuesta b{color:var(--blanco)}
+
+header{position:sticky;top:0;z-index:50;background:rgba(253,238,244,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid var(--tinta)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1}
+.logo b{font:400 38px/1 var(--retro);color:var(--cereza);letter-spacing:.02em}
+.logo small{display:block;font:500 11px var(--texto);letter-spacing:.38em;text-transform:uppercase;color:var(--suave);margin-top:2px}
+.menu{display:flex;align-items:center;gap:26px;list-style:none}
+.menu a:not(.btn){text-decoration:none;font-weight:500;font-size:15.5px;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:not(.btn):hover,.menu a.activo{border-color:var(--cereza)}
+.burger{display:none;width:46px;height:46px;border:0;background:none;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--tinta);margin:6px auto;transition:transform .3s,opacity .3s}
+
+/* Hero */
+.hero{background:var(--rosa);padding-block:clamp(50px,6vw,90px);overflow:hidden;border-bottom:2px solid var(--tinta)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.hero .grande{font:400 clamp(72px,11vw,150px)/.9 var(--retro);color:var(--cereza);display:block;margin-bottom:6px;text-shadow:4px 4px 0 var(--blanco)}
+.hero h1{font-size:clamp(34px,4.4vw,54px);margin-bottom:20px}
+.hero h1 em{color:var(--tinta)}
+.hero p{font-size:18.5px;color:#4D3A3E;max-width:42ch;margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:32px}
+.chips li{background:var(--blanco);border:2px solid var(--tinta);border-radius:999px;padding:5px 14px;font-weight:500;font-size:14px}
+.espejo{position:relative;max-width:470px;width:100%;margin:0 auto;aspect-ratio:4/5}
+.espejo .marco{position:absolute;inset:0;background:var(--tinta);clip-path:var(--nube)}
+.espejo .foto{position:absolute;inset:3.5%;clip-path:var(--nube);overflow:hidden}
+.espejo .foto img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.globo{position:absolute;background:var(--blanco);border:2px solid var(--tinta);border-radius:20px;padding:12px 16px;box-shadow:4px 4px 0 var(--tinta);font-size:13.5px;line-height:1.3;color:var(--suave)}
+.globo b{display:block;font:400 26px var(--retro);color:var(--cereza)}
+.g1{left:-4%;bottom:12%}
+.g2{right:-4%;top:10%}
+
+/* Servicios */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 60px;flex-wrap:wrap;margin-bottom:46px}
+.servs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.serv{border:2px solid var(--tinta);border-radius:26px;overflow:hidden;background:var(--blanco);display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--rosa);transition:transform .25s,box-shadow .25s}
+.serv:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--cereza)}
+.serv figure{aspect-ratio:4/5;overflow:hidden;border-bottom:2px solid var(--tinta)}
+.serv figure img{width:100%;height:100%;object-fit:cover}
+.serv .info{padding:20px;display:flex;flex-direction:column;flex:1}
+.serv h3{font-size:27px;margin-bottom:6px}
+.serv p{font-size:15px;color:var(--suave);margin-bottom:16px;flex:1}
+
+/* Calculadora de horario */
+.hora{background:var(--tinta);color:var(--blanco)}
+.hora .lead{color:#D8C7CC}
+.hora h2 em{color:var(--rosa)}
+.hora .eyebrow{color:var(--rosa)}
+.hora-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.calc{background:var(--rosa-claro);color:var(--tinta);border:2px solid var(--blanco);border-radius:30px;padding:clamp(24px,4vw,38px);box-shadow:8px 8px 0 var(--cereza)}
+.calc label,.calc .label{display:block;font-weight:700;font-size:14.5px;margin-bottom:8px}
+.tipos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
+.tipos button{border:2px solid var(--tinta);background:var(--blanco);border-radius:14px;padding:11px 10px;cursor:pointer;font-weight:500;font-size:14.5px}
+.tipos button[aria-pressed="true"]{background:var(--cereza);color:var(--blanco)}
+.calc input{width:100%;height:52px;border:2px solid var(--tinta);border-radius:14px;padding:0 14px;font:500 18px var(--texto);background:var(--blanco);margin-bottom:20px}
+.res{border-top:2px dashed var(--rosa);padding-top:18px}
+.res b{display:block;font:400 54px/1 var(--retro);color:var(--cereza)}
+.res p{font-size:15px;color:var(--suave);margin-top:6px}
+.res .linea-t{display:flex;gap:10px;align-items:center;margin-top:14px;font-size:14px;flex-wrap:wrap}
+.res .linea-t span{background:var(--blanco);border:2px solid var(--tinta);border-radius:999px;padding:4px 12px}
+
+/* Novias */
+.novias{background:var(--rosa-claro)}
+.novias-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.novias .duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.novias .duo div{border:2px solid var(--tinta);border-radius:24px;overflow:hidden;aspect-ratio:3/4}
+.novias .duo div:nth-child(2){margin-top:40px}
+.novias .duo img{width:100%;height:100%;object-fit:cover}
+.pasos-n{list-style:none;display:grid;gap:14px;margin:24px 0 30px}
+.pasos-n li{display:flex;gap:16px;align-items:flex-start}
+.pasos-n b{flex:none;width:42px;height:42px;border-radius:50%;background:var(--cereza);color:var(--blanco);display:grid;place-items:center;font:400 20px var(--retro);border:2px solid var(--tinta)}
+.pasos-n strong{display:block}
+.pasos-n span{color:var(--suave);font-size:15.5px}
+
+/* Cursos */
+.cursos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.curso{border:2px solid var(--tinta);border-radius:24px;padding:24px;display:flex;flex-direction:column;background:var(--blanco)}
+.curso:nth-child(odd){background:var(--rosa-claro)}
+.curso .tag{align-self:flex-start;font:700 11.5px var(--texto);letter-spacing:.16em;text-transform:uppercase;background:var(--tinta);color:var(--rosa);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+.curso h3{font-size:25px;margin-bottom:8px}
+.curso p{font-size:15px;color:var(--suave);margin-bottom:18px;flex:1}
+.cursos-foto{margin-top:30px;display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:stretch}
+.cursos-foto .f{border:2px solid var(--tinta);border-radius:26px;overflow:hidden;min-height:260px}
+.cursos-foto .f img{width:100%;height:100%;object-fit:cover}
+.cursos-foto .regalo{border:2px solid var(--tinta);border-radius:26px;background:var(--cereza);color:var(--blanco);padding:28px;display:flex;flex-direction:column;justify-content:center;box-shadow:6px 6px 0 var(--tinta)}
+.cursos-foto .regalo b{font:400 34px/1.05 var(--retro);margin-bottom:10px}
+.cursos-foto .regalo p{color:#FFE3EA;margin-bottom:20px}
+
+/* Ale */
+.ale-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.ale .espejo{max-width:420px}
+.datos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.datos div{border:2px solid var(--tinta);border-radius:20px;padding:16px;text-align:center;background:var(--rosa-claro)}
+.datos b{display:block;font:400 30px var(--retro);color:var(--cereza)}
+.datos span{font-size:13.5px;color:var(--suave)}
+
+/* Reserva */
+.reserva{background:var(--rosa);border-top:2px solid var(--tinta)}
+.reserva-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.form{background:var(--blanco);border:2px solid var(--tinta);border-radius:30px;padding:clamp(22px,4vw,38px);box-shadow:8px 8px 0 var(--tinta)}
+.campo{margin-bottom:16px}
+.campo label,.campo .label{display:block;font-weight:700;font-size:14.5px;margin-bottom:8px}
+.campo input,.campo select,.campo textarea{width:100%;height:50px;padding:0 14px;border:2px solid var(--tinta);border-radius:14px;font:16px var(--texto);color:var(--tinta);background:var(--blanco)}
+.campo textarea{height:84px;padding:10px 14px;resize:vertical}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.error{color:var(--error);font-size:14.5px;min-height:22px;margin:4px 0 10px;font-weight:500}
+
+footer{background:var(--tinta);color:#D8C7CC;padding-block:56px 34px;text-align:center}
+footer .logo{justify-content:center;flex-direction:column}
+footer .logo b{font-size:64px}
+footer .logo small{color:var(--rosa)}
+footer p{margin-top:16px;font-size:14.5px}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#2F7D57;color:#fff;display:grid;place-items:center;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta)}
+.wa svg{width:28px;height:28px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:1040px){.servs,.cursos{grid-template-columns:1fr 1fr}}
+@media (max-width:880px){
+  .burger{display:block}
+  .menu{position:absolute;top:78px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--rosa-claro);padding:8px max(20px,5vw) 24px;border-bottom:2px solid var(--tinta);transform:translateY(-10px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .menu.open{opacity:1;transform:none;pointer-events:auto}
+  .menu li a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--linea)}
+  .menu li:last-child{margin-top:16px}
+  .menu .btn{width:100%}
+  .burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .hero-grid,.hora-grid,.novias-grid,.ale-grid,.reserva-grid,.cursos-foto{grid-template-columns:1fr}
+  .espejo{max-width:360px}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .servs{grid-template-columns:1fr 1fr;gap:12px}
+  .serv .info{padding:14px}
+  .serv h3{font-size:21px}
+  .serv p{display:none}
+  .cursos{grid-template-columns:1fr}
+  .dos{grid-template-columns:1fr}
+  .datos b{font-size:24px}
+  .logo b{font-size:32px}
+  .g1{left:0}.g2{right:0}
+}
+</style>
+</head>
+<body>
+
+<div class="propuesta"><b>Propuesta de diseño</b> para Lovey Estudio · Con fotos de su Instagram · Dirección, precios y WhatsApp se completan con ustedes</div>
+
+<header id="header">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="logo" aria-label="Lovey Estudio, ir al inicio"><span><b>LOVEY</b><small>Estudio</small></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#novias">Novias</a></li>
+      <li><a href="#cursos">Cursos</a></li>
+      <li><a href="#ale">Ale</a></li>
+      <li><a href="#reservar" class="btn btn-cereza btn-sm">Reservá tu cita</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="grande">LOVEY</span>
+        <h1>Estudio de maquillaje <em>y cosmetología</em> en La Plata</h1>
+        <p>Maquillaje social, novias y 15 años, cosmetología y cursos para que aprendas a maquillarte como una profesional.</p>
+        <div class="hero-cta">
+          <a href="#reservar" class="btn btn-cereza">Reservá tu cita</a>
+          <a href="#cursos" class="btn">Ver cursos</a>
+        </div>
+        <ul class="chips"><li>💄 Social</li><li>👰 Novias</li><li>✨ 15 años</li><li>🫧 Cosmetología</li><li>📚 Cursos</li></ul>
+      </div>
+      <div class="espejo">
+        <span class="marco"></span>
+        <div class="foto"><img src="img/p17.jpg" alt="Clienta con maquillaje social frente a los espejos del estudio"></div>
+        <div class="globo g1"><b>+8 años</b>creando contenido de belleza</div>
+        <div class="globo g2"><b>167 mil</b>siguen a Ale</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="eyebrow">Servicios</span><h2>Para cada <em>ocasión</em></h2></div>
+        <p class="lead">Elegí lo que necesitás y reservá tu cita. Te asesoramos para que te veas como vos querés.</p>
+      </div>
+      <div class="servs">
+        <article class="serv"><figure><img src="img/v21.jpg" alt="Clienta con maquillaje social terminado" loading="lazy"></figure><div class="info"><h3>Maquillaje social</h3><p>Para fiestas, eventos y salidas especiales.</p><a class="btn btn-sm" href="#reservar" data-servicio="Maquillaje social">Reservar</a></div></article>
+        <article class="serv"><figure><img src="img/p18.jpg" alt="Novia lista con maquillaje y peinado" loading="lazy"></figure><div class="info"><h3>Novias</h3><p>Prueba previa y maquillaje y peinado para tu día.</p><a class="btn btn-sm" href="#novias">Ver más</a></div></article>
+        <article class="serv"><figure><img src="img/v11.jpg" alt="Maquilladora trabajando sobre una clienta" loading="lazy"></figure><div class="info"><h3>15 años</h3><p>Un maquillaje que dure toda la noche.</p><a class="btn btn-sm" href="#reservar" data-servicio="15 años">Reservar</a></div></article>
+        <article class="serv"><figure><img src="img/v12.jpg" alt="El estudio con sus espejos en forma de nube" loading="lazy"></figure><div class="info"><h3>Cosmetología</h3><p>Tratamientos para cuidar tu piel.</p><a class="btn btn-sm" href="#reservar" data-servicio="Cosmetología">Reservar</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hora" id="horario">
+    <div class="wrap hora-grid">
+      <div>
+        <span class="eyebrow">Planificá tu evento</span>
+        <h2>¿A qué hora es <em>tu fiesta?</em></h2>
+        <p class="lead">Poné la hora de tu evento y te decimos a qué hora conviene empezar, para que llegues sin correr y con el maquillaje recién hecho.</p>
+      </div>
+      <div class="calc">
+        <span class="label" id="lbl-tipo">¿Qué te vas a hacer?</span>
+        <div class="tipos" id="tipos" role="group" aria-labelledby="lbl-tipo">
+          <button type="button" data-min="90" data-n="Maquillaje social" aria-pressed="true">Maquillaje social</button>
+          <button type="button" data-min="150" data-n="Maquillaje y peinado" aria-pressed="false">Maquillaje y peinado</button>
+          <button type="button" data-min="120" data-n="15 años" aria-pressed="false">15 años</button>
+          <button type="button" data-min="180" data-n="Novia" aria-pressed="false">Novia</button>
+        </div>
+        <label for="hora-evento">Hora del evento</label>
+        <input type="time" id="hora-evento" value="21:00">
+        <div class="res" aria-live="polite">
+          <span style="font-weight:700;font-size:14px">Te recomendamos arrancar a las</span>
+          <b id="hora-res">19:30</b>
+          <p id="hora-txt">Así tenés tiempo de maquillarte con calma y llegar puntual.</p>
+          <div class="linea-t"><span id="t1">19:30 · llegás al estudio</span><span id="t2">21:00 · tu evento</span></div>
+          <a class="btn btn-cereza btn-sm" style="margin-top:18px" href="#reservar" id="hora-reservar">Reservar en ese horario</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="novias" id="novias">
+    <div class="wrap novias-grid">
+      <div class="duo">
+        <div><img src="img/v19.jpg" alt="Prueba de maquillaje de novia en el estudio" loading="lazy"></div>
+        <div><img src="img/p18.jpg" alt="Novia con su vestido después del maquillaje y peinado" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="eyebrow">Novias</span>
+        <h2>Tu día, <em>tu mejor versión</em></h2>
+        <p class="lead">Nada de "no me dejes naranja": te maquillamos para que te veas como vos, pero en tu día más especial.</p>
+        <ol class="pasos-n">
+          <li><b>1</b><div><strong>Charlamos</strong><span>Nos contás cómo te imaginás y cómo es tu vestido.</span></div></li>
+          <li><b>2</b><div><strong>Prueba de maquillaje</strong><span>Probamos el look en el estudio, con tiempo, antes del gran día.</span></div></li>
+          <li><b>3</b><div><strong>Tu día</strong><span>Maquillaje y peinado para que disfrutes sin preocuparte.</span></div></li>
+        </ol>
+        <a class="btn btn-cereza" href="#reservar" data-servicio="Novia (prueba de maquillaje)">Reservar mi prueba</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="cursos">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="eyebrow">Cursos</span><h2>Aprendé a <em>maquillarte</em></h2></div>
+        <p class="lead">Desde automaquillaje para el día a día hasta la carrera profesional. Todos los cursos en un solo lugar.</p>
+      </div>
+      <div class="cursos">
+        <article class="curso"><span class="tag">Presencial</span><h3>Automaquillaje</h3><p>Taller en el estudio para aprender a maquillarte con tus propios productos.</p><a class="btn btn-sm" href="#" data-consulta="el taller de automaquillaje presencial">Quiero info</a></article>
+        <article class="curso"><span class="tag">Online</span><h3>Automaquillaje online</h3><p>Aprendé desde tu casa, a tu ritmo.</p><a class="btn btn-sm" href="#" data-consulta="el curso de automaquillaje online">Quiero info</a></article>
+        <article class="curso"><span class="tag">2026</span><h3>Carrera profesional de maquillador</h3><p>Para quienes quieren trabajar de esto.</p><a class="btn btn-sm" href="#" data-consulta="la carrera profesional de maquillador 2026">Quiero info</a></article>
+        <article class="curso"><span class="tag">Para maquilladoras</span><h3>Cómo dictar automaquillaje</h3><p>Aprendé a armar y dar tus propios talleres.</p><a class="btn btn-sm" href="#" data-consulta="el curso Cómo dictar automaquillaje">Quiero info</a></article>
+      </div>
+      <div class="cursos-foto">
+        <div class="f"><img src="img/p13.jpg" alt="Alumna en el taller de automaquillaje" loading="lazy" style="object-position:center 35%"></div>
+        <div class="regalo"><b>Coffee &amp; Makeup · Vinito</b><p>Encuentros de maquillaje para compartir con amigas. Consultá las próximas fechas.</p><a class="btn btn-sm" href="#" data-consulta="los encuentros Coffee & Makeup y Vinito">Quiero ir</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ale" id="ale" style="background:var(--rosa-claro)">
+    <div class="wrap ale-grid">
+      <div class="espejo">
+        <span class="marco"></span>
+        <div class="foto"><img src="img/p16.jpg" alt="Alejandra en el estudio frente al espejo" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="eyebrow">Quién te maquilla</span>
+        <h2>Hola, soy <em>Ale</em></h2>
+        <p class="lead">Maquilladora y cosmetóloga, y creadora de contenido de belleza. Armé Lovey Estudio para que cada persona que entra se sienta cómoda y salga sintiéndose linda.</p>
+        <div class="datos">
+          <div><b>+8</b><span>años creando contenido</span></div>
+          <div><b>30</b><span>marcas con las que trabajé</span></div>
+          <div><b>167 mil</b><span>seguidores en Instagram</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserva" id="reservar">
+    <div class="wrap reserva-grid">
+      <div>
+        <span class="eyebrow">Reservas</span>
+        <h2>Reservá tu <em>cita</em></h2>
+        <p class="lead" style="color:#4D3A3E">Completá estos datos y te llega la consulta armada a nuestro WhatsApp. Te confirmamos disponibilidad y te pasamos la dirección del estudio.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="campo"><label for="r-serv">Servicio</label>
+          <select id="r-serv">
+            <option>Maquillaje social</option><option>Maquillaje y peinado</option><option>15 años</option><option>Novia (prueba de maquillaje)</option><option>Novia (día del casamiento)</option><option>Cosmetología</option><option>Automaquillaje a domicilio</option>
+          </select>
+        </div>
+        <div class="dos">
+          <div class="campo"><label for="r-fecha">Fecha</label><input type="date" id="r-fecha"></div>
+          <div class="campo"><label for="r-hora">Hora del evento (opcional)</label><input type="time" id="r-hora"></div>
+        </div>
+        <div class="campo"><label for="r-nombre">Tu nombre</label><input id="r-nombre" autocomplete="name"></div>
+        <div class="campo"><label for="r-nota">Contanos tu idea (opcional)</label><textarea id="r-nota" placeholder="Por ejemplo: algo natural con delineado"></textarea></div>
+        <p class="error" id="r-error" role="alert"></p>
+        <a class="btn btn-cereza" id="r-enviar" href="#" target="_blank" rel="noopener" style="width:100%">Enviar por WhatsApp</a>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="#inicio" class="logo"><b>LOVEY</b><small>Estudio</small></a>
+  <p>Estudio de maquillaje y cosmetología · La Plata · @loveyestudio</p>
+  <p style="margin-top:6px">Propuesta de diseño</p>
+</footer>
+
+<a class="wa" href="#" data-consulta="una cita" aria-label="Escribinos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+(function(){
+  // WhatsApp del estudio (549 + característica + número, sin espacios). Vacío = WhatsApp deja elegir el chat.
+  var WHATSAPP="";
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var waLink=function(t){return "https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t)};
+  var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  $$("[data-consulta]").forEach(function(a){a.href=waLink("Hola Lovey! Quiero info sobre "+a.getAttribute("data-consulta")+" 💄");a.target="_blank";a.rel="noopener"});
+
+  var burger=$("#burger"),menu=$("#menu");
+  function cerrarMenu(){menu.classList.remove("open");burger.classList.remove("open");burger.setAttribute("aria-expanded","false")}
+  burger.addEventListener("click",function(){var ab=menu.classList.toggle("open");burger.classList.toggle("open",ab);burger.setAttribute("aria-expanded",ab)});
+  $$("#menu a").forEach(function(a){a.addEventListener("click",cerrarMenu)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")cerrarMenu()});
+
+  /* Calculadora: hora del evento menos la duración del servicio y 30 min de margen para viajar */
+  var tipo=$("#tipos button[aria-pressed='true']");
+  function hhmm(m){m=((m%1440)+1440)%1440;return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")}
+  function calcular(){
+    var v=$("#hora-evento").value||"21:00",p=v.split(":"),ev=(+p[0])*60+(+p[1]);
+    var dur=+tipo.getAttribute("data-min"),inicio=ev-dur-30;
+    $("#hora-res").textContent=hhmm(inicio);
+    $("#hora-txt").textContent=tipo.getAttribute("data-n")+": te reservamos unos "+(dur>=120?(dur/60)+" horas":dur+" minutos")+" y te dejamos 30 minutos para llegar tranquila. Es un horario sugerido: lo confirmamos por WhatsApp.";
+    $("#t1").textContent=hhmm(inicio)+" · llegás al estudio";
+    $("#t2").textContent=hhmm(ev)+" · tu evento";
+  }
+  $("#tipos").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;tipo=b;$$("#tipos button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});calcular()});
+  $("#hora-evento").addEventListener("input",calcular);
+  $("#hora-reservar").addEventListener("click",function(){
+    var n=tipo.getAttribute("data-n");var sel=$("#r-serv");
+    $$("option",sel).forEach(function(o){if(o.textContent.indexOf(n==="Novia"?"Novia (día":n)===0)sel.value=o.textContent});
+    $("#r-hora").value=$("#hora-evento").value;
+  });
+  calcular();
+
+  /* Servicios que preseleccionan la reserva */
+  $$("[data-servicio]").forEach(function(a){a.addEventListener("click",function(){var v=a.getAttribute("data-servicio");$$("#r-serv option").forEach(function(o){if(o.textContent===v)$("#r-serv").value=v})})});
+
+  /* Reserva */
+  var f=$("#r-fecha");var hoy=new Date();f.min=hoy.getFullYear()+"-"+String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
+  $("#form").addEventListener("submit",function(e){e.preventDefault();$("#r-enviar").click()});
+  $("#r-enviar").addEventListener("click",function(e){
+    var err=$("#r-error"),nom=$("#r-nombre").value.trim(),fe=f.value,ho=$("#r-hora").value,no=$("#r-nota").value.trim(),sv=$("#r-serv").value;
+    if(!fe){e.preventDefault();err.textContent="Elegí la fecha.";f.focus();return}
+    if(fe<f.min){e.preventDefault();err.textContent="Esa fecha ya pasó.";f.focus();return}
+    if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#r-nombre").focus();return}
+    err.textContent="";
+    var a=fe.split("-"),d=new Date(+a[0],a[1]-1,+a[2]);
+    this.href=waLink("Hola Lovey! Soy "+nom+" y quiero reservar:\n💄 "+sv+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+(ho?"\n🕘 Mi evento es a las "+ho:"")+(no?"\n✨ "+no:""));
+  });
+})();
+</script>
+</body>
+</html>

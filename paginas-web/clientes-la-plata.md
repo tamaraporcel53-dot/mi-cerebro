@@ -24,6 +24,11 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## Lovey Estudio (@loveyestudio) — dueña: Alejandra (@makeupalelovey, creadora con 167 mil seguidores)
+
+- Estudio de maquillaje y cosmetología en La Plata (dirección no publicada). Maquillaje social, novias, 15 años, cosmetología, cursos (automaquillaje presencial y online, carrera profesional de maquillador 2026, cómo dictar automaquillaje), encuentros Coffee & Makeup / Vinito. 4.640 seguidores el estudio (2026-11-28). Sin web: el link de la bio va al linktree personal de Ale, mezclado con afiliados (TEMU, Mercado Libre, perfumes).
+- 2026-11-28: propuesta armada con sus fotos (`Lovey-propuesta.html`): calculadora "¿a qué hora es tu fiesta?", sección novias, cursos ordenados, reserva a WhatsApp. Sin enviar todavía.
+
 ## Beauty Store (@beauty.storelp) — Juli & Ro, conocidas de Tamy
 
 - Tienda (no salón): capilar, belleza, perfumes. Calle 149 n.º 1426 e/ 61 y 62, Los Hornos. Lun a sáb 9–14 y 16–20. Pedidos por Mercado Pago / WhatsApp. Venta mayorista. Sin web. 2.590 seguidores (2026-11-27).
