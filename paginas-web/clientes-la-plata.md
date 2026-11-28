@@ -32,7 +32,7 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 ## Lovey Estudio (@loveyestudio) — dueña: Alejandra (@makeupalelovey, creadora con 167 mil seguidores)
 
 - Estudio de maquillaje y cosmetología en La Plata (dirección no publicada). Maquillaje social, novias, 15 años, cosmetología, cursos (automaquillaje presencial y online, carrera profesional de maquillador 2026, cómo dictar automaquillaje), encuentros Coffee & Makeup / Vinito. 4.640 seguidores el estudio (2026-11-28). Sin web: el link de la bio va al linktree personal de Ale, mezclado con afiliados (TEMU, Mercado Libre, perfumes).
-- 2026-11-28: propuesta armada con sus fotos (`Lovey-propuesta.html`): calculadora "¿a qué hora es tu fiesta?", sección novias, cursos ordenados, reserva a WhatsApp. Sin enviar todavía.
+- 2026-11-28: propuesta armada con sus fotos (`Lovey-propuesta.html`): calculadora "¿a qué hora es tu fiesta?", sección novias, cursos ordenados, reserva a WhatsApp. **Enviada por Tamy el 2026-11-28.** Esperando respuesta.
 
 ## Beauty Store (@beauty.storelp) — Juli & Ro, conocidas de Tamy
 
