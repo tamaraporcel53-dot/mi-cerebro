@@ -50,7 +50,7 @@
 | ¿Vamos a aparecer primeras en Google? | No se puede prometer. |
 | ¿Nos va a traer más ventas? | No se puede prometer. Ordena los pedidos y deja ver los productos a toda hora. |
 | ¿Por qué no Tienda Nube? | Es otra opción, con pago online. Esta es más simple: pago único, hecha a medida, pedidos por WhatsApp. |
-| ¿Cuándo estaría? | "Depende de cuándo me pasen productos, precios y fotos. Se los confirmo hoy por WhatsApp." |
+| ¿Cuándo estaría? | "Con la primera cuota ya me pongo a trabajar y se las entrego en 48 horas, desde que tengo el pago y el material." |
 | ¿Hiciste otras? | La verdad: "Estoy empezando, por eso el precio. Armé varias muestras y se las puedo mostrar." |
 | ¿Si dejamos de pagar o no seguimos? | "La página queda en mi cuenta hasta completar el pago. Después se las paso." |
 
@@ -58,7 +58,7 @@
 "Buena pregunta. No quiero decirte algo que no es: lo averiguo y te lo mando hoy por WhatsApp."
 
 ## No prometas
-Pago con tarjeta en la página · stock automático · ventas · primer lugar en Google · fotos desde Drive · una fecha exacta · cambios sin límite.
+Pago con tarjeta en la página · stock automático · ventas · primer lugar en Google · fotos desde Drive · cambios sin límite.
 
 ## Antes de irte, anotá
 - [ ] WhatsApp para los pedidos
