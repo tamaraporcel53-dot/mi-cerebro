@@ -24,6 +24,10 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## Interesada de la encuesta (historia del 2026-11-27)
+
+- Votó "Sí" en la encuesta de la historia. Tamy le escribió el 2026-11-28 preguntando qué negocio tiene y pidiéndole su Instagram para armarle la muestra. Esperando respuesta.
+
 ## Mumy Studio (@spamumytalooks) — dueña: María Martínez (@mumytalooks, 524 mil seguidores)
 
 - Spa capilar y transformaciones ("Cambio de ADN"). Salón privado en Lanús Oeste centro (no es La Plata). 75,1 mil seguidores el spa (2026-11-28). Turnos únicamente por mensaje directo. Sin web. Estilo del salón: paredes terracota, hojas verdes, velas. Frases de su bio: "La transformación empieza en el alma", "Dios transforma".
