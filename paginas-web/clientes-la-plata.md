@@ -24,6 +24,11 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## Skala (@skala_bienestar)
+
+- Medicina estética integral, hombre y mujer. Sedes: La Plata centro (Diagonal 73 n.º 1479 según AgendaPro) y Sicardi. HIFU 7D, ThermoBike, depilación definitiva IHR-SHR, bótox, hialurónico, plasma, masajes, limpieza facial, gift cards, promos. 1.633 seguidores (2026-11-28). Sin ningún link en la bio (ni web ni WhatsApp).
+- 2026-11-28: propuesta armada con sus fotos (`Skala-propuesta.html`): "¿Qué zona querés tratar?", promos, masajes, gift cards, elegir sede al pedir turno. Sin enviar todavía. Las promos tienen precios de posteos viejos: se muestran como imagen y con "consultá vigencia".
+
 ## Interesada de la encuesta (historia del 2026-11-27)
 
 - Votó "Sí" en la encuesta de la historia. Tamy le escribió el 2026-11-28 preguntando qué negocio tiene y pidiéndole su Instagram para armarle la muestra. Esperando respuesta.
