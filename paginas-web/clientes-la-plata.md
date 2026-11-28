@@ -24,6 +24,14 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## New Look (@newlooklp)
+
+- Peluquería y barbería, calle 60 n.º 1357 e/ 22 y 23, La Plata. Con y sin turno, 10 a 18:30 (días no dichos). 7.433 seguidores (2026-11-28). Clientes futbolistas (destacadas de Boca, Vélez, Estudiantes, Patronato, San Martín, Aldosivi, Arsenal, Villa Dálmine).
+- **Su web www.newlook.com.ar/barberia (link de la bio para sacar turno) NO respondía el 2026-11-28** (dominio resuelve, servidor no contesta; probado 3 veces). Tamy tiene que confirmarlo desde el celu antes de decirlo en el mensaje.
+- 221 595-4752 figura en un posteo para mandar CV (no confirmado como WhatsApp de turnos: no se cargó en la página).
+- 2026-11-28: propuesta armada con la fábrica (`newlook/datos.json`, estilo oscuro). Sin enviar todavía.
+- Descartado: Flama Hair Studio (@flamahairstudio) → solo 2 publicaciones, la última de marzo 2024.
+
 ## Skala (@skala_bienestar)
 
 - Medicina estética integral, hombre y mujer. Sedes: La Plata centro (Diagonal 73 n.º 1479 según AgendaPro) y Sicardi. HIFU 7D, ThermoBike, depilación definitiva IHR-SHR, bótox, hialurónico, plasma, masajes, limpieza facial, gift cards, promos. 1.633 seguidores (2026-11-28). Sin ningún link en la bio (ni web ni WhatsApp).

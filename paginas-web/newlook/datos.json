@@ -1,0 +1,51 @@
+{
+  "nombre": "New Look",
+  "carpeta": "New Look",
+  "subtitulo": "Peluquería y barbería",
+  "instagram": "newlooklp",
+  "estilo": "oscuro",
+  "colores": {"primario": "#C9A45C", "oscuro": "#000000", "fondo": "#0E0E0E", "fondo2": "#181818"},
+  "logo": "perfil.jpg",
+  "descripcion": "New Look, peluquería y barbería en La Plata (calle 60 n.º 1357 e/ 22 y 23). Con y sin turno, de 10 a 18:30.",
+  "nota_propuesta": "Con fotos de su Instagram · Precios y WhatsApp se completan con ustedes",
+  "texto_reservar": "Sacar turno",
+  "hero": {
+    "antetitulo": "Técnica, estilo y esencia",
+    "titulo": "Tu corte, *trabajado en el detalle*",
+    "texto": "Peluquería y barbería en La Plata. Trabajamos con y sin turno, de 10 a 18:30.",
+    "foto": "p11.jpg", "foto_alt": "Cliente con corte degradé terminado",
+    "foto2": "v14.jpg", "foto2_alt": "Barbero cortando en el local",
+    "chips": ["Corte", "Barba", "Degradé", "Cortes para chicos", "Con y sin turno"],
+    "dato": ["+7.400", "nos siguen en Instagram"]
+  },
+  "servicios_titulo": "Elegí tu *corte*",
+  "servicios_texto": "Sacá tu turno en un minuto o vení directo: trabajamos con y sin turno.",
+  "servicios": [
+    {"nombre": "Corte de pelo", "texto": "Degradé, clásico o el que traigas en mente, trabajado en el detalle.", "foto": "p11.jpg", "chips": ["Degradé", "Clásico", "Diseño"]},
+    {"nombre": "Barba y perfilado", "texto": "Perfilado, rebaje y terminación con navaja.", "foto": "v17.jpg", "posicion": "center 30%", "chips": ["Perfilado", "Navaja"]},
+    {"nombre": "Cortes para chicos", "texto": "Los más chicos también salen con su mejor look.", "foto": "v20.jpg", "posicion": "center 30%", "chips": ["Con paciencia", "Sin apuro"]}
+  ],
+  "galeria_titulo": "Siempre *activos*",
+  "galeria": ["p13.jpg", "v21.jpg", "v16.jpg", "p22.jpg", "v18.jpg", "v14.jpg"],
+  "sobre": {
+    "menu": "El fútbol",
+    "eyebrow": "New Look y el fútbol",
+    "titulo": "Los cracks *se cortan acá*",
+    "textos": [
+      "Por nuestro sillón pasaron jugadores de Boca, Vélez, Estudiantes, Patronato, San Martín, Aldosivi, Arsenal y Villa Dálmine.",
+      "Y cada cliente que entra se lleva la misma dedicación: técnica, estilo y esencia en cada corte."
+    ],
+    "foto": "v12.jpg",
+    "datos": [["+7.400", "seguidores"], ["10 a 18:30", "con y sin turno"]]
+  },
+  "datos_contacto": [["Dirección", "Calle 60 n.º 1357"], ["Entre", "22 y 23, La Plata"], ["Atención", "Con y sin turno"], ["Instagram", "@newlooklp"]],
+  "mapa": "Calle 60 1357, La Plata, Buenos Aires",
+  "horario_texto": [["Horario", "10:00 a 18:30 h", ""], ["Turnos", "Online o por WhatsApp", ""]],
+  "reserva": "whatsapp",
+  "whatsapp": "",
+  "saludo": "¡Hola New Look!",
+  "reserva_titulo": "Sacá tu *turno*",
+  "reserva_texto": "Elegí el servicio, el día y el momento. El pedido llega armado por WhatsApp y te confirmamos el horario.",
+  "pie": "Calle 60 n.º 1357 e/ 22 y 23, La Plata · Con y sin turno de 10 a 18:30 · @newlooklp",
+  "mensaje": "¡Hola! ¿Cómo andan? Soy Tamy, hago páginas web para negocios de La Plata ✂️\nLos sigo y me encanta el laburo que hacen (y lo del fútbol, ¡un golazo!).\nQuise entrar al link de la bio para sacar turno y no me abrió la página, así que me tomé el atrevimiento de armarles una muestra de cómo podría ser, con sus fotos y su estilo negro y dorado 🖤\nTiene sus servicios, la sección de New Look y el fútbol, los horarios, cómo llegar y un botón para sacar turno que les llega armado al WhatsApp.\nLes dejo cómo quedaría 👇 ¡Me encantaría saber qué les parece!"
+}
