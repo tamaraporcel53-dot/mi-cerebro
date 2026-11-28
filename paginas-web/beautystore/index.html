@@ -124,6 +124,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-f
 .prod p{font-size:14.5px;color:var(--gris);margin-bottom:16px;flex:1}
 .prod .btn{width:100%}
 .prod .btn.agregado{background:var(--oro-grad);border-color:transparent;color:var(--negro)}
+.prod .precio{font:600 17px var(--texto);color:var(--negro);margin:0 0 12px}
+.prod .precio.consulta{font-weight:400;font-size:14px;color:var(--gris)}
+.prod .btn.sin{opacity:.5;cursor:not-allowed}
+.items li small{display:block;color:var(--gris);font-size:13px;margin-top:2px}
+.tot{padding:0 0 18px;font-size:15px}
+.tot b{font-size:20px;font-weight:600}
+.tot .may{display:block;margin-top:6px;font-size:13.5px;color:var(--gris)}
+.tot .may.on{color:var(--negro);font-weight:600}
 
 /* Test de ampollas */
 .test-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,5vw,70px);align-items:center}
@@ -305,14 +313,14 @@ footer p{font-size:14px}
         <button type="button" data-f="accesorios" aria-pressed="false">Accesorios</button>
       </div>
       <div class="prods" id="prods">
-        <article class="prod" data-cat="capilar"><figure><img src="img/p15.jpg" alt="Tratamiento Primont Signature" loading="lazy"></figure><div class="info"><small>Primont</small><h3>Tratamiento Signature</h3><p>Tratamiento capilar de la línea Signature.</p><button type="button" class="btn btn-linea btn-sm" data-add="Tratamiento Primont Signature">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar"><figure><img src="img/p13.jpg" alt="Tinturas 222 Cherry" loading="lazy"></figure><div class="info"><small>Coloración</small><h3>Tintura 222 Cherry</h3><p>Consultá por más tonos disponibles.</p><button type="button" class="btn btn-linea btn-sm" data-add="Tintura 222 Cherry">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar"><figure><img src="img/v18.jpg" alt="Shampoo Beauty Color con keratina" loading="lazy"></figure><div class="info"><small>Beauty Color</small><h3>Shampoo con keratina</h3><p>Reconstrucción y anti frizz.</p><button type="button" class="btn btn-linea btn-sm" data-add="Shampoo Beauty Color con keratina">Agregar</button></div></article>
-        <article class="prod" data-cat="accesorios"><figure><img src="img/p16.jpg" alt="Rulos sin calor de satén en varios colores" loading="lazy"></figure><div class="info"><small>Accesorios</small><h3>Rulos sin calor</h3><p>De satén, en varios colores.</p><button type="button" class="btn btn-linea btn-sm" data-add="Rulos sin calor de satén">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de caviar" loading="lazy" style="object-position:0% 60%"></figure><div class="info"><small>Ampolla</small><h3>Caviar</h3><p>Hidronutrición, suavidad y vitalidad.</p><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Caviar">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de argán" loading="lazy" style="object-position:25% 60%"></figure><div class="info"><small>Ampolla</small><h3>Argán</h3><p>Hidratación profunda, nutrición y brillo.</p><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Argán">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de lino" loading="lazy" style="object-position:50% 60%"></figure><div class="info"><small>Ampolla</small><h3>Lino</h3><p>Reestructura, fortalece y ayuda a cerrar la cutícula.</p><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Lino">Agregar</button></div></article>
-        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de keratina" loading="lazy" style="object-position:100% 60%"></figure><div class="info"><small>Ampolla</small><h3>Keratina</h3><p>Ayuda a recuperar la keratina natural del cabello.</p><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Keratina">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar"><figure><img src="img/p15.jpg" alt="Tratamiento Primont Signature" loading="lazy"></figure><div class="info"><small>Primont</small><h3>Tratamiento Signature</h3><p>Tratamiento capilar de la línea Signature.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Tratamiento Primont Signature">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar"><figure><img src="img/p13.jpg" alt="Tinturas 222 Cherry" loading="lazy"></figure><div class="info"><small>Coloración</small><h3>Tintura 222 Cherry</h3><p>Consultá por más tonos disponibles.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Tintura 222 Cherry">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar"><figure><img src="img/v18.jpg" alt="Shampoo Beauty Color con keratina" loading="lazy"></figure><div class="info"><small>Beauty Color</small><h3>Shampoo con keratina</h3><p>Reconstrucción y anti frizz.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Shampoo Beauty Color con keratina">Agregar</button></div></article>
+        <article class="prod" data-cat="accesorios"><figure><img src="img/p16.jpg" alt="Rulos sin calor de satén en varios colores" loading="lazy"></figure><div class="info"><small>Accesorios</small><h3>Rulos sin calor</h3><p>De satén, en varios colores.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Rulos sin calor de satén">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de caviar" loading="lazy" style="object-position:0% 60%"></figure><div class="info"><small>Ampolla</small><h3>Caviar</h3><p>Hidronutrición, suavidad y vitalidad.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Caviar">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de argán" loading="lazy" style="object-position:25% 60%"></figure><div class="info"><small>Ampolla</small><h3>Argán</h3><p>Hidratación profunda, nutrición y brillo.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Argán">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de lino" loading="lazy" style="object-position:50% 60%"></figure><div class="info"><small>Ampolla</small><h3>Lino</h3><p>Reestructura, fortalece y ayuda a cerrar la cutícula.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Lino">Agregar</button></div></article>
+        <article class="prod" data-cat="capilar ampollas"><figure><img src="img/p14.jpg" alt="Ampolla de keratina" loading="lazy" style="object-position:100% 60%"></figure><div class="info"><small>Ampolla</small><h3>Keratina</h3><p>Ayuda a recuperar la keratina natural del cabello.</p><span class="precio consulta">Consultá precio</span><button type="button" class="btn btn-linea btn-sm" data-add="Ampolla de Keratina">Agregar</button></div></article>
       </div>
     </div>
   </section>
@@ -421,6 +429,7 @@ footer p{font-size:14px}
     <h3 id="t-pedido">Tu pedido</h3>
     <p style="color:var(--gris);font-size:14.5px">Revisalo y mandalo por WhatsApp. Te confirmamos precio, stock y entrega.</p>
     <ul class="items" id="items"></ul>
+      <div class="tot" id="tot"></div>
     <div class="campo"><label for="p-nombre">Tu nombre</label><input id="p-nombre" autocomplete="name"></div>
     <div class="campo"><span style="display:block;font-size:14px;font-weight:500;margin-bottom:6px">¿Cómo lo recibís?</span>
       <div class="entrega" id="entrega" role="group" aria-label="Forma de entrega"><button type="button" data-e="Retiro en el local" aria-pressed="true">Retiro en el local</button><button type="button" data-e="Envío" aria-pressed="false">Envío</button></div>
@@ -437,6 +446,11 @@ footer p{font-size:14px}
 (function(){
   // WhatsApp del local (549 + característica + número, sin espacios). Vacío = WhatsApp deja elegir el chat.
   var WHATSAPP="";
+  // PLANILLA DE PRODUCTOS: link de Google Sheets "Publicar en la web" en formato CSV.
+  // Vacío (o si la planilla no carga) = se ven los productos de muestra que están escritos en la página.
+  var PLANILLA="";
+  // Mayorista: desde cuántas unidades en total y cuánto % menos (a confirmar con Juli y Ro).
+  var MAYOR_MIN=60, MAYOR_DESC=20;
   var HORARIO={0:null,1:[[9,14],[16,20]],2:[[9,14],[16,20]],3:[[9,14],[16,20]],4:[[9,14],[16,20]],5:[[9,14],[16,20]],6:[[9,14],[16,20]]};
   var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
   var AMPOLLAS={
@@ -477,18 +491,100 @@ footer p{font-size:14px}
   $("#filtros").addEventListener("click",function(e){var b=e.target.closest("button");if(b)filtrar(b.getAttribute("data-f"))});
   $$("[data-filtro]").forEach(function(a){a.addEventListener("click",function(){filtrar(a.getAttribute("data-filtro"))})});
 
+  /* Catálogo: nombre -> precios. Arranca con los productos de muestra; la planilla lo reemplaza */
+  var CAT={};
+  function slug(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
+  function num(s){s=String(s||"").replace(/[^\d,.]/g,"");if(!s)return null;s=s.replace(/\./g,"").replace(",",".");var n=parseFloat(s);return isNaN(n)||n<=0?null:n}
+  function plata(n){return "$ "+Math.round(n).toLocaleString("es-AR")}
+  $$("#prods [data-add]").forEach(function(b){CAT[b.getAttribute("data-add")]={precio:num(b.getAttribute("data-precio")),mayor:null}});
+  function precioDe(k,may){var c=CAT[k];if(!c||c.precio==null)return null;if(may)return c.mayor!=null?c.mayor:Math.round(c.precio*(1-MAYOR_DESC/100));return c.precio}
+
+  /* Leer la planilla de Google (CSV) */
+  function csv(t){
+    var filas=[],fila=[],c="",q=false;
+    for(var i=0;i<t.length;i++){
+      var ch=t[i];
+      if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}
+      else if(ch==='"')q=true;
+      else if(ch===","){fila.push(c);c=""}
+      else if(ch==="\n"||ch==="\r"){if(ch==="\r"&&t[i+1]==="\n")i++;fila.push(c);filas.push(fila);fila=[];c=""}
+      else c+=ch;
+    }
+    if(c||fila.length){fila.push(c);filas.push(fila)}
+    return filas;
+  }
+  function foto(f){
+    f=(f||"").trim();
+    var id=f.match(/\/d\/([\w-]{20,})/)||f.match(/[?&]id=([\w-]{20,})/);
+    if(/drive\.google\.com/.test(f)&&id)return "https://drive.google.com/thumbnail?id="+id[1]+"&sz=w800";
+    if(/^https?:\/\//.test(f))return f;
+    return f?"img/"+f:"img/perfil.jpg";
+  }
+  function tarjeta(p){
+    var a=document.createElement("article");a.className="prod";a.setAttribute("data-cat",p.cats.join(" "));
+    a.innerHTML='<figure><img loading="lazy"></figure><div class="info"><small></small><h3></h3><p></p><span class="precio"></span><button type="button" class="btn btn-linea btn-sm">Agregar</button></div>';
+    var img=a.querySelector("img");img.alt=p.nombre;img.onerror=function(){this.onerror=null;this.src="img/perfil.jpg"};img.src=p.foto;
+    a.querySelector("small").textContent=p.marca;
+    a.querySelector("h3").textContent=p.nombre;
+    a.querySelector("p").textContent=p.desc;
+    var pr=a.querySelector(".precio");
+    if(p.precio!=null)pr.textContent=plata(p.precio);else{pr.textContent="Consultá precio";pr.classList.add("consulta")}
+    var b=a.querySelector("button");
+    if(p.agotado){b.disabled=true;b.textContent="Sin stock";b.classList.add("sin")}else b.setAttribute("data-add",p.nombre);
+    return a;
+  }
+  function cargarPlanilla(){
+    if(!PLANILLA||!window.fetch)return;
+    fetch(PLANILLA+(PLANILLA.indexOf("?")>-1?"&":"?")+"t="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()}).then(function(t){
+      var f=csv(t);if(f.length<2)return;
+      var enc=f[0].map(slug);
+      var col=function(fila,n){var i=enc.indexOf(n);return i<0?"":String(fila[i]||"").trim()};
+      var lista=[],cats=[],vistas={};
+      f.slice(1).forEach(function(fila){
+        var nombre=col(fila,"nombre");if(!nombre)return;
+        var m=slug(col(fila,"mostrar"));if(m==="no")return;
+        var cs=col(fila,"categoria").split(/[,;\/]/).map(function(s){return s.trim()}).filter(Boolean);
+        cs.forEach(function(c){var s=slug(c);if(!vistas[s]){vistas[s]=1;cats.push([s,c.charAt(0).toUpperCase()+c.slice(1)])}});
+        lista.push({nombre:nombre,marca:col(fila,"marca"),desc:col(fila,"descripcion"),precio:num(col(fila,"precio")),mayor:num(col(fila,"precio-mayorista")),cats:cs.map(slug),foto:foto(col(fila,"foto")),agotado:m==="agotado"});
+      });
+      if(!lista.length)return;
+      CAT={};pedido={};
+      var cont=$("#prods");cont.innerHTML="";
+      lista.forEach(function(p){if(!p.agotado)CAT[p.nombre]={precio:p.precio,mayor:p.mayor};cont.appendChild(tarjeta(p))});
+      var fil=$("#filtros");fil.innerHTML='<button type="button" data-f="todos" aria-pressed="true">Todos</button>';
+      cats.forEach(function(c){var b=document.createElement("button");b.type="button";b.setAttribute("data-f",c[0]);b.setAttribute("aria-pressed","false");b.textContent=c[1];fil.appendChild(b)});
+      pintar();
+    }).catch(function(){/* si la planilla no carga, quedan los productos de muestra */});
+  }
+
   /* Pedido */
   var pedido={};
   function total(){return Object.keys(pedido).reduce(function(a,k){return a+pedido[k]},0)}
+  function esMayor(){return total()>=MAYOR_MIN}
+  function cuentas(){
+    var may=esMayor(),suma=0,falta=0;
+    Object.keys(pedido).forEach(function(k){var p=precioDe(k,may);if(p==null)falta++;else suma+=p*pedido[k]});
+    return {may:may,suma:suma,falta:falta};
+  }
   function pintar(){
-    var n=total();
-    $("#barra-n").textContent=n+(n===1?" producto":" productos");
+    var n=total(),cu=cuentas();
+    $("#barra-n").textContent=n+(n===1?" producto":" productos")+(cu.suma?" · "+plata(cu.suma):"");
     $("#barra").classList.toggle("on",n>0);
     $$("[data-add]").forEach(function(b){var en=!!pedido[b.getAttribute("data-add")];b.classList.toggle("agregado",en);b.textContent=en?"✓ En tu pedido":"Agregar"});
+    var tot=$("#tot");
+    if(!n)tot.innerHTML="";
+    else{
+      tot.innerHTML="";
+      if(cu.suma){var t=document.createElement("div");t.innerHTML="Total: <b></b>";t.querySelector("b").textContent=plata(cu.suma)+(cu.falta?" + a consultar":"");tot.appendChild(t)}
+      var m=document.createElement("span");m.className="may"+(cu.may?" on":"");
+      m.textContent=cu.may?"✓ Precio mayorista aplicado ("+MAYOR_DESC+"% menos)":"Desde "+MAYOR_MIN+" productos, precio mayorista: "+MAYOR_DESC+"% menos. Te faltan "+(MAYOR_MIN-n)+".";
+      tot.appendChild(m);
+    }
     var ul=$("#items");ul.innerHTML="";
     Object.keys(pedido).forEach(function(k){
       var li=document.createElement("li");
       var s=document.createElement("span");s.textContent=k;
+      var pu=precioDe(k,cu.may);if(pu!=null){var sm=document.createElement("small");sm.textContent=plata(pu)+" c/u";s.appendChild(sm)}
       var c=document.createElement("div");c.className="cant";
       c.innerHTML='<button type="button" aria-label="Quitar uno">−</button><b></b><button type="button" aria-label="Sumar uno">+</button>';
       c.querySelector("b").textContent=pedido[k];
@@ -499,7 +595,7 @@ footer p{font-size:14px}
     if(!n)ul.innerHTML='<li><span style="color:var(--gris)">Todavía no agregaste productos.</span></li>';
   }
   function agregar(nombre){pedido[nombre]=(pedido[nombre]||0)+1;pintar()}
-  $$("[data-add]").forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-add");if(pedido[k]){delete pedido[k];pintar()}else agregar(k)})});
+  $("#prods").addEventListener("click",function(e){var b=e.target.closest("[data-add]");if(!b)return;var k=b.getAttribute("data-add");if(pedido[k]){delete pedido[k];pintar()}else agregar(k)});
   var panel=$("#panel");
   function abrir(){panel.hidden=false;$("#cerrar").focus()}
   function cerrar(){panel.hidden=true}
@@ -515,8 +611,10 @@ footer p{font-size:14px}
     if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#p-nombre").focus();return}
     if(entrega==="Envío"&&dir.length<5){e.preventDefault();err.textContent="Escribí la dirección para el envío.";$("#p-dir").focus();return}
     err.textContent="";
-    var lineas=Object.keys(pedido).map(function(k){return "• "+pedido[k]+" × "+k}).join("\n");
-    this.href=waLink("Hola Beauty Store! Soy "+nom+" y quiero hacer este pedido:\n"+lineas+"\n\nEntrega: "+entrega+(entrega==="Envío"?" a "+dir:"")+(nota?"\nComentario: "+nota:""));
+    var c=cuentas();
+    var lineas=Object.keys(pedido).map(function(k){var p=precioDe(k,c.may);return "• "+pedido[k]+" × "+k+(p!=null?" — "+plata(p*pedido[k]):"")}).join("\n");
+    var tot=c.suma?"\nTotal: "+plata(c.suma)+(c.falta?" + productos a consultar":"")+(c.may?" (precio mayorista)":""):"";
+    this.href=waLink("Hola Beauty Store! Soy "+nom+" y quiero hacer este pedido"+(c.may?" MAYORISTA":"")+":\n"+lineas+tot+"\n\nEntrega: "+entrega+(entrega==="Envío"?" a "+dir:"")+(nota?"\nComentario: "+nota:""));
   });
   pintar();
 
@@ -525,11 +623,14 @@ footer p{font-size:14px}
   $("#opc").addEventListener("click",function(e){
     var b=e.target.closest("button");if(!b)return;
     $$("#opc button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
-    actual=AMPOLLAS[b.getAttribute("data-r")];
+    actual=AMPOLLAS[b.getAttribute("data-r")];actual.k=b.getAttribute("data-r");
     $("#r-nombre").textContent=actual.n;$("#r-desc").textContent=actual.d;$("#r-gota").style.background=actual.c;
     $("#resultado").hidden=false;$("#r-add").textContent="Agregar al pedido";
   });
-  $("#r-add").addEventListener("click",function(){if(actual){agregar(actual.n);this.textContent="✓ Agregada"}});
+  // La ampolla del test se busca en el catálogo (así toma el precio de la planilla)
+  function buscarAmpolla(clave,nombre){var ks=Object.keys(CAT);for(var i=0;i<ks.length;i++){var s=slug(ks[i]);if(s.indexOf(clave)>-1&&(s.indexOf("ampolla")>-1||clave==="complejo"))return ks[i]}return nombre}
+  $("#r-add").addEventListener("click",function(){if(actual){agregar(buscarAmpolla(actual.k,actual.n));this.textContent="✓ Agregada"}});
+  cargarPlanilla();
 })();
 </script>
 </body>

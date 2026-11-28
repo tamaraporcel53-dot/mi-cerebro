@@ -12,18 +12,21 @@ Es su **vidriera online con carrito**: la clienta elige productos desde el celu,
 ### Lo que tenés que tener claro (y decir si preguntan)
 - **La página NO cobra sola.** No hay pago con tarjeta adentro de la página. El cobro sigue siendo por Mercado Pago, como hoy.
 - **No cobra comisión por venta.** No es Tienda Nube ni Mercado Libre: no se llevan un porcentaje.
-- **No controla stock.** Si algo se agota, lo sacan de la página (o avisan al confirmar por WhatsApp).
+- **No descuenta stock sola.** Si algo se agota, lo marcan `agotado` en la planilla y la página muestra "Sin stock".
 - **Se ve perfecta en celular** (que es donde la van a abrir sus clientas) y también en compu.
 
-### ⚠️ La pregunta difícil: "¿cómo cargamos nosotras los productos?"
-**Hoy la página no tiene un panel para que ellas carguen solas.** Los productos los cargo yo (Tamy). No prometas que lo pueden hacer solas todavía. Opciones para ofrecerles:
+### "¿Cómo cargamos nosotras los productos?" — con una planilla de Google (armado el 2026-11-28)
+Ellas tienen una **planilla de Google** (como un Excel) en el celu. Cada fila es un producto: nombre, precio, foto, categoría y si está disponible. **Lo que cambian ahí aparece en la página solo**, sin pedirte nada.
+- Cambiar un precio → lo cambian en la planilla.
+- Producto nuevo → agregan una fila.
+- Sin stock → escriben `agotado` y en la página dice "Sin stock".
+- Fotos → las suben a Google Drive y pegan el link.
 
-| Opción | Cómo funciona | Costo |
-|---|---|---|
-| **A. Me lo mandan y lo cargo yo** | Me pasan por WhatsApp foto + nombre + precio (o la lista entera) y yo lo subo | Los primeros cambios entran en las **2 rondas de cambios** incluidas. Después: **mantenimiento $15.000/mes** (cambios de precios, productos, promos y fotos) |
-| **B. Una planilla que editan ellas** *(todavía no está hecha)* | Ellas cambian precios y productos en una planilla de Google desde el celu y la página se actualiza sola | Se puede armar, pero **hay que hacerlo y probarlo antes de ofrecerlo**. Si te interesa, decile "lo estoy viendo" y no lo prometas |
+Paso a paso completo (para vos y para ellas): [BeautyStore-planilla-instrucciones.md](BeautyStore-planilla-instrucciones.md).
 
-Respuesta segura para la reunión: *"Por ahora me mandan los cambios por WhatsApp y los subo yo. Estoy viendo una forma de que lo puedan hacer ustedes desde el celu."*
+**Qué decir sobre el mantenimiento:** con la planilla no lo necesitan para productos y precios. Los $15.000/mes quedan para cambios de diseño, promos o secciones nuevas.
+
+> Probado el 2026-11-28 con una planilla de prueba en la compu: precios, total, "Sin stock", productos ocultos, foto rota y mayorista. **Falta probarlo con la planilla real de Google** (se hace cuando la crees y me pases el link). Hasta entonces, mostralo como "así va a funcionar".
 
 ### ⚠️ "¿Qué es el 1.er año incluido?"
 Es **solo para el plan con dominio** ($190.000):
@@ -76,8 +79,8 @@ Abrí la página y andá bajando en este orden:
 
 | Pidieron | Cómo se hace |
 |---|---|
-| **Precio público en cada producto** | Se agrega el precio debajo de cada producto, y en el pedido se ve el total |
-| **Sección mayorista: desde 60 productos, 20% menos** | La página puede avisar sola: cuando el pedido llega a 60, muestra el precio mayorista (20% menos) y el mensaje de WhatsApp dice "pedido mayorista" *(hay que armarlo; confirmar las reglas con ellas, ver abajo)* |
+| **Precio público en cada producto** | **Hecho:** el precio sale de la planilla y en el pedido se ve el total |
+| **Sección mayorista: desde 60 productos, 20% menos** | **Hecho:** cuando el pedido llega a 60, todos los precios bajan 20% y el WhatsApp les llega como "pedido MAYORISTA". Si un producto tiene otro precio mayorista, lo ponen en su columna. *(Confirmar las reglas con ellas, ver abajo)* |
 | **Usar sus fotos con fondo blanco** | Sí: quedan mejor que las de Instagram. Que las pasen todas juntas |
 
 ---
