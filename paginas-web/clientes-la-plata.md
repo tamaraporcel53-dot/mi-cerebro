@@ -24,6 +24,11 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
 
+## Éclat Estética (@eclat.estetica)
+
+- Centro de estética, Calle 34 esq. 14, La Plata (única sucursal). Lun a sáb 8:30–20:30. 9.200 seguidores (2026-11-28). Faciales, masajes, drenaje linfático, Experiencia Dúo Relax, combos (Esplendor), manos y pies, podología, cejas y pestañas, bronceado, depilación, corporales. Hashtag #CasaÉclat. Sin web: el linktree solo tiene WhatsApp (54 221 428-3739), ubicación/reseñas de Google e Instagram.
+- 2026-11-28: propuesta armada con sus fotos (`Eclat-propuesta.html`): "Tu universo de cuidado" (elegí qué buscás → te recomienda), Experiencia Dúo, abierto ahora, reserva a su WhatsApp. Sin enviar todavía.
+
 ## Lovey Estudio (@loveyestudio) — dueña: Alejandra (@makeupalelovey, creadora con 167 mil seguidores)
 
 - Estudio de maquillaje y cosmetología en La Plata (dirección no publicada). Maquillaje social, novias, 15 años, cosmetología, cursos (automaquillaje presencial y online, carrera profesional de maquillador 2026, cómo dictar automaquillaje), encuentros Coffee & Makeup / Vinito. 4.640 seguidores el estudio (2026-11-28). Sin web: el link de la bio va al linktree personal de Ale, mezclado con afiliados (TEMU, Mercado Libre, perfumes).
