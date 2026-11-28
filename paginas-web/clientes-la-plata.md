@@ -51,7 +51,7 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 ## Beauty Store (@beauty.storelp) — Juli & Ro, conocidas de Tamy
 
 - Tienda (no salón): capilar, belleza, perfumes. Calle 149 n.º 1426 e/ 61 y 62, Los Hornos. Lun a sáb 9–14 y 16–20. Pedidos por Mercado Pago / WhatsApp. Venta mayorista. Sin web. 2.590 seguidores (2026-11-27).
-- 2026-11-27: propuesta armada con sus fotos (`BeautyStore-propuesta.html`): armá tu pedido → WhatsApp, test "¿qué ampolla necesitás?", sección mayorista, abierto ahora con horario cortado. Productos sin precio (no figuran). **Enviada por Tamy el 2026-11-27.** 2026-11-28: reaccionaron al mensaje (sin respuesta escrita todavía).
+- 2026-11-27: propuesta armada con sus fotos (`BeautyStore-propuesta.html`): armá tu pedido → WhatsApp, test "¿qué ampolla necesitás?", sección mayorista, abierto ahora con horario cortado. Productos sin precio (no figuran). **Enviada por Tamy el 2026-11-27.** 2026-11-28: reaccionaron al mensaje y después **Juli respondió por audio: le interesa, pidió presupuesto para charlarlo con Ro**. Dijo que les ofrecieron páginas 2 o 3 personas más y que no lo hicieron todavía por plata (arrancaron hace poco). Tamy le mandó presupuesto (link gratis $150.000 / con dominio $190.000, en cuotas, ej. 3 de $50.000) y le pidió un WhatsApp para mandarle la página completa. **Esperando su número.**
 
 ## Beauty Co. — qué le falta a su web (revisado el 2026-11-27)
 
