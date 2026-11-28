@@ -27,7 +27,7 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 ## Mumy Studio (@spamumytalooks) — dueña: María Martínez (@mumytalooks, 524 mil seguidores)
 
 - Spa capilar y transformaciones ("Cambio de ADN"). Salón privado en Lanús Oeste centro (no es La Plata). 75,1 mil seguidores el spa (2026-11-28). Turnos únicamente por mensaje directo. Sin web. Estilo del salón: paredes terracota, hojas verdes, velas. Frases de su bio: "La transformación empieza en el alma", "Dios transforma".
-- 2026-11-28: propuesta armada con 10 antes y después reales (`Mumy-propuesta.html`): deslizador antes/después, servicios, el salón, y un pedido de turno en 3 pasos que arma el mensaje y abre su mensaje directo de Instagram. Sin enviar todavía.
+- 2026-11-28: propuesta armada con 10 antes y después reales (`Mumy-propuesta.html`): deslizador antes/después, servicios, el salón, y un pedido de turno en 3 pasos que arma el mensaje y abre su mensaje directo de Instagram. 2026-11-28: el antes y después se cambió a caras completas lado a lado (a pedido de Tamy). **Enviada por Tamy a @spamumytalooks el 2026-11-28.** Esperando respuesta.
 
 ## Éclat Estética (@eclat.estetica)
 
