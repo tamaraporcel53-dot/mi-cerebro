@@ -5,7 +5,7 @@ Todo a las **20:00 h**. Imágenes en `Descargas/posteos-tamy`. Textos en `textos
 | Día | Qué se publica | Imágenes | Historia del día |
 |---|---|---|---|
 | Vie 2026-11-27 | ✅ Presentación (ya publicada por Tamy) | post-1.png | historia-1, 2 y 3 |
-| Sáb 2026-11-28 | Carrusel muestra ÁUREA | post-2.png + post-3.png (juntas) | La misma imagen post-2.png como historia |
+| Sáb 2026-11-28 | ✅ Carrusel muestra ÁUREA (publicado por Tamy cerca de las 21:00; historia sin subir) | post-2.png + post-3.png (juntas) | La misma imagen post-2.png como historia |
 | Lun 2026-11-30 | Qué incluye tu página | post-4.png | post-4.png como historia |
 | Mié 2026-12-02 | 5 cosas que te hacen perder clientas | post-5.png | post-5.png como historia |
 | Vie 2026-12-04 | Cómo trabajo | post-6.png | post-6.png como historia |
