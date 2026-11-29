@@ -93,6 +93,8 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 > Te dejo el ejemplo para que lo mires desde el celu: [LINK]
 > Si te gusta, la adapto con sus fotos, colores y datos. ¿Te paso precio?
 
-## Interesada por la historia del 2026-11-28 (nombre y negocio sin saber)
+## Velvet Glow (interesada por la historia del 2026-11-28; nombre de la chica sin saber)
 
-- 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). **Mensaje pidiéndole los datos enviado por Tamy el 2026-11-29.** Esperando respuesta. Si contesta: armar la muestra el lunes 30 temprano (cuenta como una de las 10 del plan).
+- 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). **Mensaje pidiéndole los datos enviado por Tamy el 2026-11-29.** Contestó el mismo día. Muestra: lunes 30 temprano (cuenta como una de las 10).
+- Datos que mandó ella (2026-11-29): marca "velvet glow"; uñas. Precios al 2026-11-29: semipermanente $20.000 · kapping $22.000 · soft gel $24.000 · polygel $26.000. También hace press on (sin precio). Colores rosa y bordó. Puerto General San Martín (Santa Fe), barrio La Pedrera; atiende en su casa (no poner dirección exacta). Quiere: pedir turno, pedir press on y ver precios.
+- Falta: fotos y logo (los manda ella), Instagram, días y horarios, precio y talles de press on, si hace envíos.
