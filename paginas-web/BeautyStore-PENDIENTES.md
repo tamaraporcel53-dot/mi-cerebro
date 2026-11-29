@@ -8,7 +8,7 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] WhatsApp para los pedidos
 - [ ] Reglas del mayorista: cantidad, si se mezclan, si el 20% es para todo
 - [ ] Envíos: zonas y costo
-- [ ] Nombre del dominio, segunda opción y a nombre de quién
+- [ ] Dominio: dijeron "beautystore.com.ar, algo así" (Tamy, 2026-11-28; sin confirmar). **beautystore.com.ar está OCUPADO** (registrado el 2026-09-16, vence 2027-09-16; preguntar si es de ellas). Sin registro el 2026-11-28 según nic.ar (RDAP): beautystorelp, beauty-store, beautystorelaplata (.com.ar). Falta el nombre exacto, segunda opción y a nombre de quién
 - [ ] Test capilar: qué producto va con cada tipo de pelo
 - [ ] ¿Siguen vendiendo los productos de la foto combinada? ¿Y el Complejo Nutritivo?
 - [ ] Tarjeta de puntos: beneficio, mínimo, si suman local y mayorista, si vencen, si arranca de nuevo
