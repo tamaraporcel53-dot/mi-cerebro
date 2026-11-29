@@ -23,6 +23,7 @@ Para ellos, la idea a vender es una página con su propia marca, en vez de figur
 
 - Nails & Lashes: kapping, semis, soft gel, polygel, extensión de pestañas (clásicas, volumen, hawaianas, volumen ruso), cursos presenciales. Sin web. Zona y teléfono: no figuran en Instagram.
 - 2026-11-27: propuesta armada con sus fotos reales de Instagram (`Malena-propuesta.html`). **Mensaje, capturas y archivo enviados por Tamy el 2026-11-27.** Esperando respuesta.
+- 2026-11-29: **contestó y le pasó su número a Tamy para que le mande la página de muestra por WhatsApp** (según Tamy). La página dice cosas sin confirmar con Malena: cursos con "grupos reducidos y práctica real", colores y descripciones de servicios.
 
 ## New Look (@newlooklp)
 
