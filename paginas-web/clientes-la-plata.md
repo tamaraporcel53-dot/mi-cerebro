@@ -95,4 +95,4 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 
 ## Interesada por la historia del 2026-11-28 (nombre y negocio sin saber)
 
-- 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). Mensaje para pedirle los datos armado, sin confirmar que se envió. Si contesta: armar la muestra el lunes 30 temprano (cuenta como una de las 10 del plan).
+- 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). **Mensaje pidiéndole los datos enviado por Tamy el 2026-11-29.** Esperando respuesta. Si contesta: armar la muestra el lunes 30 temprano (cuenta como una de las 10 del plan).
