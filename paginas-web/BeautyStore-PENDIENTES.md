@@ -18,7 +18,8 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] OK a los cambios de la 1.ª ronda y si quieren sumar algo más
 
 ## Tamy
-- [ ] Mandarles los mensajes con lo que falta
+- [x] Mandarles los mensajes con lo que falta (2026-11-28, según Tamy)
+- [ ] Dominio: con el nombre confirmado por ellas, ver disponibilidad y registrarlo a nombre de una de ellas
 - [ ] Definir con ellas la fecha de la 2.ª cuota ($95.000)
 - [ ] Crear la cuenta de Netlify (la contraseña la pone Tamy)
 - [ ] Subir una foto de prueba a Drive ("Cualquier persona con el enlace") y pasar el link
