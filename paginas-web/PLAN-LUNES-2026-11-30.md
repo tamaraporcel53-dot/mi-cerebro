@@ -15,7 +15,7 @@ Metas: **10 propuestas** para negocios de estética (5 a la mañana y 5 a la tar
 - [ ] 5 propuestas más
 - [ ] Beauty Store: dominio, foto de prueba en Drive, hoja Puntos
 - [ ] Revisar respuestas: Beauty Co., Lovey, Éclat, Mumy, Malena, la interesada de la encuesta
-- [ ] 20:00: post-4.png (Qué incluye tu página) + historia
+- [ ] 20:00: post-4.png solo como historia (el posteo se adelantó al domingo 29)
 
 ## Reglas
 - Propuestas con `fabrica/LEEME.md`. Primero ver en `clientes-la-plata.md` a quién ya se le escribió. Skala dijo que no: no insistir por unos meses.
