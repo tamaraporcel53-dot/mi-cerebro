@@ -158,6 +158,22 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-f
 .sellos{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;list-style:none}
 .sellos li{border:1px solid var(--linea);border-radius:999px;padding:8px 16px;font-size:14px}
 
+/* Tarjeta de puntos */
+.puntos-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(30px,5vw,70px);align-items:center}
+.puntos-grid .pasos-m b{background:var(--oro-grad);color:var(--negro)}
+.tarjeta{background:var(--grafito);border:1px solid var(--oro);border-radius:26px;padding:clamp(20px,3.5vw,36px)}
+.tarjeta .t-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.tarjeta .t-top b{font:400 clamp(28px,4vw,40px)/1 var(--script);color:var(--oro-claro)}
+.tarjeta .t-top span{font:500 11px var(--texto);letter-spacing:.18em;text-transform:uppercase}
+.sellitos{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.4vw,14px)}
+.sellitos li{position:relative;aspect-ratio:1;border:1.5px dashed rgba(201,164,92,.6);border-radius:50%;display:grid;place-items:center;font:400 clamp(18px,2.4vw,26px) var(--serif);color:var(--oro-claro)}
+.sellitos li.on{background:var(--oro-grad);border:0;color:rgba(13,13,13,.45)}
+.sellitos li.on::before,.sellitos li.on::after{content:"";position:absolute;left:19%;top:calc(50% - 1.5px);width:62%;height:3px;border-radius:3px;background:#0d0d0d;transform:rotate(45deg)}
+.sellitos li.on::after{transform:rotate(-45deg)}
+.p-estado{margin-top:20px;text-align:center;font-size:15.5px;min-height:26px}
+.p-form{display:flex;gap:10px;margin-top:16px}
+.p-form input{flex:1;min-width:0;height:48px;border-radius:999px;border:1.5px solid var(--linea-osc);background:transparent;color:var(--blanco);padding:0 18px;font:16px var(--texto);text-transform:uppercase}
+
 /* Mayorista */
 .mayor{background:var(--hueso)}
 .mayor-box{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
@@ -224,7 +240,7 @@ footer p{font-size:14px}
   .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
   .burger.open span:nth-child(2){opacity:0}
   .burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-  .hero-grid,.test-grid,.nosotras,.mayor-box{grid-template-columns:1fr}
+  .hero-grid,.test-grid,.nosotras,.puntos-grid,.mayor-box{grid-template-columns:1fr}
   .cats{grid-template-columns:1fr 1fr}
   .cats .cat.texto{grid-column:1/-1;aspect-ratio:auto;padding:30px 0}
 }
@@ -254,6 +270,7 @@ footer p{font-size:14px}
       <li><a href="#productos">Productos</a></li>
       <li><a href="#test">Test capilar</a></li>
       <li><a href="#mayorista">Mayorista</a></li>
+      <li><a href="#puntos">Puntos</a></li>
       <li><a href="#visitanos">Visitanos</a></li>
       <li><a href="#productos" class="btn btn-oro btn-sm">Armá tu pedido</a></li>
     </ul>
@@ -353,7 +370,7 @@ footer p{font-size:14px}
 
   <section id="nosotras">
     <div class="wrap nosotras">
-      <div class="foto"><img src="img/v09.jpg" alt="Juli y Ro en el local con productos" loading="lazy"></div>
+      <div class="foto"><img src="img/nosotras.jpg" alt="Juli y Ro sonriendo en el local" loading="lazy"></div>
       <div>
         <span class="eyebrow">Quiénes somos</span>
         <span class="script">Juli &amp; Ro</span>
@@ -365,6 +382,28 @@ footer p{font-size:14px}
     </div>
   </section>
 
+  <section class="oscuro" id="puntos">
+    <div class="wrap puntos-grid">
+      <div>
+        <span class="eyebrow">Tarjeta de puntos</span>
+        <h2>Tus compras <em>suman</em></h2>
+        <p class="lead">Por cada compra que hacés en la página te tachamos un punto. Cuando completás los 10, tenés un beneficio.</p>
+        <ol class="pasos-m">
+          <li><b>1</b><span>Pedinos tu tarjeta y te damos un código.</span></li>
+          <li><b>2</b><span>Hacé tu pedido por la página y poné tu código.</span></li>
+          <li><b>3</b><span>Con cada compra confirmada te tachamos un punto.</span></li>
+          <li><b>4</b><span>Completá los 10 y pedí tu beneficio.</span></li>
+        </ol>
+        <a class="btn btn-oro" href="#" data-consulta="mi tarjeta de puntos">Quiero mi tarjeta</a>
+      </div>
+      <div class="tarjeta">
+        <div class="t-top"><b>Beauty Store</b><span id="p-tipo">Ejemplo</span></div>
+        <ul class="sellitos" id="sellitos" aria-hidden="true"></ul>
+        <p class="p-estado" id="p-estado" role="status"></p>
+        <form class="p-form" id="p-form" hidden><input id="p-cod" aria-label="Tu código de tarjeta" placeholder="Tu código" autocomplete="off" maxlength="20"><button class="btn btn-oro btn-sm">Ver mis puntos</button></form>
+      </div>
+    </div>
+  </section>
   <section class="mayor" id="mayorista">
     <div class="wrap mayor-box">
       <div>
@@ -435,7 +474,8 @@ footer p{font-size:14px}
       <div class="entrega" id="entrega" role="group" aria-label="Forma de entrega"><button type="button" data-e="Retiro en el local" aria-pressed="true">Retiro en el local</button><button type="button" data-e="Envío" aria-pressed="false">Envío</button></div>
     </div>
     <div class="campo" id="campo-dir" hidden><label for="p-dir">Dirección de envío</label><input id="p-dir" autocomplete="street-address"></div>
-    <div class="campo"><label for="p-nota">Comentario (opcional)</label><textarea id="p-nota" placeholder="Por ejemplo: la tintura en otro tono"></textarea></div>
+    <div class="campo" id="campo-cod" hidden><label for="p-cod2">Código de tarjeta de puntos (opcional)</label><input id="p-cod2" autocomplete="off" maxlength="20"></div>
+      <div class="campo"><label for="p-nota">Comentario (opcional)</label><textarea id="p-nota" placeholder="Por ejemplo: la tintura en otro tono"></textarea></div>
     <p class="error" id="p-error" role="alert"></p>
     <a class="btn btn-negro" id="enviar" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
     <p class="nota-p">Página de muestra: el pedido todavía no está conectado al número del local.</p>
@@ -449,6 +489,9 @@ footer p{font-size:14px}
   // PLANILLA DE PRODUCTOS: link de Google Sheets "Publicar en la web" en formato CSV.
   // Vacío (o si la planilla no carga) = se ven los productos de muestra que están escritos en la página.
   var PLANILLA="https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv";
+  // PUNTOS: link CSV de la hoja de puntos (columnas: codigo, puntos). Sin nombres ni teléfonos: la hoja publicada se puede leer.
+  // Vacío = se muestra la tarjeta de ejemplo, sin consulta.
+  var PUNTOS="";
   // Mayorista: desde cuántas unidades en total y cuánto % menos (a confirmar con Juli y Ro).
   var MAYOR_MIN=60, MAYOR_DESC=20;
   var HORARIO={0:null,1:[[9,14],[16,20]],2:[[9,14],[16,20]],3:[[9,14],[16,20]],4:[[9,14],[16,20]],5:[[9,14],[16,20]],6:[[9,14],[16,20]]};
@@ -614,9 +657,32 @@ footer p{font-size:14px}
     var c=cuentas();
     var lineas=Object.keys(pedido).map(function(k){var p=precioDe(k,c.may);return "• "+pedido[k]+" × "+k+(p!=null?" — "+plata(p*pedido[k]):"")}).join("\n");
     var tot=c.suma?"\nTotal: "+plata(c.suma)+(c.falta?" + productos a consultar":"")+(c.may?" (precio mayorista)":""):"";
-    this.href=waLink("Hola Beauty Store! Soy "+nom+" y quiero hacer este pedido"+(c.may?" MAYORISTA":"")+":\n"+lineas+tot+"\n\nEntrega: "+entrega+(entrega==="Envío"?" a "+dir:"")+(nota?"\nComentario: "+nota:""));
+    this.href=waLink("Hola Beauty Store! Soy "+nom+" y quiero hacer este pedido"+(c.may?" MAYORISTA":"")+":\n"+lineas+tot+"\n\nEntrega: "+entrega+(entrega==="Envío"?" a "+dir:"")+(codP()?"\nTarjeta de puntos: "+codP():"")+(nota?"\nComentario: "+nota:""));
   });
   pintar();
+
+  /* Tarjeta de puntos */
+  function codP(){return PUNTOS?$("#p-cod2").value.trim().toUpperCase():""}
+  function sellos(n){var u=$("#sellitos");u.innerHTML="";for(var i=1;i<=10;i++){var l=document.createElement("li");l.textContent=i;if(i<=n)l.className="on";u.appendChild(l)}}
+  sellos(3);$("#p-estado").textContent="Así se ve una tarjeta con 3 puntos";
+  if(PUNTOS){
+    $("#p-form").hidden=false;$("#campo-cod").hidden=false;
+    $("#p-form").addEventListener("submit",function(e){
+      e.preventDefault();var cod=$("#p-cod").value.trim().toUpperCase(),est=$("#p-estado");
+      var no=function(t){sellos(0);$("#p-tipo").textContent="";est.textContent=t};
+      if(!cod){no("Escribí tu código.");return}
+      est.textContent="Buscando…";
+      fetch(PUNTOS+(PUNTOS.indexOf("?")>-1?"&":"?")+"t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+        var f=csv(t),h=f[0].map(slug),ic=h.indexOf("codigo"),ip=h.indexOf("puntos");
+        if(ic<0||ip<0)throw 0;
+        var x=f.slice(1).filter(function(l){return String(l[ic]||"").trim().toUpperCase()===cod})[0];
+        if(!x){no("No encontramos ese código. Revisalo o escribinos.");return}
+        var n=Math.max(0,Math.min(10,parseInt(x[ip],10)||0));
+        sellos(n);$("#p-tipo").textContent=cod;$("#p-cod2").value=cod;
+        est.textContent=n>=10?"¡Completaste tu tarjeta! Escribinos para pedir tu beneficio.":"Tenés "+n+(n===1?" punto":" puntos")+". Te "+(10-n===1?"falta 1":"faltan "+(10-n))+".";
+      }).catch(function(){no("No pudimos consultar ahora. Probá en un rato.")});
+    });
+  }
 
   /* Test de ampollas */
   var actual=null;
