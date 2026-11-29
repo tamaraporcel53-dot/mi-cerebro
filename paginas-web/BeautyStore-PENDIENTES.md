@@ -1,0 +1,55 @@
+# Beauty Store — pendientes para entregar el MIÉRCOLES 2026-12-02
+
+Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: $190.000 con dominio · cobrada la 1.ª cuota de $95.000 (2026-11-28, según Tamy).
+
+## Ellas (Juli y Ro) — pasan todo el domingo 29 o el lunes 30
+- [ ] Lista completa: nombre, marca, categoría y precio
+- [ ] Foto de cada producto
+- [ ] WhatsApp para los pedidos
+- [ ] Reglas del mayorista: cantidad, si se mezclan, si el 20% es para todo
+- [ ] Envíos: zonas y costo
+- [ ] Nombre del dominio, segunda opción y a nombre de quién
+- [ ] Test capilar: qué producto va con cada tipo de pelo
+- [ ] ¿Siguen vendiendo los productos de la foto combinada? ¿Y el Complejo Nutritivo?
+- [ ] Tarjeta de puntos: beneficio, mínimo, si suman local y mayorista, si vencen, si arranca de nuevo
+- [ ] Confirmar dirección, horarios y medios de pago
+- [ ] El Gmail de cada una
+- [ ] Logo y foto original de las dos, si las tienen
+- [ ] OK a los cambios de la 1.ª ronda y si quieren sumar algo más
+
+## Tamy
+- [ ] Mandarles los mensajes con lo que falta
+- [ ] Definir con ellas la fecha de la 2.ª cuota ($95.000)
+- [ ] Crear la cuenta de Netlify (la contraseña la pone Tamy)
+- [ ] Subir una foto de prueba a Drive ("Cualquier persona con el enlace") y pasar el link
+- [ ] Dar el OK para publicar la hoja Puntos y tocar Aceptar en Chrome
+- [ ] Decirles que la tarjeta de puntos es un extra de regalo
+- [ ] Dar permiso de Editor en la planilla (recién con los datos reales cargados)
+
+## Claude (en esta página)
+- [ ] Filtro por marca y buscador
+- [ ] Corregir el texto de la portada ("te llega listo a nuestro WhatsApp") si Tamy da el OK
+- [ ] Achicar el apretado del botón "Armá tu pedido" del menú en compu
+- [ ] Verificar en nic.ar requisitos y precio del .com.ar
+- [ ] Probar Netlify y las fotos de Drive
+- [ ] Publicar y conectar la hoja Puntos; 100 códigos en 0 (sacar los 3 de ejemplo)
+- [ ] Cargar productos y fotos reales; sacar precios de ejemplo y la nota "MUESTRA"
+- [ ] Conectar el WhatsApp, mayorista, envíos y test
+- [ ] Sacar "Propuesta de diseño", "Página de muestra" y el título de propuesta
+- [ ] Prueba completa en celular y compu: pedido, mayorista, test, puntos, filtros
+- [ ] Publicar y conectar el dominio (el dominio puede quedar para después del miércoles)
+
+## Para entregar el miércoles
+- [ ] Link de la página
+- [ ] `Paso-a-paso-Beauty-Store.pdf` (actualizar si se prueba Drive o cambian los puntos)
+- [ ] Link de la planilla, con los permisos dados
+- [ ] Lista de códigos de puntos
+- [ ] Mensaje de entrega
+
+## Calendario
+| Día | Qué |
+|---|---|
+| Dom 29 | Filtro por marca y buscador · llega material |
+| Lun 30 | Límite para el material · Netlify · Drive · hoja Puntos |
+| Mar 1/12 | Cargar todo y probar |
+| **Mié 2/12** | **Última revisión y entrega** |
