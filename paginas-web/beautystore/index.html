@@ -79,8 +79,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-f
 .estado{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#D9D3C8;border:1px solid var(--linea-osc);border-radius:999px;padding:7px 16px 7px 12px;margin-bottom:24px}
 .estado i{width:8px;height:8px;border-radius:50%;background:#777;flex:none}
 .estado.abierto i{background:#5BBF7A;box-shadow:0 0 0 4px rgba(91,191,122,.18)}
-.hero .script{display:block;font:400 clamp(48px,6vw,74px)/1 var(--script);background:var(--oro-grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:8px}
-.hero h1{font-size:clamp(40px,5.6vw,70px);margin-bottom:22px}
+.hero h1{font-size:clamp(46px,6.6vw,88px);line-height:1;letter-spacing:.03em;margin:6px 0 14px;background:var(--oro-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .frase{display:block;font:400 clamp(22px,2.4vw,30px)/1.25 var(--serif);margin-bottom:20px}
+.hero .frase em{color:var(--oro)}
 .hero p{font-size:18.5px;color:#C9C2B6;max-width:42ch;margin-bottom:30px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
 .ventajas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;padding-top:26px;border-top:1px solid var(--linea-osc)}
@@ -265,8 +266,8 @@ footer p{font-size:14px}
     <div class="wrap hero-grid">
       <div>
         <span class="estado" id="estado"><i></i><span id="estado-txt">Lunes a sábado</span></span>
-        <span class="script">Beauty Store</span>
-        <h1>Tu pelo y tu piel, <em>en las mejores manos</em></h1>
+        <h1>BEAUTY STORE</h1>
+        <span class="frase">Tu pelo y tu piel, <em>en las mejores manos</em></span>
         <p>Productos capilares, belleza y perfumes elegidos por Juli y Ro. Armá tu pedido acá y te llega listo a nuestro WhatsApp.</p>
         <div class="hero-cta">
           <a href="#productos" class="btn btn-oro">Armá tu pedido</a>
