@@ -8,6 +8,9 @@ Metas: **10 propuestas** para negocios de estética (5 a la mañana y 5 a la tar
 - [ ] 5 propuestas. La 1.ª es New Look: ya está armada y sin enviar (falta que Tamy confirme desde el celu si newlook.com.ar/barberia anda)
 - [ ] Beauty Store: cuenta de Netlify y prueba
 
+- [ ] Tamy pasa los perfiles de las estéticas que la empezaron a seguir en Instagram (2026-11-29, según Tamy). Revisar que no estén en `clientes-la-plata.md`, elegir las mejores y ponerlas primero entre las 10: muestra + mensaje (los manda Tamy)
+- [ ] Si contestó la interesada del 3476: su muestra va temprano y cuenta entre las 10
+
 ## Tarde
 - [ ] 5 propuestas más
 - [ ] Beauty Store: dominio, foto de prueba en Drive, hoja Puntos
