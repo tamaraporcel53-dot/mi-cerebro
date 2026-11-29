@@ -51,6 +51,6 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 | Día | Qué |
 |---|---|
 | Dom 29 | Filtro por marca y buscador · llega material |
-| Lun 30 | Límite para el material · Netlify · Drive · hoja Puntos |
+| Lun 30 | (ver `PLAN-LUNES-2026-11-30.md`) Límite para el material · Netlify · Drive · hoja Puntos |
 | Mar 1/12 | Cargar todo y probar |
 | **Mié 2/12** | **Última revisión y entrega** |
