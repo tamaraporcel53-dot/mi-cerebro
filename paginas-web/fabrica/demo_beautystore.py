@@ -28,10 +28,10 @@ r('this.src="img/perfil.jpg"','this.src=FOTOS["perfil.jpg"]')
 s=re.sub(r'img/([\w-]+\.jpg)',lambda m:fotos[m.group(1)],s)
 r('  var CAT={},','  var FOTOS='+json.dumps(fotos)+';\n  var CAT={},')
 # WhatsApp no abre sin internet: muestra el mensaje ahi mismo
-r('  pintar();\n\n  /* Test de ampollas */','''  $("#enviar").addEventListener("click",function(e){if(e.defaultPrevented)return;e.preventDefault();var m=$("#demo-msg");m.textContent="ASÍ LES LLEGA POR WHATSAPP:"+String.fromCharCode(10,10)+decodeURIComponent(this.href.split("text=")[1]);m.hidden=false;m.scrollIntoView()});
+r('  pintar();\n\n  /* Tarjeta de puntos */','''  $("#enviar").addEventListener("click",function(e){if(e.defaultPrevented)return;e.preventDefault();var m=$("#demo-msg");m.textContent="ASÍ LES LLEGA POR WHATSAPP:"+String.fromCharCode(10,10)+decodeURIComponent(this.href.split("text=")[1]);m.hidden=false;m.scrollIntoView()});
   pintar();
 
-  /* Test de ampollas */''')
+  /* Tarjeta de puntos */''')
 r('<p class="nota-p">','<pre id="demo-msg" hidden style="white-space:pre-wrap;font:15px/1.5 sans-serif;background:#E4F7DA;color:#111;border-radius:12px;padding:16px;margin-top:16px"></pre><p class="nota-p">')
 s=re.sub(r'(<div class="propuesta">).*?</div>',r'\1<b>MUESTRA</b> · Los precios son de ejemplo</div>',s,count=1)
 open('BeautyStore-demo-sin-internet.html','w',encoding='utf-8').write(s)
