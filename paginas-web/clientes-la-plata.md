@@ -92,3 +92,7 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 > Vi el Instagram de [NOMBRE] y me encantó lo que hacen. Les armé una muestra de cómo podría ser su página: con los servicios y precios, reserva de turnos que les llega directo al WhatsApp y el cartel de "abierto ahora".
 > Te dejo el ejemplo para que lo mires desde el celu: [LINK]
 > Si te gusta, la adapto con sus fotos, colores y datos. ¿Te paso precio?
+
+## Interesada por la historia del 2026-11-28 (nombre y negocio sin saber)
+
+- 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). Mensaje para pedirle los datos armado, sin confirmar que se envió. Si contesta: armar la muestra el lunes 30 temprano (cuenta como una de las 10 del plan).
