@@ -93,9 +93,10 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 > Te dejo el ejemplo para que lo mires desde el celu: [LINK]
 > Si te gusta, la adapto con sus fotos, colores y datos. ¿Te paso precio?
 
-## Velvet Glow (interesada por la historia del 2026-11-28; nombre de la chica sin saber)
+## Velvet Glow (interesada por la historia del 2026-11-28; se llama Nara)
 
 - 2026-11-29: según Tamy, respondió la historia "¿Querés ver cómo quedaría tu página?" y dejó su WhatsApp (característica 3476, de otra zona). **Mensaje pidiéndole los datos enviado por Tamy el 2026-11-29.** Contestó el mismo día. Muestra: lunes 30 temprano (cuenta como una de las 10).
 - Datos que mandó ella (2026-11-29): marca "velvet glow"; uñas. Precios al 2026-11-29: semipermanente $20.000 · kapping $22.000 · soft gel $24.000 · polygel $26.000. También hace press on (sin precio). Colores rosa y bordó. Puerto General San Martín (Santa Fe), barrio La Pedrera; atiende en su casa (no poner dirección exacta). Quiere: pedir turno, pedir press on y ver precios.
-- Falta: fotos y logo (los manda ella), Instagram, días y horarios, precio y talles de press on, si hace envíos.
+- Falta (actualizado 2026-11-29): ver la última línea de esta ficha.
 - 2026-11-29: mandó fotos, copiadas en `Descargas/Velvet Glow` (11 archivos, 9 distintas: 6 de manos y 3 de press on). Falta el logo en archivo. En la tarjeta de los press on se lee Instagram `velvetglow.studio._` y un WhatsApp con característica 341, distinto del 3476: preguntar cuál va en la página (sin confirmar ambos). Dos fotos muestran Hello Kitty (personaje con marca registrada): no usarlas de portada; preferir la de lunares.
+- 2026-11-29, contestó: se llama Nara · Instagram `velvetglow.studio._` confirmado por ella · atiende lunes a viernes de 14 a 20 · hace envíos de press on · "los precios van dependiendo del diseño" (se entiende que habla de los press on; sin confirmar) → en la página: "precio según el diseño, consultá". Sigue faltando: cuál WhatsApp va (3476 o 341), logo en archivo, si son a medida o por talle, zonas y costo de envío.
