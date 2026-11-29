@@ -588,7 +588,7 @@ footer p{font-size:14px}
         var m=slug(col(fila,"mostrar"));if(m==="no")return;
         var cs=col(fila,"categoria").split(/[,;\/]/).map(function(s){return s.trim()}).filter(Boolean);
         cs.forEach(function(c){var s=slug(c);if(!vistas[s]){vistas[s]=1;cats.push([s,c.charAt(0).toUpperCase()+c.slice(1)])}});
-        lista.push({nombre:nombre,marca:col(fila,"marca"),desc:col(fila,"descripcion"),precio:num(col(fila,"precio")),mayor:num(col(fila,"precio-mayorista")),cats:cs.map(slug),foto:foto(col(fila,"foto")),agotado:m==="agotado"});
+        lista.push({nombre:nombre,marca:col(fila,"marca"),desc:col(fila,"descripcion"),precio:num(col(fila,"precio")),mayor:num(col(fila,"precio-mayorista")),cats:cs.map(slug),foto:foto(col(fila,"foto")),agotado:/^(agotad|sin-stock|sin-|0$)/.test(m)});
       });
       if(!lista.length)return;
       CAT={};pedido={};conPlanilla=true;

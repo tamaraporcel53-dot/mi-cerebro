@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><title>Cómo manejar su página · Beauty Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Jost:wght@300;400;500&display=block" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box;margin:0;padding:0}
+body{font:300 11.5pt/1.42 Jost;color:#111;-webkit-print-color-adjust:exact}
+.hoja{width:210mm;height:296.5mm;overflow:hidden;display:flex;flex-direction:column;page-break-after:always}.hoja:last-child{page-break-after:auto}
+header{background:#111;color:#fff;height:36mm;padding:0 18mm;display:flex;align-items:center;justify-content:space-between}
+header .l{width:62mm;height:36mm;overflow:hidden;position:relative}header .l img{position:absolute;width:104mm;left:-31mm;top:-38mm;mix-blend-mode:lighten}
+header div{text-align:right}header small{font:400 8.5pt Jost;letter-spacing:.22em;text-transform:uppercase}header h1{font:italic 400 27pt/1.15 "Cormorant Garamond"}
+main{flex:1;padding:9mm 18mm;display:flex;flex-direction:column;justify-content:space-between}
+h2{font:500 14pt/1.2 Jost;margin-bottom:2mm}h2 i{font-style:normal;display:inline-grid;place-items:center;width:8mm;height:8mm;border-radius:50%;background:#111;color:#fff;font-size:11pt;margin-right:3mm}
+b{font-weight:500}ol{padding-left:6mm}li{padding:.5mm 0}
+code{font:500 10.5pt Consolas,monospace;background:#efefec;padding:.3mm 2mm;border-radius:1mm}
+table{border-collapse:collapse;width:100%;font-size:10.5pt;margin-top:2mm}td,th{border:1px solid #cfcfca;padding:1.5mm 2.5mm;text-align:left}th{background:#efefec;font-weight:500}
+.caja{background:#f3f3f1;padding:5mm 6mm}footer{background:#111;color:#fff;padding:4.5mm 18mm;display:flex;justify-content:space-between;font-size:9.5pt}
+</style><body>
+<div class="hoja"><header><span class="l"><img src="logo-opcion-2.png"></span><div><small>Paso a paso</small><h1>Beauty Store</h1><small>Su planilla de productos</small></div></header>
+<main>
+<p>Todo lo que se ve en su página sale de una planilla de Google. <b>Lo que cambian ahí, cambia en la página.</b></p>
+<section><h2><i>1</i>Entrar (una sola vez)</h2><ol><li>Bajen la app gratis <b>Hojas de cálculo de Google</b>.</li><li>Ábranla con <b>el Gmail que me pasaron</b>.</li><li>Entren al link de la planilla. Abajo hay dos hojas: <b>Hoja 1</b> (productos) y <b>Puntos</b>.</li></ol></section>
+<section class="caja"><h2><i>2</i>Todas las noches: el stock</h2><p>En la <b>Hoja 1</b>, busquen el producto y vayan a la columna <code>mostrar</code>:</p>
+<table><tr><th>Escriben</th><th>Qué pasa en la página</th></tr><tr><td><code>si</code></td><td>Se ve y se puede pedir</td></tr><tr><td><code>agotado</code></td><td>Se ve con el cartel “Sin stock” y no se puede pedir</td></tr><tr><td><code>no</code></td><td>No aparece</td></tr></table>
+<ol style="margin-top:3mm"><li>Lo que <b>se terminó</b>: pongan <code>agotado</code>.</li><li>Lo que <b>volvió a entrar</b>: pongan <code>si</code>.</li><li>Esperen <b>unos 5 minutos</b>, recarguen la página y revisen.</li></ol></section>
+<section><h2><i>3</i>Cambiar un precio</h2><p>En la columna <code>precio</code>, escriban solo el número, <b>sin puntos, comas ni signo $</b>.<br>Bien: <code>12500</code> &nbsp; Mal: <code>12,500</code></p><p>La columna <code>precio mayorista</code> es opcional. Si queda vacía, se calcula solo el descuento mayorista.</p></section>
+<section><h2><i>4</i>Sacar un producto</h2><p>No borren la fila: pongan <code>no</code> en <code>mostrar</code>. Así, si vuelve, solo ponen <code>si</code>.</p></section>
+</main><footer><span>Tamy · Diseño Web</span><span>WhatsApp 221 682-1759</span></footer></div>
+
+<div class="hoja"><header><span class="l"><img src="logo-opcion-2.png"></span><div><small>Paso a paso</small><h1>Beauty Store</h1><small>Productos nuevos y puntos</small></div></header>
+<main>
+<section><h2><i>5</i>Agregar un producto nuevo</h2><p>En la <b>Hoja 1</b>, en la primera fila vacía de abajo, completen:</p>
+<table><tr><th>nombre</th><td>El nombre. Que no haya dos iguales: si cambia el tamaño, aclárenlo</td></tr><tr><th>marca</th><td>La marca</td></tr><tr><th>descripcion</th><td>Una frase corta</td></tr><tr><th>precio</th><td>Solo el número</td></tr><tr><th>categoria</th><td>Escrita igual que en los otros. Si va en dos, con coma: Capilar, Ampollas</td></tr><tr><th>foto</th><td>La dejan vacía y me mandan la foto por WhatsApp. Mientras, se ve su logo</td></tr><tr><th>mostrar</th><td>si</td></tr></table></section>
+<section><h2><i>6</i>Tarjeta de puntos</h2><ol><li>Clienta nueva: en la hoja <b>Puntos</b> agreguen una fila con un <b>código</b> (por ejemplo BS-7K2) y <code>0</code> en puntos. Pásenle el código.</li><li>Cuando <b>confirman una compra</b> con ese código, sumen 1: de <code>3</code> pasa a <code>4</code>.</li><li>Al llegar a <code>10</code>, la clienta ve que completó la tarjeta.</li></ol><p><b>Nunca pongan nombres ni teléfonos en la planilla</b>, porque se puede leer desde internet. Anoten aparte de quién es cada código.</p></section>
+<section class="caja"><h2>Para que no se rompa nada</h2><ol><li>No cambien los títulos de la <b>primera fila</b>.</li><li>No cambien el nombre de las hojas ni agreguen columnas.</li><li>No pasen el link de la planilla.</li><li>No anoten costos ni datos privados.</li><li>Si borran algo sin querer, no sigan tocando y avísenme: se puede recuperar.</li></ol></section>
+<section><h2>Su rutina de cada noche</h2><p>☐ Marqué lo agotado &nbsp;&nbsp; ☐ Activé lo que entró &nbsp;&nbsp; ☐ Revisé precios<br>☐ Sumé los puntos de las compras confirmadas &nbsp;&nbsp; ☐ Miré la página a los 5 minutos</p></section>
+</main><footer><span>Tamy · Diseño Web</span><span>WhatsApp 221 682-1759</span></footer></div>
+</body></html>
