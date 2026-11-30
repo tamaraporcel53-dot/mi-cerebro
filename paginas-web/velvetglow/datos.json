@@ -1,0 +1,17 @@
+{"nombre":"Velvet Glow","carpeta":"Velvet Glow","subtitulo":"Nails & Press on","instagram":"velvetglow.studio._","estilo":"claro",
+"colores":{"primario":"#A8325E","oscuro":"#5E1733","fondo":"#FFFFFF","fondo2":"#FCEBF0","texto":"#3A1523"},
+"descripcion":"Velvet Glow: uñas y press on en Puerto General San Martín, Santa Fe.","nota_propuesta":"Con tus fotos y tus precios · Todo se puede cambiar",
+"cargado_confirmado":false,
+"hero":{"antetitulo":"Nails & Press on","titulo":"Uñas con *brillo propio*","texto":"Semipermanente, kapping, soft gel, polygel y press on, por Nara.","foto":"satin.jpg","foto_alt":"Uñas rosadas con detalles dorados","foto2":"puntas.jpg","foto2_alt":"Uñas rosas con puntas doradas","chips":["Semipermanente","Kapping","Soft gel","Polygel","Press on con envío"]},
+"servicios_titulo":"Servicios y *precios*","servicios_texto":"Elegí lo que te querés hacer y pedí tu turno en un minuto.",
+"servicios":[
+{"nombre":"Semipermanente","texto":"Color con brillo sobre tu uña natural.","precio":"$ 20.000","precio_detalle":"Precio"},
+{"nombre":"Kapping","texto":"Una capa que refuerza tu uña natural.","precio":"$ 22.000","precio_detalle":"Precio"},
+{"nombre":"Soft gel","texto":"Extensión con tips de gel, del largo que te guste.","precio":"$ 24.000","precio_detalle":"Precio"},
+{"nombre":"Polygel","texto":"Uñas esculpidas, para jugar con largo y diseño.","precio":"$ 26.000","precio_detalle":"Precio"}],
+"galeria":["puntas.jpg","satin.jpg","flores.jpg","negras.jpg","claras.jpg","doradas.jpg"],"galeria_titulo":"Mis *trabajos*",
+"datos_contacto":[["Zona","Puerto General San Martín, Santa Fe"],["WhatsApp","341 375-0228"],["Instagram","@velvetglow.studio._"],["Envíos","Press on"]],
+"horario":{"1":[[14,20]],"2":[[14,20]],"3":[[14,20]],"4":[[14,20]],"5":[[14,20]]},
+"horario_texto":[["Lunes a viernes","14 a 20 h","1,2,3,4,5"],["Sábados y domingos","Cerrado","6,0"]],
+"visita_titulo":"Te *espero*","reserva_texto":"Elegí servicio, día y horario. El pedido me llega por WhatsApp y te confirmo el turno.",
+"reserva":"whatsapp","whatsapp":"5493413750228","saludo":"¡Hola Nara!","pie":"Puerto General San Martín, Santa Fe · Lunes a viernes de 14 a 20 h · @velvetglow.studio._"}

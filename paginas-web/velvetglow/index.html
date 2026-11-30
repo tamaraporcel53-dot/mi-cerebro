@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velvet Glow · Propuesta de diseño</title>
+<meta name="description" content="Velvet Glow: uñas y press on en Puerto General San Martín, Santa Fe.">
+<meta name="theme-color" content="#A8325E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Lobster&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Plantilla de propuestas. Los colores y letras salen de datos.json; el estilo (claro, retro, oscuro, moderno) cambia los detalles. */
+:root{
+  --primario:#A8325E;
+  --oscuro:#5E1733;
+  --fondo:#FFFFFF;
+  --fondo2:#FCEBF0;
+  --texto:#3A1523;
+  --suave:#856E77;
+  --sobre-primario:#FFFFFF;
+  --linea:#E5D1D7;
+  --blanco:#FFFFFF;
+  --error:#A3243B;
+  --display:"Cormorant Garamond", Georgia, serif;
+  --texto-f:"Jost", "Segoe UI", sans-serif;
+  --radio:24px;
+  --max:1180px;
+  color-scheme:light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{background:var(--fondo);color:var(--texto);font:400 16.5px/1.7 var(--texto-f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--primario);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(20px,5vw);padding-right:max(20px,5vw)}
+@media (min-width:1300px){.wrap{padding-left:40px;padding-right:40px}}
+section{padding-block:clamp(66px,8vw,112px)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance;}
+h2{font-size:clamp(34px,4.6vw,56px)}
+h1 em,h2 em{font-style:italic;color:var(--primario)}
+.eyebrow{display:inline-block;font:600 12px var(--texto-f);letter-spacing:.26em;text-transform:uppercase;color:var(--primario);margin-bottom:14px}
+.lead{color:var(--suave);font-size:17.5px;max-width:54ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 14.5px var(--texto-f);letter-spacing:.04em;text-decoration:none;border:2px solid var(--primario);cursor:pointer;transition:background .25s,color .25s,transform .2s;background:transparent;color:var(--primario)}
+.btn:hover{transform:translateY(-2px)}
+.btn-lleno{background:var(--primario);color:var(--sobre-primario)}
+.btn-lleno:hover{background:var(--oscuro);border-color:var(--oscuro)}
+.btn-sm{min-height:42px;padding:0 18px;font-size:13.5px}
+.alt{background:var(--fondo2)}
+
+.propuesta{background:var(--oscuro);color:var(--sobre-primario);font-size:13px;text-align:center;padding:8px 16px;opacity:.97}
+.propuesta b{font-weight:700}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--linea)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:50px;height:50px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--primario)}
+.logo b{display:block;font:500 23px/1.05 var(--display);color:var(--texto)}
+.logo small{display:block;font:500 10.5px var(--texto-f);letter-spacing:.26em;text-transform:uppercase;color:var(--primario);margin-top:4px}
+.menu{display:flex;align-items:center;gap:26px;list-style:none}
+.menu a:not(.btn){text-decoration:none;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.menu a:not(.btn):hover{border-color:var(--primario)}
+.burger{display:none;width:46px;height:46px;border:0;background:none;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--texto);margin:6px auto;transition:transform .3s,opacity .3s}
+
+/* Hero */
+.hero{background:var(--fondo2);overflow:hidden;padding-block:clamp(50px,6vw,90px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,70px);align-items:center}
+.estado{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--suave);background:var(--fondo);border-radius:999px;padding:7px 16px 7px 12px;margin-bottom:22px;border:1px solid var(--linea)}
+.estado i{width:8px;height:8px;border-radius:50%;background:#A9A2A6;flex:none}
+.estado.abierto i{background:#3F8A5A;box-shadow:0 0 0 4px rgba(63,138,90,.18)}
+.hero .antetitulo{display:block;font:italic 400 clamp(22px,2.4vw,28px) var(--display);color:var(--primario);margin-bottom:10px}
+.hero h1{font-size:clamp(42px,6vw,80px);margin-bottom:22px}
+.hero p{font-size:18.5px;color:var(--suave);max-width:42ch;margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:30px}
+.chips li{background:var(--fondo);border:1px solid var(--linea);border-radius:999px;padding:6px 14px;font-size:14px}
+.fotos{position:relative;max-width:500px;width:100%;margin:0 auto;aspect-ratio:1/1.08}
+.fotos .f{position:absolute;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.fotos .f img{width:100%;height:100%;object-fit:cover}
+.fotos .f1{width:68%;height:82%;right:0;top:0;border-radius:999px 999px var(--radio) var(--radio)}
+.fotos .f2{width:46%;height:46%;left:0;bottom:0;border-radius:50%;border:6px solid var(--fondo2)}
+.fotos .dato{position:absolute;left:4%;top:8%;background:var(--fondo);border-radius:18px;padding:12px 16px;box-shadow:0 18px 30px -18px rgba(0,0,0,.45);font-size:13.5px;line-height:1.3;color:var(--suave);max-width:190px}
+.fotos .dato b{display:block;font:500 24px var(--display);color:var(--primario)}
+
+/* Servicios */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px 60px;flex-wrap:wrap;margin-bottom:44px}
+.servs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px}
+.serv{background:var(--fondo);border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.serv:hover{transform:translateY(-5px);box-shadow:0 26px 44px -30px rgba(0,0,0,.45)}
+.serv figure{aspect-ratio:4/5;overflow:hidden}
+.serv figure img{width:100%;height:100%;object-fit:cover}
+.serv .info{padding:20px;display:flex;flex-direction:column;flex:1}
+.serv h3{font-size:24px;margin-bottom:6px}
+.serv p{font-size:15px;color:var(--suave);margin-bottom:14px}
+.serv ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px;flex:1;align-content:flex-start}
+.serv ul li{font-size:12.5px;background:var(--fondo2);border-radius:999px;padding:4px 11px}
+.serv .precio{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--linea);padding-top:12px;margin-bottom:14px;font-size:13.5px;color:var(--suave)}
+.serv .precio b{font:500 22px var(--display);color:var(--texto)}
+
+/* Antes y después */
+.ad-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:0 auto;position:relative}
+.cara{position:relative;border-radius:var(--radio);overflow:hidden;aspect-ratio:9/16;background:#111 no-repeat;background-size:200% auto;transition:opacity .3s}
+.cara.antes{background-position:0% 55%}
+.cara.despues{background-position:100% 55%;box-shadow:0 0 0 3px var(--primario)}
+.cara .et{position:absolute;left:12px;bottom:12px;font:600 12px var(--texto-f);letter-spacing:.18em;text-transform:uppercase;background:rgba(0,0,0,.7);color:#fff;padding:6px 12px;border-radius:999px}
+.cara.despues .et{background:var(--primario);color:var(--sobre-primario)}
+.par.cambiando .cara{opacity:.2}
+.miniaturas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:24px}
+.miniaturas button{aspect-ratio:1;border-radius:12px;border:2px solid transparent;padding:0;cursor:pointer;background-size:200% auto;background-position:100% 50%}
+.miniaturas button[aria-pressed="true"]{border-color:var(--primario)}
+.navpar{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:16px;font-size:14.5px;color:var(--suave)}
+.navpar button{width:44px;height:44px;border-radius:50%;border:2px solid var(--primario);background:var(--fondo);color:var(--primario);cursor:pointer;font-size:18px}
+
+/* Galería */
+.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.galeria div{aspect-ratio:1;border-radius:var(--radio);overflow:hidden}
+.galeria img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galeria div:hover img{transform:scale(1.05)}
+
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.sobre .foto{border-radius:var(--radio);overflow:hidden;aspect-ratio:4/5;max-width:460px}
+.sobre .foto img{width:100%;height:100%;object-fit:cover}
+.sobre p{color:var(--suave);margin-bottom:14px;max-width:54ch}
+.datos{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:24px;padding-top:22px;border-top:1px solid var(--linea)}
+.datos b{display:block;font:500 30px var(--display);color:var(--primario)}
+.datos span{font-size:14px;color:var(--suave)}
+
+/* Visitanos */
+.visita-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px;margin-top:40px}
+.panel{background:var(--fondo);border:1px solid var(--linea);border-radius:var(--radio);padding:26px}
+.panel h3{font-size:22px;margin-bottom:14px}
+.lista{list-style:none}
+.lista li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--linea);font-size:15px}
+.lista li:last-child{border-bottom:0}
+.lista span{color:var(--suave)}
+.lista b{text-align:right;font-weight:600}
+.lista li.hoy span,.lista li.hoy b{color:var(--primario)}
+.panel .btn{margin-top:16px;width:100%}
+
+/* Reserva */
+.reserva-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:start}
+.form{background:var(--fondo);border:1px solid var(--linea);border-radius:var(--radio);padding:clamp(22px,4vw,38px);box-shadow:0 40px 70px -50px rgba(0,0,0,.45)}
+.campo{margin-bottom:16px}
+.campo label,.campo .label{display:block;font-weight:600;font-size:14.5px;margin-bottom:8px}
+.campo input,.campo select,.campo textarea{width:100%;height:50px;padding:0 14px;border:1.5px solid var(--linea);border-radius:14px;font:16px var(--texto-f);color:var(--texto);background:var(--fondo)}
+.campo textarea{height:84px;padding:10px 14px;resize:vertical}
+.campo input:focus,.campo select:focus,.campo textarea:focus{border-color:var(--primario);outline:none}
+.franjas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.franjas button{height:46px;border:1.5px solid var(--linea);border-radius:12px;background:var(--fondo);cursor:pointer;font-weight:600}
+.franjas button[aria-pressed="true"]{background:var(--primario);border-color:var(--primario);color:var(--sobre-primario)}
+.error{color:var(--error);font-size:14.5px;min-height:22px;margin:4px 0 10px;font-weight:600}
+.mensaje-listo{white-space:pre-wrap;background:var(--fondo2);border-radius:14px;padding:14px;margin:12px 0;font-size:15px}
+
+footer{background:var(--oscuro);color:var(--sobre-primario);padding-block:50px 34px;text-align:center}
+footer .logo{justify-content:center;margin-bottom:12px}
+footer .logo b{color:var(--sobre-primario)}
+footer .logo small{color:var(--sobre-primario);opacity:.8}
+footer p{font-size:14.5px;opacity:.85}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#2F7D57;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.55)}
+.wa svg{width:28px;height:28px}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:880px){
+  .burger{display:block}
+  .menu{position:absolute;top:78px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--fondo);padding:8px max(20px,5vw) 24px;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);transform:translateY(-10px);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+  .menu.open{opacity:1;transform:none;pointer-events:auto}
+  .menu li a:not(.btn){display:block;padding:14px 0;border-bottom:1px solid var(--linea)}
+  .menu li:last-child{margin-top:16px}
+  .menu .btn{width:100%}
+  .burger.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .hero-grid,.ad-grid,.sobre-grid,.reserva-grid{grid-template-columns:1fr}
+  .fotos{max-width:380px}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .servs{grid-template-columns:1fr 1fr;gap:12px}
+  .serv .info{padding:14px}
+  .serv h3{font-size:19px}
+  .serv p,.serv ul{display:none}
+  .galeria{grid-template-columns:1fr 1fr}
+  .logo b{font-size:20px}
+}
+.logo b{font-family:Lobster,cursive!important;font-weight:400!important;font-size:30px!important;color:var(--primario)}footer .logo b{color:#fff}
+.hero{background:linear-gradient(150deg,#FCEBF0,#F6CFDC)}.serv{border-top:4px solid var(--primario)}.serv .info{padding:26px}.serv h3{font-size:30px}.serv ul{display:none}.serv p{flex:1}.serv .precio b{font-size:30px;color:var(--primario)}
+.fotos .f2{border-color:#fff}.galeria .g-claras img{object-position:20% 60%}
+#presson{background:var(--oscuro);color:#fff}#presson .eyebrow,#presson h2 em{color:#F7B9CC}#presson .lead{color:#F3D5DF;margin:14px 0 22px}.po{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:center}.po .pf{border-radius:24px;overflow:hidden;aspect-ratio:4/5}.po .pf img{width:100%;height:100%;object-fit:cover}
+.pfila{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid #ffffff30}.pfila div:first-child{flex:1}.pfila b{display:block;font-size:18px}.pfila small{color:#F7B9CC;font-size:16px}.cant{display:flex;align-items:center;gap:6px}.cant button{width:44px;height:44px;border-radius:50%;border:1.5px solid #F7B9CC;background:none;color:#fff;font-size:20px;cursor:pointer}.cant span{min-width:26px;text-align:center}
+#presson .campo{margin-top:18px}#presson .franjas{grid-template-columns:1fr 1fr}#presson .franjas button{color:var(--texto)}#presson .franjas button[aria-pressed=true]{background:#F7B9CC;border-color:#F7B9CC}#po-total{font:500 30px var(--display);margin:18px 0 4px}#po-err{color:#FFD0DC;min-height:24px;font-weight:600}#presson .btn{background:#F7B9CC;border-color:#F7B9CC;color:#5E1733;width:100%}
+@media(max-width:880px){.po{grid-template-columns:1fr}.po .pf{max-width:380px}}@media(max-width:620px){.servs{grid-template-columns:1fr}.serv p{display:block}.logo b{font-size:27px!important}}
+</style>
+</head>
+<body>
+
+<div class="propuesta"><b>Propuesta de diseño</b> para Velvet Glow · Con tus fotos y tus precios · Todo se puede cambiar</div>
+
+<header id="header">
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="#inicio" class="logo" aria-label="Velvet Glow, ir al inicio"><span><b>Velvet Glow</b><small>Nails &amp; Press on</small></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu"><li><a href="#servicios">Servicios</a></li><li><a href="#presson">Press on</a></li><li><a href="#trabajos">Trabajos</a></li><li><a href="#visitanos">Contacto</a></li><li><a href="#reservar" class="btn btn-lleno btn-sm">Pedir turno</a></li></ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="estado" id="estado"><i></i><span id="estado-txt">Pedí tu turno</span></span>
+        <span class="antetitulo">Nails &amp; Press on</span>
+        <h1>Uñas con <em>brillo propio</em></h1>
+        <p>Semipermanente, kapping, soft gel, polygel y press on, por Nara.</p>
+        <div class="hero-cta"><a href="#reservar" class="btn btn-lleno">Pedir turno</a><a href="#presson" class="btn">Pedir press on</a></div>
+        <ul class="chips"><li>Semipermanente</li><li>Kapping</li><li>Soft gel</li><li>Polygel</li><li>Press on con envío</li></ul>
+      </div>
+      <div class="fotos">
+        <div class="f f1"><img src="img/satin.jpg" alt="Uñas rosadas con detalles dorados"></div>
+        <div class="f f2"><img src="img/puntas.jpg" alt="Uñas rosas con puntas doradas" loading="lazy"></div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="wrap">
+      <div class="head"><div><span class="eyebrow">Servicios</span><h2>Servicios y <em>precios</em></h2></div><p class="lead">Elegí lo que te querés hacer y pedí tu turno en un minuto.</p></div>
+      <div class="servs"><article class="serv"><div class="info"><h3>Semipermanente</h3><p>Color con brillo sobre tu uña natural.</p><ul></ul><div class="precio"><span>Precio</span><b>$ 20.000</b></div><a class="btn btn-sm" href="#reservar" data-servicio="Semipermanente">Reservar</a></div></article><article class="serv"><div class="info"><h3>Kapping</h3><p>Una capa que refuerza tu uña natural.</p><ul></ul><div class="precio"><span>Precio</span><b>$ 22.000</b></div><a class="btn btn-sm" href="#reservar" data-servicio="Kapping">Reservar</a></div></article><article class="serv"><div class="info"><h3>Soft gel</h3><p>Extensión con tips de gel, del largo que te guste.</p><ul></ul><div class="precio"><span>Precio</span><b>$ 24.000</b></div><a class="btn btn-sm" href="#reservar" data-servicio="Soft gel">Reservar</a></div></article><article class="serv"><div class="info"><h3>Polygel</h3><p>Uñas esculpidas, para jugar con largo y diseño.</p><ul></ul><div class="precio"><span>Precio</span><b>$ 26.000</b></div><a class="btn btn-sm" href="#reservar" data-servicio="Polygel">Reservar</a></div></article></div>
+      
+    </div>
+  </section>
+
+  
+  <section id="presson"><div class="wrap po"><div class="pf"><img src="img/presson.jpg" alt="Set de press on de Velvet Glow con lunares rosas" loading="lazy"></div><div><span class="eyebrow" id="po-pedido">Press on</span><h2>Armá tu <em>pedido</em></h2><p class="lead">Elegí tus sets y mandame el pedido por WhatsApp. También hago envíos.</p><div class="pfila" data-n="Lisas" data-p="6000"><div><b>Lisas</b><small>$ 6.000</small></div><div class="cant"><button type="button" data-d="-1" aria-label="Quitar Lisas">−</button><span aria-live="polite">0</span><button type="button" data-d="1" aria-label="Agregar Lisas">+</button></div></div><div class="pfila" data-n="Con diseño" data-p="10000"><div><b>Con diseño</b><small>$ 10.000</small></div><div class="cant"><button type="button" data-d="-1" aria-label="Quitar Con diseño">−</button><span aria-live="polite">0</span><button type="button" data-d="1" aria-label="Agregar Con diseño">+</button></div></div><div class="pfila" data-n="Con diseño cargado" data-p=""><div><b>Con diseño cargado</b><small>Precio a consultar</small></div><div class="cant"><button type="button" data-d="-1" aria-label="Quitar Con diseño cargado">−</button><span aria-live="polite">0</span><button type="button" data-d="1" aria-label="Agregar Con diseño cargado">+</button></div></div><div class="campo"><span class="label">¿Cómo lo recibís?</span><div class="franjas" id="po-ent"><button type="button" data-e="Retiro" aria-pressed="false">Lo retiro</button><button type="button" data-e="Envío" aria-pressed="false">Envío</button></div></div><div class="campo"><label for="po-nom">Tu nombre</label><input id="po-nom" autocomplete="name"></div><div class="campo"><label for="po-nota">¿Qué diseño te gustaría? (opcional)</label><input id="po-nota"></div><p id="po-total">Total: $ 0</p><p id="po-err" role="alert"></p><a class="btn" id="po-enviar" href="#" target="_blank" rel="noopener">Pedir por WhatsApp</a></div></div></section><section id="trabajos"><div class="wrap"><div class="head"><div><span class="eyebrow">Trabajos</span><h2>Mis <em>trabajos</em></h2></div></div>
+<div class="galeria"><div><img src="img/puntas.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div><div><img src="img/satin.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div><div><img src="img/flores.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div><div><img src="img/negras.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div><div class="g-claras"><img src="img/claras.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div><div><img src="img/doradas.jpg" alt="Trabajo de Velvet Glow" loading="lazy"></div></div><div style="display:flex;justify-content:center;margin-top:22px"><a class="btn" href="https://www.instagram.com/velvetglow.studio._/" target="_blank" rel="noopener">Ver más en @velvetglow.studio._</a></div></div></section>
+  
+
+  <section class="alt" id="visitanos">
+    <div class="wrap">
+      <span class="eyebrow">Contacto</span>
+      <h2>Te <em>espero</em></h2>
+      <div class="visita-grid"><div class="panel"><h3>Dónde estoy</h3><ul class="lista"><li><span>Zona</span><b>Puerto General San Martín, Santa Fe</b></li><li><span>WhatsApp</span><b>341 375-0228</b></li><li><span>Instagram</span><b>@velvetglow.studio._</b></li><li><span>Envíos</span><b>Press on</b></li></ul></div><div class="panel"><h3>Horarios</h3><ul class="lista"><li data-dias="1,2,3,4,5"><span>Lunes a viernes</span><b>14 a 20 h</b></li><li data-dias="6,0"><span>Sábados y domingos</span><b>Cerrado</b></li></ul><a class="btn btn-lleno btn-sm" href="#reservar">Pedir turno</a></div></div>
+    </div>
+  </section>
+
+  <section id="reservar">
+    <div class="wrap reserva-grid">
+      <div>
+        <span class="eyebrow">Turnos</span>
+        <h2>Pedí tu <em>turno</em></h2>
+        <p class="lead" style="margin-top:14px">Elegí servicio, día y horario. El pedido me llega por WhatsApp y te confirmo el turno.</p>
+      </div>
+      <form class="form" id="form" novalidate>
+        <div class="campo"><label for="r-serv">¿Qué te querés hacer?</label><select id="r-serv"><option>Semipermanente</option><option>Kapping</option><option>Soft gel</option><option>Polygel</option><option>Quiero que me asesoren</option></select></div>
+        <div class="campo"><label for="r-fecha">¿Qué día te queda bien?</label><input type="date" id="r-fecha"></div>
+        <div class="campo"><span class="label" id="lbl-f">¿Qué horario te queda mejor?</span><div class="franjas" id="franjas" role="group" aria-labelledby="lbl-f"><button type="button" data-f="14 a 16" aria-pressed="false">14 a 16 h</button><button type="button" data-f="16 a 18" aria-pressed="false">16 a 18 h</button><button type="button" data-f="18 a 20" aria-pressed="false">18 a 20 h</button></div></div>
+        <div class="campo"><label for="r-nombre">Tu nombre</label><input id="r-nombre" autocomplete="name"></div>
+        <div class="campo"><label for="r-nota">Comentario (opcional)</label><textarea id="r-nota" placeholder="Contame el diseño o color que te gusta"></textarea></div>
+        <p class="error" id="r-error" role="alert"></p>
+        <div class="mensaje-listo" id="r-listo" hidden></div>
+        <a class="btn btn-lleno" id="r-enviar" href="#" target="_blank" rel="noopener" style="width:100%">Enviar por WhatsApp</a>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="#inicio" class="logo"><span><b>Velvet Glow</b><small>Nails &amp; Press on</small></span></a>
+  <p>Puerto General San Martín, Santa Fe · Lunes a viernes de 14 a 20 h · @velvetglow.studio._</p>
+  <p style="margin-top:6px">Propuesta de diseño</p>
+</footer>
+
+<a class="wa" href="#" data-consulta="un turno" aria-label="Escribime"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+var CONFIG={"whatsapp": "5493413750228", "instagram": "velvetglow.studio._", "reserva": "whatsapp", "saludo": "¡Hola Nara!", "horario": {"1": [[14, 20]], "2": [[14, 20]], "3": [[14, 20]], "4": [[14, 20]], "5": [[14, 20]]}, "antes_despues": []};
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
+  function waLink(t){return CONFIG.reserva==="dm"?"https://ig.me/m/"+CONFIG.instagram:"https://wa.me/"+(CONFIG.whatsapp||"")+"?text="+encodeURIComponent(t)}
+  $$("[data-consulta]").forEach(function(a){a.href=waLink(CONFIG.saludo+" Quiero consultar por "+a.getAttribute("data-consulta")+".");a.target="_blank";a.rel="noopener"});
+
+  var burger=$("#burger"),menu=$("#menu");
+  function cerrar(){menu.classList.remove("open");burger.classList.remove("open");burger.setAttribute("aria-expanded","false")}
+  burger.addEventListener("click",function(){var ab=menu.classList.toggle("open");burger.classList.toggle("open",ab);burger.setAttribute("aria-expanded",ab)});
+  $$("#menu a").forEach(function(a){a.addEventListener("click",cerrar)});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")cerrar()});
+
+  /* Abierto ahora: CONFIG.horario = {"1":[[9,20]], ...} con horas decimales (8.5 = 8:30) */
+  var H=CONFIG.horario;
+  if(H&&$("#estado")){try{
+    var hm=function(h){var m=Math.round(h*60);return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")};
+    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Argentina/Buenos_Aires",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
+    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+    var dia=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday"));
+    var ahora=(parseInt(g("hour"),10)%24)+parseInt(g("minute"),10)/60,h=H[dia],txt=null,ab=false;
+    if(h){h.forEach(function(r){if(ahora>=r[0]&&ahora<r[1]){ab=true;txt="Abierto ahora · hasta las "+hm(r[1])}else if(!txt&&ahora<r[0]){txt="Cerrado · abro a las "+hm(r[0])}})}
+    if(!txt){var d=(dia+1)%7,n=0;while(!H[d]&&n<7){d=(d+1)%7;n++}if(H[d])txt=(d===(dia+1)%7?"Cerrado · mañana abro a las ":"Cerrado · abro el "+DIAS[d]+" a las ")+hm(H[d][0][0])}
+    if(txt){$("#estado-txt").textContent=txt;$("#estado").classList.toggle("abierto",ab)}
+    $$("[data-dias]").forEach(function(li){if(li.getAttribute("data-dias").split(",").indexOf(String(dia))>-1)li.classList.add("hoy")});
+  }catch(e){}}
+
+  /* Antes y después */
+  var AD=CONFIG.antes_despues;
+  if(AD&&AD.length){
+    var par=$("#par"),mini=$("#miniaturas"),i0=0;
+    var url=function(id){return "url("+(CONFIG.imgs&&CONFIG.imgs[id]||("img/"+id))+")"};
+    function ver(i){i0=(i+AD.length)%AD.length;var u=url(AD[i0]);par.classList.add("cambiando");setTimeout(function(){$("#c-antes").style.backgroundImage=u;$("#c-despues").style.backgroundImage=u;par.classList.remove("cambiando")},150);$$("button",mini).forEach(function(b,j){b.setAttribute("aria-pressed",j===i0?"true":"false")});$("#contador").textContent=(i0+1)+" de "+AD.length}
+    AD.forEach(function(id,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Transformación "+(i+1));b.style.backgroundImage=url(id);b.addEventListener("click",function(){ver(i)});mini.appendChild(b)});
+    $("#prev").addEventListener("click",function(){ver(i0-1)});$("#next").addEventListener("click",function(){ver(i0+1)});
+    var x0=null;par.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});par.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)ver(i0+(dx<0?1:-1));x0=null});
+    $("#c-antes").style.backgroundImage=$("#c-despues").style.backgroundImage=url(AD[0]);ver(0);
+  }
+
+  /* Press on */
+  var ent=null,plata=function(n){return "$ "+String(n).replace(/\B(?=(\d{3})+$)/g,".")};
+  function sumaPo(){var o={t:0,c:false,l:[]};$$(".pfila").forEach(function(f){var n=+f.querySelector(".cant span").textContent,p=f.getAttribute("data-p");if(!n)return;o.l.push("• "+n+" × "+f.getAttribute("data-n")+(p?" — "+plata(n*p):" (a consultar)"));if(p)o.t+=n*p;else o.c=true});return o}
+  $$(".pfila button").forEach(function(b){b.addEventListener("click",function(){var s=b.parentNode.querySelector("span");s.textContent=Math.max(0,Math.min(20,+s.textContent+ +b.getAttribute("data-d")));var o=sumaPo();$("#po-total").textContent="Total: "+plata(o.t)+(o.c?" + a consultar":"")})});
+  $("#po-ent").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;ent=b.getAttribute("data-e");$$("#po-ent button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")})});
+  $("#po-enviar").addEventListener("click",function(e){var o=sumaPo(),n=$("#po-nom").value.trim(),no=$("#po-nota").value.trim(),m=!o.l.length?"Elegí al menos un set.":!ent?"Elegí retiro o envío.":n.length<2?"Escribí tu nombre.":"";$("#po-err").textContent=m;if(m){e.preventDefault();return}this.href=waLink("¡Hola Nara! Soy "+n+" y quiero pedir press on:\n"+o.l.join("\n")+"\nTotal: "+plata(o.t)+(o.c?" + a consultar":"")+(ent==="Envío"?" (sin el envío)":"")+"\nEntrega: "+ent+(no?"\nDiseño: "+no:""))});
+
+  /* Reserva */
+  $$("[data-servicio]").forEach(function(a){a.addEventListener("click",function(){var v=a.getAttribute("data-servicio");$$("#r-serv option").forEach(function(o){if(o.textContent===v)$("#r-serv").value=v})})});
+  var franja=null,f=$("#r-fecha"),hoy=new Date();
+  f.min=hoy.getFullYear()+"-"+String(hoy.getMonth()+1).padStart(2,"0")+"-"+String(hoy.getDate()).padStart(2,"0");
+  $("#franjas").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;franja=b.getAttribute("data-f");$$("#franjas button").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")})});
+  $("#form").addEventListener("submit",function(e){e.preventDefault();$("#r-enviar").click()});
+  $("#r-enviar").addEventListener("click",function(e){
+    var err=$("#r-error"),nom=$("#r-nombre").value.trim(),fe=f.value,no=$("#r-nota").value.trim();
+    if(!fe){e.preventDefault();err.textContent="Elegí el día.";f.focus();return}
+    if(fe<f.min){e.preventDefault();err.textContent="Esa fecha ya pasó.";f.focus();return}
+    var a=fe.split("-"),d=new Date(+a[0],a[1]-1,+a[2]);
+    if(H&&!H[d.getDay()]){e.preventDefault();err.textContent="Ese día está cerrado. Elegí otro.";return}
+    if(!franja){e.preventDefault();err.textContent="Elegí un horario.";return}
+    if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#r-nombre").focus();return}
+    err.textContent="";
+    var t=CONFIG.saludo+" Soy "+nom+" y quiero pedir turno:\n✨ "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", de "+franja+" h"+(no?"\n💬 "+no:"");
+    if(CONFIG.reserva==="dm"){
+      var l=$("#r-listo");l.hidden=false;l.textContent=t;
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}
+      err.textContent="Copiamos tu mensaje: pegalo en el chat que se abre.";
+    }
+    this.href=waLink(t);
+  });
+})();
+</script>
+</body>
+</html>
