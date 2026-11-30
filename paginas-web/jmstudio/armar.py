@@ -44,7 +44,6 @@ r('<section class="alt" id="visitanos">', '''<section id="como"><div class="wrap
 r('<li><a href="#trabajos">', '<li><a href="#disena">Diseñá tus uñas</a></li><li><a href="#trabajos">')
 r('<h3>Dónde estamos</h3>', '<h3>Contacto</h3>')
 r('<span class="eyebrow">Visitanos</span>', '<span class="eyebrow">Contacto</span>')
-r('", a la "+franja.toLowerCase()', '", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]')
 r('</body>', '''<script>
 (function(){var st={forma:"Almendra",color:"Verde",estilo:"Francesa",h:"#12713f"},v=document.getElementById("v");
 var P={Almendra:"M4 130 C2 60 16 4 35 0 C54 4 68 60 66 130 C64 156 6 156 4 130Z",Cuadrada:"M6 8 Q6 2 14 2 L56 2 Q64 2 64 8 L66 130 C64 156 6 156 4 130Z",Stiletto:"M4 130 C6 80 24 24 35 -14 C46 24 64 80 66 130 C64 156 6 156 4 130Z"};

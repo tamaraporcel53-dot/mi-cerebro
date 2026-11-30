@@ -325,9 +325,11 @@ var CONFIG={{CONFIG_JS}};
     var a=fe.split("-"),d=new Date(+a[0],a[1]-1,+a[2]);
     if(H&&!H[d.getDay()]){e.preventDefault();err.textContent="Ese día está cerrado. Elegí otro.";return}
     if(!franja){e.preventDefault();err.textContent="Elegí mañana, mediodía o tarde.";return}
+    var R={"Mañana":[0,12],"Mediodía":[12,14],"Tarde":[14,24]}[franja];
+    if(H&&R&&!H[d.getDay()].some(function(x){return x[0]<R[1]&&x[1]>R[0]})){e.preventDefault();err.textContent="Ese día no atendemos "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+". Elegí otro momento.";return}
     if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#r-nombre").focus();return}
     err.textContent="";
-    var t=CONFIG.saludo+" Soy "+nom+" y quiero pedir turno:\n✨ "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", a la "+franja.toLowerCase()+(no?"\n💬 "+no:"");
+    var t=CONFIG.saludo+" Soy "+nom+" y quiero pedir turno:\n✨ "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+(no?"\n💬 "+no:"");
     if(CONFIG.reserva==="dm"){
       var l=$("#r-listo");l.hidden=false;l.textContent=t;
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}

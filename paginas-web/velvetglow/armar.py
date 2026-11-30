@@ -41,7 +41,7 @@ for v, h in (('Mañana', '14 a 16'), ('Mediodía', '16 a 18'), ('Tarde', '18 a 2
     r(f'data-f="{v}" aria-pressed="false">{v}<', f'data-f="{h}" aria-pressed="false">{h} h<')
 r('¿En qué momento del día?', '¿Qué horario te queda mejor?')
 r('Elegí mañana, mediodía o tarde.', 'Elegí un horario.')
-r('", a la "+franja.toLowerCase()', '", de "+franja+" h"')
+r('", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]', '", de "+franja+" h"')
 r('abrimos', 'abro', 0)
 r('>Visitanos<', '>Contacto<')
 r('Dónde estamos', 'Dónde estoy')

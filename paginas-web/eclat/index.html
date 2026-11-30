@@ -443,7 +443,7 @@ footer p{font-size:14.5px;margin-top:12px}
     if(!franja){e.preventDefault();err.textContent="Elegí mañana, mediodía o tarde.";return}
     if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#r-nombre").focus();return}
     err.textContent="";
-    this.href=waLink("¡Hola chicas! Soy "+nom+" y quiero reservar:\n💜 "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", a la "+franja.toLowerCase()+(no?"\n✨ "+no:""));
+    this.href=waLink("¡Hola chicas! Soy "+nom+" y quiero reservar:\n💜 "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+(no?"\n✨ "+no:""));
   });
 })();
 </script>

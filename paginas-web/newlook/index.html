@@ -331,7 +331,7 @@ var CONFIG={"whatsapp": "", "instagram": "newlooklp", "reserva": "whatsapp", "sa
     if(!franja){e.preventDefault();err.textContent="Elegí mañana, mediodía o tarde.";return}
     if(nom.length<2){e.preventDefault();err.textContent="Escribí tu nombre.";$("#r-nombre").focus();return}
     err.textContent="";
-    var t=CONFIG.saludo+" Soy "+nom+" y quiero pedir turno:\n✨ "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", a la "+franja.toLowerCase()+(no?"\n💬 "+no:"");
+    var t=CONFIG.saludo+" Soy "+nom+" y quiero pedir turno:\n✨ "+$("#r-serv").value+"\n📅 "+DIAS[d.getDay()]+" "+d.getDate()+"/"+(d.getMonth()+1)+", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+(no?"\n💬 "+no:"");
     if(CONFIG.reserva==="dm"){
       var l=$("#r-listo");l.hidden=false;l.textContent=t;
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).catch(function(){})}

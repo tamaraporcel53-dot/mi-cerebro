@@ -592,7 +592,7 @@ footer p{color:#CDB3B9;margin:18px auto 26px;max-width:40ch}
     if(c)f.push(["Comentario",c]);
     $("#resumen").innerHTML=f.map(function(){return "<div><span></span><b></b></div>"}).join("");
     $$("#resumen div").forEach(function(div,i){div.children[0].textContent=f[i][0];div.children[1].textContent=f[i][1]});
-    $("#enviar-wa").href=waLink("Hola Malena ♡ Quiero pedir un turno:\n• "+serv()+"\n• "+ft+", a la "+franja.toLowerCase()+"\n• Soy "+$("#nombre").value.trim()+(c?"\n• "+c:""));
+    $("#enviar-wa").href=waLink("Hola Malena ♡ Quiero pedir un turno:\n• "+serv()+"\n• "+ft+", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+"\n• Soy "+$("#nombre").value.trim()+(c?"\n• "+c:""));
   }
   sig.addEventListener("click",function(){var e=validar();if(e){err.textContent=e;return}if(paso===3)resumen();mostrar(paso+1);form.scrollIntoView({behavior:"smooth",block:"start"})});
   atras.addEventListener("click",function(){if(paso>1)mostrar(paso-1)});
