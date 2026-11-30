@@ -1,0 +1,16 @@
+{"nombre":"Nahi & Sol","carpeta":"Nahi y Sol","subtitulo":"Estudio de pestañas","instagram":"lashes_nahiysol","estilo":"oscuro",
+"colores":{"primario":"#EE7FB0","oscuro":"#0B0709","fondo":"#120D10","fondo2":"#1D141A","texto":"#F8EEF3"},"logo":"perfil.jpg",
+"descripcion":"Nahi & Sol Estudio: extensiones de pestañas y cursos en City Bell, La Plata.","nota_propuesta":"Con fotos de su Instagram · Precios y datos se completan con ustedes",
+"hero":{"antetitulo":"City Bell · La Plata","titulo":"Más que pestañas, *realzamos tu esencia*","texto":"Extensiones de pestañas con un diseño pensado para tu mirada. Y cursos para que aprendas con nosotras.","foto":"gato.jpg","foto_alt":"Volumen árabe sutil, efecto ojo de gato","foto2":"sutil.jpg","foto2_alt":"Volumen árabe sutil","chips":["Volumen árabe","Capping","Volumen tecnológico","Cursos con certificado"]},
+"servicios_titulo":"Elegí tu *mirada*","servicios_texto":"Adaptamos cada diseño a tus pestañas naturales.",
+"servicios":[
+{"nombre":"Volumen árabe sutil","texto":"Delicado y elegante: realza la mirada sin un acabado tan cargado.","foto":"arabe.jpg","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Capping de volumen árabe","texto":"Más intensidad y densidad, con la esencia del efecto árabe.","foto":"capping.jpg","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Volumen tecnológico","texto":"Vemos cómo están tus pestañas y elegimos juntas el diseño.","foto":"tecno.jpg","precio":"A consultar","precio_detalle":"Precio"}],
+"galeria":["sutil.jpg","capping2.jpg","sutil3.jpg","gato.jpg","sutil2.jpg","arabe.jpg"],"galeria_titulo":"Nuestros *ojitos*",
+"sobre":{"menu":"Nosotras","eyebrow":"Nosotras","titulo":"Somos *Nahi y Sole*","textos":["Amamos resaltar tu belleza natural. Te escuchamos, te aconsejamos y te ayudamos a encontrar el diseño ideal para vos.","No todo es estética: la salud de tus pestañas siempre es prioridad."],"foto":"nosotras.jpg"},
+"datos_contacto":[["Zona","City Bell, La Plata"],["WhatsApp","221 428-0411"],["Instagram","@lashes_nahiysol"],["Cejas","@m.brow_artistt"]],
+"horario":{"1":[[8,17]],"2":[[8,17]],"3":[[8,17]],"4":[[8,17]],"5":[[8,17]],"6":[[8,12]]},
+"horario_texto":[["Lunes a viernes","8 a 17 h","1,2,3,4,5"],["Sábados","8 a 12 h","6"],["Domingos","Cerrado","0"]],
+"reserva_texto":"Elegí servicio, día y momento. El pedido nos llega armado por WhatsApp y te pasamos los horarios disponibles.",
+"reserva":"whatsapp","whatsapp":"5492214280411","saludo":"¡Hola Nahi y Sole!","pie":"City Bell, La Plata · Lunes a viernes de 8 a 17 h, sábados de 8 a 12 h"}

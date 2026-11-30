@@ -112,3 +112,8 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 ## Velvet Glow (Nara) - respuesta al precio
 
 - 2026-11-30: le encanto la muestra, pero contesto que el precio se le hace mucho (tenia la lista 150.000 / 190.000). Respuesta amable armada; no insistir. Dato: es un emprendimiento chico, atiende en su casa.
+
+## Nahi & Sol (@lashes_nahiysol) — pestañas y cursos, City Bell
+
+- Revisado 2026-11-30 (Instagram, 846 seguidores): WhatsApp 221 428-0411. Lun a vie 8–17, sáb 8–12. Extensiones (volumen árabe sutil, capping, tecnológico) y cursos (clásica, volumen ruso inicial en 2 clases). Seña de diciembre $10.000. Sin precios publicados. Sin web en la bio. Un flyer dice calle 7 y otra que no se lee, City Bell (sin confirmar). Tamy cree que son madre e hija (sin confirmar; no figura en la página).
+- 2026-11-30: muestra armada por pedido de Tamy (`nahiysol/`, regenerar con `python nahiysol/armar.py`; capturas en Descargas/Propuestas/Nahi y Sol). SIN ENVIAR. Se vieron las destacadas con la cuenta de Tamy (Instagram avisa que se ven).
