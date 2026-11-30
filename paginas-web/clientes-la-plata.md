@@ -122,3 +122,7 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 ## JM Studio (@_j.m.studio) — uñas, Rosario
 
 - 2026-11-30: empezó a seguir a Tamy (según Tamy). Perfil visto, sin abrir posteos ni destacadas: 4 publicaciones (una es "Promo abril"), 1.486 seguidores, 7.738 seguidos. Semipermanente, kapping, soft gel, diseños. WhatsApp en la bio: 341 306-0339. Sin web. NO CONTACTADA. Sin muestra: primero ver si hay interés (sigue a muchísima gente y tiene poco material).
+
+## Bora Bora (@boraboranecochea) — ropa y accesorios, Necochea
+
+- 2026-11-30: empezó a seguir a Tamy (según Tamy). Perfil visto, sin abrir posteos ni destacadas: 416 publicaciones, 4.482 seguidores, 8.389 seguidos. Local en 62 N° 3063, bikinis, enterizas, pijamas; hace envíos; otra cuenta @beachangels20. No se ve web (la bio no se leyó entera). NO CONTACTADA. No es belleza: sería catálogo con pedido por WhatsApp; precio sin definir.
