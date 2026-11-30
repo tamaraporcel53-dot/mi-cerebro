@@ -118,6 +118,7 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 - Revisado 2026-11-30 (Instagram, 846 seguidores): WhatsApp 221 428-0411. Lun a vie 8–17, sáb 8–12. Extensiones (volumen árabe sutil, capping, tecnológico) y cursos (clásica, volumen ruso inicial en 2 clases). Seña de diciembre $10.000. Sin precios publicados. Sin web en la bio. Un flyer dice calle 7 y otra que no se lee, City Bell (sin confirmar). Tamy cree que son madre e hija (sin confirmar; no figura en la página).
 - 2026-11-30: muestra armada por pedido de Tamy (`nahiysol/`, regenerar con `python nahiysol/armar.py`; capturas en Descargas/Propuestas/Nahi y Sol). Capturas sin enviar. Se vieron las destacadas con la cuenta de Tamy (Instagram avisa que se ven).
 - 2026-11-30: **primer mensaje ENVIADO por Instagram (según Tamy)**, pide el WhatsApp para mandar la muestra. Promete turno + seña del 50% (o el monto que elijan) directo a su cuenta: la muestra NO cobra seña; falta definir con Tamy si el cobro entra en $150.000. Capturas sin enviar. Espera respuesta.
+- 2026-11-30: **contestaron (según Tamy)**; falta que Tamy pase qué dijeron.
 
 ## JM Studio (@_j.m.studio) — uñas, Rosario
 
