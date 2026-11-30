@@ -126,3 +126,4 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 ## Bora Bora (@boraboranecochea) — ropa y accesorios, Necochea
 
 - 2026-11-30: empezó a seguir a Tamy (según Tamy). Perfil visto, sin abrir posteos ni destacadas: 416 publicaciones, 4.482 seguidores, 8.389 seguidos. Local en 62 N° 3063, bikinis, enterizas, pijamas; hace envíos; otra cuenta @beachangels20. No se ve web (la bio no se leyó entera). NO CONTACTADA. No es belleza: sería catálogo con pedido por WhatsApp; precio sin definir.
+- 2026-11-30: muestra armada por pedido de Tamy (`jmstudio/`, regenerar con `python jmstudio/armar.py`; capturas en Descargas/Propuestas/JM Studio). SIN ENVIAR. Último posteo visible 16/04/2025; historia destacada de medios de pago (efectivo y transferencia) de hace 9 semanas. Destacadas "Inspo" = fotos de otras manicuras (no usadas). Fotos propias: 3, aclaradas. Sin precios, horario ni dirección. Se vio una destacada con la cuenta de Tamy.

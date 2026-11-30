@@ -1,0 +1,15 @@
+{"nombre":"JM Studio","carpeta":"JM Studio","subtitulo":"Nails · Rosario","instagram":"_j.m.studio","estilo":"oscuro",
+"colores":{"primario":"#141414","oscuro":"#0D0D0D","fondo":"#FBFAF8","fondo2":"#EFECE8","texto":"#171616"},"logo":"perfil.jpg",
+"descripcion":"JM Studio: semipermanente, kapping, soft gel y diseños personalizados en Rosario.","nota_propuesta":"Con fotos de su Instagram · Precios y datos se completan con vos",
+"hero":{"antetitulo":"Rosario","titulo":"Tus uñas, *a tu manera*","texto":"Semipermanente, kapping y soft gel con diseños personalizados. Elegí tu estilo y pedí tu turno por WhatsApp.","foto":"verde.jpg","foto_alt":"Uñas almendradas verdes y francesas con diseño","foto2":"azul.jpg","foto2_alt":"Uñas francesas azules","chips":["Semipermanente","Kapping","Soft Gel","Diseños personalizados"]},
+"servicios_titulo":"Elegí tu *servicio*","servicios_texto":"¿No sabés cuál te conviene? Escribime y lo vemos.",
+"servicios":[
+{"nombre":"Semipermanente","texto":"Color y brillo sobre tu uña natural.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Kapping","texto":"Una capa de refuerzo sobre tu uña natural.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Soft Gel","texto":"Extensiones con tips de gel, para sumar largo.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Diseños personalizados","texto":"Traé tu idea o armala acá abajo.","precio":"A consultar","precio_detalle":"Precio"}],
+"galeria":["azul.jpg","roja.jpg","verde2.jpg"],"galeria_titulo":"Mis *diseños*",
+"visita_titulo":"Hablemos de *tus uñas*",
+"datos_contacto":[["Ciudad","Rosario"],["WhatsApp","341 306-0339"],["Instagram","@_j.m.studio"],["Medios de pago","Efectivo y transferencia"]],
+"reserva_texto":"Elegí servicio, día y momento. El pedido me llega armado por WhatsApp y te confirmo el horario.",
+"reserva":"whatsapp","whatsapp":"5493413060339","saludo":"¡Hola JM Studio!","pie":"Rosario · Turnos por WhatsApp: 341 306-0339"}
