@@ -107,3 +107,7 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 ## Centro estetica La Plata (nombre y usuario exactos sin confirmar: puede ser una de las de arriba)
 
 - 2026-11-30, segun Tamy, contestaron que su equipo de marketing ya esta creando una pagina. Cerrado por ahora: no insistir.
+
+## Velvet Glow (Nara) - respuesta al precio
+
+- 2026-11-30: le encanto la muestra, pero contesto que el precio se le hace mucho (tenia la lista 150.000 / 190.000). Respuesta amable armada; no insistir. Dato: es un emprendimiento chico, atiende en su casa.
