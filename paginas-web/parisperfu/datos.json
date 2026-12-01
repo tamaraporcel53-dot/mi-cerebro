@@ -1,0 +1,11 @@
+{"nombre":"Perfumería Paris","carpeta":"Perfumeria Paris","subtitulo":"Melchor Romero","instagram":"perfumeriaparis__","estilo":"claro",
+"colores":{"primario":"#141414","oscuro":"#141414","fondo":"#FFFFFF","fondo2":"#F3F1EE","texto":"#171717"},"logo":"perfil.jpg",
+"descripcion":"Perfumería Paris: peluquería, tratamientos, uñas, pestañas y barbería en Melchor Romero, La Plata. Envíos.","nota_propuesta":"Con fotos de su Instagram · Precios y datos se completan con ustedes",
+"hero":{"antetitulo":"Melchor Romero · La Plata","titulo":"Todo para tu *trabajo* y para vos","texto":"Peluquería, uñas, pestañas y barbería. Decinos a qué te dedicás, armá tu lista y te confirmamos precio y stock.","foto":"p22.jpg","foto_alt":"Set Karseell en el local de Perfumería Paris","foto2":"p17.jpg","foto2_alt":"Pestañas en estuche","chips":["Envíos","Efectivo, débito y transferencia"]},
+"servicios":[{"nombre":"Consulta","texto":""}],
+"visita_titulo":"Vení al *local*",
+"datos_contacto":[["Dirección","169 e/ 520 y 521, Melchor Romero"],["Envíos","Sí, consultanos"],["Pagos","Efectivo, débito y transferencia"],["Instagram","@perfumeriaparis__"]],
+"mapa":"Calle 169 entre 520 y 521, Melchor Romero, La Plata",
+"horario":{"1":[[9,13],[16,20]],"2":[[9,13],[16,20]],"3":[[9,13],[16,20]],"4":[[9,13],[16,20]],"5":[[9,13],[16,20]],"6":[[9,13],[16,20]]},
+"horario_texto":[["Lunes a sábados","9 a 13 y 16 a 20 h","1,2,3,4,5,6"],["Domingos","Cerrado","0"]],
+"texto_reservar":"Mi lista","reserva":"dm","saludo":"¡Hola Paris!","pie":"169 e/ 520 y 521, Melchor Romero · Lunes a sábados de 9 a 13 y de 16 a 20"}
