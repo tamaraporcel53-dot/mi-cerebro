@@ -66,3 +66,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] (2026-12-01) Recibidas 8 fotos, 7 productos Fidelité distintos (Reparador de Puntas repetida). Guardadas en beautystore/img/fidelite-*.jpg. Faltan precios y textos; confirmar contenido del acondicionador (se lee 33.81 FL Oz) y de la máscara Caviar chica (no se ve).
 - [ ] (2026-12-01) 4 fotos más (Argán máscara 1000 y chica, ampollas Lino y Caviar): van 11 productos Fidelité. Siguen faltando precios y textos; definir si las ampollas se venden por unidad o caja.
 - [ ] (2026-12-01) +2 fotos (Caviar crema de peinado Rulos 230 ml, azul; Multi-Acción 230 ml, violeta): van 13. Tamy pasa primero todas las fotos y después todos los textos; repaso juntas y OK antes de cargar.
+- [ ] (2026-12-01) +2 fotos (Keratin Shampoo 250 ml; ampollas Complejo Keratínico): van 15.
