@@ -55,3 +55,4 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Cepillo Neumático Metalizado C951: 7500. Foto jessamy-cepillo-neumatico-c951.jpg. Recibido, SIN cargar.
 - Cepillo Ultraliviano Cuadrado C2303 (en la foto: lila y negro): 8500. Foto jessamy-cepillo-ultraliviano-c2303.jpg. Recibido, SIN cargar.
 - Cepillo Tipo Spazzola (Plateado) C106: 7500. Foto jessamy-cepillo-spazzola-c106.jpg. Recibido, SIN cargar.
+- XZN Pinza para Depilar Punta Dorada x1 P430: 4500. En el script, SIN pegar en la planilla.

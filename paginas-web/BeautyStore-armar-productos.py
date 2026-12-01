@@ -54,6 +54,7 @@ ACC=[
 ("Cepillo Ultraliviano Cuadrado C2303","Jessamy","Cepillo cuadrado ultraliviano. Consultá los colores disponibles.",8500,CE,"jessamy-cepillo-ultraliviano-c2303"),
 ("Cepillo Tipo Spazzola Plateado C106","Jessamy","Cepillo tipo spazzola, color plateado.",7500,CE,"jessamy-cepillo-spazzola-c106"),
 ("Lima Recta Negra 100/180 L26","Jessamy","Lima recta negra, grano 100/180.",900,LI,"jessamy-lima-recta-negra-l26"),
+("Pinza para Depilar Punta Dorada P430","XZN","Pinza para depilar con punta dorada. Industria argentina. 1 unidad.",4500,"Accesorios, Pinzas","xzn-pinza-depilar-p430"),
 ]
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
