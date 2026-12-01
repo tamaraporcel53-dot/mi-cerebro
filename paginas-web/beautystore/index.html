@@ -247,6 +247,8 @@ footer p{font-size:14px}
 .items li{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--linea);font-size:15px}
 .items li span{flex:1}
 .cant{display:flex;align-items:center;gap:8px}
+.cant input{width:56px;height:36px;border:1px solid var(--linea);border-radius:10px;text-align:center;font:500 16px var(--texto);-moz-appearance:textfield}
+.cant input::-webkit-inner-spin-button{display:none}
 .cant button{width:30px;height:30px;border-radius:50%;border:1px solid var(--linea);background:var(--blanco);cursor:pointer}
 .campo{margin-bottom:16px}
 .campo label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
@@ -437,7 +439,7 @@ footer p{font-size:14px}
         <p class="lead">Precios especiales para revendedoras, peluquerías y centros de estética.</p>
         <ol class="pasos-m">
           <li><b>1</b><span>Escribinos y contanos qué querés revender.</span></li>
-          <li><b>2</b><span>Te pasamos la lista mayorista y las condiciones.</span></li>
+          <li><b>2</b><span>Llevando 60 productos o más, combinados como quieras, el 20% de descuento se aplica solo en todo tu pedido.</span></li>
           <li><b>3</b><span>Armamos tu pedido y lo retirás o te lo enviamos.</span></li>
         </ol>
         <a class="btn btn-negro" href="#" data-consulta="la venta mayorista">Quiero la lista mayorista</a>
@@ -525,7 +527,7 @@ footer p{font-size:14px}
   // PUNTOS: link CSV de la hoja de puntos (columnas: codigo, puntos). Sin nombres ni teléfonos: la hoja publicada se puede leer.
   // Vacío = se muestra la tarjeta de ejemplo, sin consulta.
   var PUNTOS="https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=1732329118&single=true&output=csv";
-  // Mayorista: desde cuántas unidades en total y cuánto % menos (a confirmar con Juli y Ro).
+  // Mayorista: desde cuántas unidades en total y cuánto % menos.
   var MAYOR_MIN=60, MAYOR_DESC=20;
   var HORARIO={0:null,1:[[9,14],[16,20]],2:[[9,14],[16,20]],3:[[9,14],[16,20]],4:[[9,14],[16,20]],5:[[9,14],[16,20]],6:[[9,14],[16,20]]};
   var DIAS=["domingo","lunes","martes","miércoles","jueves","viernes","sábado"];
@@ -723,7 +725,7 @@ footer p{font-size:14px}
       tot.innerHTML="";
       if(cu.suma){var t=document.createElement("div");t.innerHTML="Total: <b></b>";t.querySelector("b").textContent=plata(cu.suma)+(cu.falta?" + a consultar":"");tot.appendChild(t)}
       var m=document.createElement("span");m.className="may"+(cu.may?" on":"");
-      m.textContent=cu.may?"✓ Precio mayorista aplicado":"Desde "+MAYOR_MIN+" productos, precio mayorista: "+MAYOR_DESC+"% menos. Te faltan "+(MAYOR_MIN-n)+".";
+      m.textContent=cu.may?"✓ Precio mayorista: ya te descontamos el "+MAYOR_DESC+"%":"Desde "+MAYOR_MIN+" productos, precio mayorista: "+MAYOR_DESC+"% menos en todo el pedido. "+(MAYOR_MIN-n===1?"Te falta 1.":"Te faltan "+(MAYOR_MIN-n)+".");
       tot.appendChild(m);
     }
     var ul=$("#items");ul.innerHTML="";
@@ -732,8 +734,8 @@ footer p{font-size:14px}
       var s=document.createElement("span");s.textContent=k;
       var pu=precioDe(k,cu.may);if(pu!=null){var sm=document.createElement("small");sm.textContent=plata(pu)+" c/u";s.appendChild(sm)}
       var c=document.createElement("div");c.className="cant";
-      c.innerHTML='<button type="button" aria-label="Quitar uno">−</button><b></b><button type="button" aria-label="Sumar uno">+</button>';
-      c.querySelector("b").textContent=pedido[k];
+      c.innerHTML='<button type="button" aria-label="Quitar uno">−</button><input type="number" inputmode="numeric" min="1" max="999"><button type="button" aria-label="Sumar uno">+</button>';
+      var inp=c.children[1];inp.value=pedido[k];inp.setAttribute("aria-label","Cantidad de "+k);inp.addEventListener("focus",function(){inp.select()});inp.addEventListener("change",function(){var q=Math.min(999,parseInt(inp.value,10));if(q>0)pedido[k]=q;else if(inp.value!=="")delete pedido[k];pintar()});
       c.children[0].addEventListener("click",function(){pedido[k]--;if(pedido[k]<=0)delete pedido[k];pintar()});
       c.children[2].addEventListener("click",function(){pedido[k]++;pintar()});
       li.appendChild(s);li.appendChild(c);ul.appendChild(li);
@@ -799,7 +801,7 @@ footer p{font-size:14px}
     err.textContent="";
     var c=cuentas();
     var lineas=Object.keys(pedido).map(function(k){var p=precioDe(k,c.may);return "• "+pedido[k]+" × "+k+(p!=null?" — "+plata(p*pedido[k]):"")}).join("\n");
-    var tot=c.suma?"\nTotal: "+plata(c.suma)+(c.falta?" + productos a consultar":"")+(c.may?" (precio mayorista)":""):"";
+    var tot=c.suma?"\nTotal: "+plata(c.suma)+(c.falta?" + productos a consultar":"")+(c.may?" (precio mayorista, "+MAYOR_DESC+"% menos)":""):"";
     this.href=waLink("Hola Beauty Store! Soy "+nom+" y quiero hacer este pedido"+(c.may?" MAYORISTA":"")+":\n"+lineas+tot+"\n\nEntrega: "+entrega+(entrega==="Envío"?" a "+dir:"")+(codP()?"\nTarjeta de puntos: "+codP():"")+(nota?"\nComentario: "+nota:""));
   });
   pintar();
