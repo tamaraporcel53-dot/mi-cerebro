@@ -11,3 +11,4 @@
 2026-12-01 · Beauty Store: WhatsApp 2396 57-7879 (lo pasaron Juli y Ro, según Tamy) cargado en index.html. Característica 2396, no 221: es lo que escribió Tamy.
 2026-12-01 · Buscar Instagram de La Plata: WebSearch "standard" con site:instagram.com no trae perfiles; "extended" sí. Los perfiles se ven sin sesión en el navegador de la app (bio, seguidores, fechas en el alt); los links "y 1 más" no. 9 candidatos en clientes-la-plata.md.
 2026-12-01 · Muestra Belén Nails (belunails/): la captura se veía bien pero el JS del selector estaba roto (el heredoc de Bash se comió una barra en el salto de línea); se detectó probando los clics. Usar String.fromCharCode(10) o escribir con Write.
+2026-12-01 · Beauty Store: WhatsApp 2396 57-7879 confirmado por Tamy (agendado y es el del Instagram de ellas). Antes de confirmarlo, Tamy dijo que no pudo probarlo, sin decir qué error; repetir la prueba desde el celu al publicar.
