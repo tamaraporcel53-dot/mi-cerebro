@@ -19,7 +19,8 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 
 ## Tamy
 - [x] Mandarles los mensajes con lo que falta (2026-11-28, según Tamy)
-- [ ] Dominio: con el nombre confirmado por ellas, ver disponibilidad y registrarlo a nombre de una de ellas
+- [x] Dominio COMPRADO el 2026-11-30: beautystorelp.shop, a nombre de Tamy, en Spaceship (verificado). Vence 2027-11-30 21:10 hora AR, renovacion automatica apagada. Falta conectarlo
+  > Antes (2026-11-28): .com.ar a nombre de una de ellas
 - [ ] Definir con ellas la fecha de la 2.ª cuota ($95.000)
 - [ ] Crear la cuenta de Netlify (la contraseña la pone Tamy)
 - [ ] Subir una foto de prueba a Drive ("Cualquier persona con el enlace") y pasar el link
