@@ -57,3 +57,6 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Cepillo Tipo Spazzola (Plateado) C106: 7500. Foto jessamy-cepillo-spazzola-c106.jpg. Recibido, SIN cargar.
 - XZN Pinza para Depilar Punta Dorada x1 P430: 4500. En el script, SIN pegar en la planilla.
 - Kill Frizz (2026-12-01): Spray 120 ml 10500; Shampoo 6900 (lista dice 260ML; envase y web oficial 230 ml: se puso 230); Máscara SIN precio (vino dos veces el renglón del spray) y tamaño 250 ml según web (confirmar). En el script, SIN pegar en la planilla.
+
+## Revlon (2026-12-01)
+- Tratamiento Acondicionador Equave 2 Phase 250 ml: 18000. Envase: hidrata, nutre el cabello seco/dañado/frágil, no se enjuaga, industria argentina.

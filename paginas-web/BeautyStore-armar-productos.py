@@ -60,6 +60,10 @@ ACC=[
 ("Lima Recta Negra 100/180 L26","Jessamy","Lima recta negra, grano 100/180.",900,LI,"jessamy-lima-recta-negra-l26"),
 ("Pinza para Depilar Punta Dorada P430","XZN","Pinza para depilar con punta dorada. Industria argentina. 1 unidad.",4500,"Accesorios, Pinzas","xzn-pinza-depilar-p430"),
 ]
+# Otras marcas: nombre, marca, descripción, precio, tipo, foto, modo de uso, contenido
+OTR=[
+("Tratamiento Acondicionador Equave 2 Phase 250 ml","Revlon","Tratamiento nutritivo en dos fases. Hidrata y nutre el cabello seco, dañado y frágil. Sin enjuague. Industria argentina.",18000,"Tratamientos","revlon-equave-2phase-250","Agitar bien antes de usar para mezclar las dos fases. Vaporizar sobre el cabello húmedo o seco y peinar. No enjuagar.","250 ml"),
+]
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow("nombre,marca,descripcion,precio,precio mayorista,categoria,foto,mostrar,nota,modo de uso,contenido".split(','))
@@ -67,7 +71,10 @@ with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
         i='fidelite-'+i+'.jpg'
         assert os.path.exists('beautystore/img/'+i),i
         w.writerow([n,'Fidelité',d,p or '','',c,i,'si','',m,k])
+    for n,ma,d,p,c,i,m,k in OTR:
+        assert os.path.exists('beautystore/img/'+i+'.jpg'),i
+        w.writerow([n,ma,d,p or '','',c,i+'.jpg','si','',m,k])
     for n,ma,d,p,c,i in sorted(ACC,key=lambda x:x[4]):
         assert os.path.exists('beautystore/img/'+i+'.jpg'),i
         w.writerow([n,ma,d,p or '','',c,i+'.jpg','si','','',''])
-print(len(L)+len(ACC),'productos')
+print(len(L)+len(ACC)+len(OTR),'productos')
