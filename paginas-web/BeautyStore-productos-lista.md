@@ -52,3 +52,4 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 ## Jessamy (2026-12-01)
 - Cepillo Delfín Grande J160, varios colores (en la foto: turquesa, lila, rojo, fucsia): 4500. Foto jessamy-cepillo-delfin-j160.jpg. Recibido, SIN cargar en la planilla (se carga por tanda).
 - Lima Recta Negra 100/180 (China) L26: 900. Foto jessamy-lima-recta-negra-l26.jpg. Recibida, SIN cargar.
+- Cepillo Neumático Metalizado C951: 7500. Foto jessamy-cepillo-neumatico-c951.jpg. Recibido, SIN cargar.
