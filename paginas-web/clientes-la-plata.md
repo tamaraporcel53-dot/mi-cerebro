@@ -145,3 +145,7 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - @byestudioa: cejas, pestañas y maquillaje, 15 n.º 730, 2.238. Solo agenda (agora.red). Activa (29/11/2026)
 - A revisar: @pelubella (11 mil, 7 bis e/ 83 y 84; el perfil pide iniciar sesión), @bioesteticayspa (11 mil, linktree y 1 más; ciudad sin confirmar), @depibiu (7.092, tiene app y sedes en otras ciudades)
 - Descartados: @mundo_nails_oficial, @estetica.yari (web propia); @marialisan.makeup, @elisa_estilista (Tiendanube); @silvinapolinessi (característica 223, no es La Plata); @openestudiolp y @esteticacies (últimos posteos visibles de 2025)
+
+## Belén Nails (@belumanicuria) — uñas, Villa Parque Sicardi (La Plata)
+
+- 2026-12-01: perfil pasado por Tamy, visto sin sesión. 793 seguidores, 2.399 seguidos, 645 publicaciones. Semipermanente, capping, soft gel, esculpidas. Efectivo, Mercado Pago, Cuenta DNI. Sin link, web, dirección ni WhatsApp en la bio visible. Pocas publicaciones en 2026 (último visible 2026-11-02, uno de texto). NO CONTACTADA por lo anotado. Prioridad baja: primero preguntar si hay interés, sin armar muestra.
