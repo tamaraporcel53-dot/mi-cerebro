@@ -7,7 +7,7 @@ Todo a las **20:00 h**. Imágenes en `Descargas/posteos-tamy`. Textos en `textos
 | Vie 2026-11-27 | ✅ Presentación (ya publicada por Tamy) | post-1.png | historia-1, 2 y 3 |
 | Sáb 2026-11-28 | ✅ Carrusel muestra ÁUREA (publicado por Tamy cerca de las 21:00; historia sin subir) | post-2.png + post-3.png (juntas) | La misma imagen post-2.png como historia |
 | Dom 2026-11-29 | (sin posteo) | — | ✅ Foto real de Tamy con mate y compu (`historia-mate-LISTA.png`), subida según Tamy. `historia-6.png` (chat de domingo 23:40) queda guardada para otro domingo |
-| Lun 2026-11-30 | Qué incluye tu página | `carrusel-lunes-30` (1 a 7), reemplaza a post-4.png | ✅ `historia-video-LISTA.mp4`, subida a la mañana según Tamy. Además, el carrusel compartido a la historia. ✅ `adelanto-beauty-store.png` subida con mención a @beauty.storelp, con el OK de ellas (según Tamy) |
+| Lun 2026-11-30 | Qué incluye tu página | ✅ `carrusel-lunes-30` (1 a 7), reemplaza a post-4.png. Subido a la mañana del 2026-11-30, según Tamy | ✅ `historia-video-LISTA.mp4`, subida a la mañana según Tamy. Además, el carrusel compartido a la historia. ✅ `adelanto-beauty-store.png` subida con mención a @beauty.storelp, con el OK de ellas (según Tamy) |
 | Mié 2026-12-02 | 5 cosas que te hacen perder clientas | post-5.png | post-5.png como historia |
 | Vie 2026-12-04 | Cómo trabajo | post-6.png | post-6.png como historia |
 
