@@ -64,3 +64,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] (2026-12-01) Crear en la Hoja 1 las columnas: modo de uso, contenido, ingredientes, precauciones. La ficha que las muestra ya está en la página.
 - [ ] (2026-12-01) Pedirles foto del dorso del envase de cada producto y que revisen los textos antes de publicar.
 - [ ] (2026-12-01) Recibidas 8 fotos, 7 productos Fidelité distintos (Reparador de Puntas repetida). Guardadas en beautystore/img/fidelite-*.jpg. Faltan precios y textos; confirmar contenido del acondicionador (se lee 33.81 FL Oz) y de la máscara Caviar chica (no se ve).
+- [ ] (2026-12-01) 4 fotos más (Argán máscara 1000 y chica, ampollas Lino y Caviar): van 11 productos Fidelité. Siguen faltando precios y textos; definir si las ampollas se venden por unidad o caja.
