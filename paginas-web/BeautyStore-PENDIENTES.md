@@ -5,7 +5,7 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 ## Ellas (Juli y Ro) — pasan todo el domingo 29 o el lunes 30
 - [ ] Lista completa: nombre, marca, categoría y precio
 - [ ] Foto de cada producto
-- [ ] WhatsApp para los pedidos
+- [x] WhatsApp para los pedidos: 2396 57-7879 (2026-12-01, lo pasaron ellas según Tamy). Cargado en la página como 5492396577879; que exista en WhatsApp: (sin confirmar)
 - [ ] Reglas del mayorista: cantidad, si se mezclan, si el 20% es para todo
 - [ ] Envíos: zonas y costo
 - [ ] Dominio: dijeron "beautystore.com.ar, algo así" (Tamy, 2026-11-28; sin confirmar). **beautystore.com.ar está OCUPADO** (registrado el 2026-09-16, vence 2027-09-16; preguntar si es de ellas). Sin registro el 2026-11-28 según nic.ar (RDAP): beautystorelp, beauty-store, beautystorelaplata (.com.ar). Falta el nombre exacto, segunda opción y a nombre de quién

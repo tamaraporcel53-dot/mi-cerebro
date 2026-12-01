@@ -129,3 +129,19 @@ Descartados por tener ya página web: MB Salón Unisex, El Palacio del Peinador,
 
 - 2026-11-30: empezó a seguir a Tamy (según Tamy). Perfil visto, sin abrir posteos ni destacadas: 416 publicaciones, 4.482 seguidores, 8.389 seguidos. Local en 62 N° 3063, bikinis, enterizas, pijamas; hace envíos; otra cuenta @beachangels20. No se ve web (la bio no se leyó entera). NO CONTACTADA. No es belleza: sería catálogo con pedido por WhatsApp; precio sin definir.
 - 2026-11-30: muestra armada por pedido de Tamy (`jmstudio/`, regenerar con `python jmstudio/armar.py`; capturas en Descargas/Propuestas/JM Studio). SIN ENVIAR. Último posteo visible 16/04/2025; historia destacada de medios de pago (efectivo y transferencia) de hace 9 semanas. Destacadas "Inspo" = fotos de otras manicuras (no usadas). Fotos propias: 3, aclaradas. Sin precios, horario ni dirección. Se vio una destacada con la cuenta de Tamy.
+
+## Perfiles nuevos (buscados el 2026-12-01, SIN CONTACTAR)
+
+Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda: pasa ella sus perfiles. "Sin web" = no se ve en la bio; si dice "y 1 más" hay otro link que no se pudo abrir.
+
+- @masajesthm: spa y masajes, 2 locales (20 e/ 65 y 66; 2 e/ 40 y 41), 30,5 mil. Link WhatsApp y 1 más. Activa (30/11/2026)
+- @esteticasilviaflamini: estética, Diag. 76 n.º 724, 17 años, 15,9 mil, 221 599-5539. Link WhatsApp y 1 más. Activa (26/11/2026)
+- @yazrimini.estudio: cejas y pestañas, 13,3 mil. Solo agenda (agora.red). Activa (nov. 2026)
+- @boomer.estudio: uñas y cejas, 57 n.º 1198, lun a sáb 9 a 20, 6.960. Sin ningún link. Activa (26/11/2026)
+- @dermoestetica.citybell: dermatología y estética, 6.065. Solo WhatsApp. Activa (14/11/2026)
+- @sincera.citybell: depilación láser y HIFU, 5.579. Solo WhatsApp. Activa (nov. 2026)
+- @arras_masajes: masajes y cursos online, 2.184. Solo WhatsApp. Último visible 26/10/2026
+- @keys.brows: cejas y cursos, 2.381. Solo WhatsApp. Activa (23/11/2026)
+- @byestudioa: cejas, pestañas y maquillaje, 15 n.º 730, 2.238. Solo agenda (agora.red). Activa (29/11/2026)
+- A revisar: @pelubella (11 mil, 7 bis e/ 83 y 84; el perfil pide iniciar sesión), @bioesteticayspa (11 mil, linktree y 1 más; ciudad sin confirmar), @depibiu (7.092, tiene app y sedes en otras ciudades)
+- Descartados: @mundo_nails_oficial, @estetica.yari (web propia); @marialisan.makeup, @elisa_estilista (Tiendanube); @silvinapolinessi (característica 223, no es La Plata); @openestudiolp y @esteticacies (últimos posteos visibles de 2025)
