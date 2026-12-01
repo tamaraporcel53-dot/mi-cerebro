@@ -60,6 +60,7 @@ ACC=[
 ("Cepillo Tipo Spazzola Plateado C106","Jessamy","Cepillo tipo spazzola, color plateado.",7500,CE,"jessamy-cepillo-spazzola-c106"),
 ("Lima Recta Negra 100/180 L26","Jessamy","Lima recta negra, grano 100/180.",900,LI,"jessamy-lima-recta-negra-l26"),
 ("Pinza para Depilar Punta Dorada P430","XZN","Pinza para depilar con punta dorada. Industria argentina. 1 unidad.",4500,"Accesorios, Pinzas","xzn-pinza-depilar-p430"),
+("Gorro Térmico Metalizado Aluminio G42","Jessamy","Gorro térmico metalizado de aluminio, con borde elastizado.",5900,"Accesorios, Gorros","jessamy-gorro-termico-g42"),
 ]
 # Otras marcas: nombre, marca, descripción, precio, tipo, foto, modo de uso, contenido
 OTR=[
