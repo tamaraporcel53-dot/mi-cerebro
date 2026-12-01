@@ -1,0 +1,14 @@
+{"nombre":"Belén Nails","carpeta":"Belen Nails","subtitulo":"Uñas · Sicardi","instagram":"belumanicuria","estilo":"retro",
+"colores":{"primario":"#C8327F","oscuro":"#A3225F","fondo":"#FFF9FC","fondo2":"#FDE3F0","texto":"#3A1426"},"logo":"perfil.jpg",
+"descripcion":"Belén Nails: semipermanente, capping, soft gel y esculpidas en Villa Parque Sicardi, La Plata.","nota_propuesta":"Con fotos de su Instagram · Precios y datos se completan con vos",
+"hero":{"antetitulo":"Villa Parque Sicardi · La Plata","titulo":"Tus uñas, con *tu estilo*","texto":"Semipermanente, capping, soft gel y esculpidas. Elegí el diseño que te gusta y pedí tu turno en un minuto.","foto":"p12.jpg","foto_alt":"Uñas francesas con flores azules","foto2":"p07.jpg","foto2_alt":"Uñas con brillos y estrellas blancas","chips":["Semipermanente","Capping","Soft gel","Esculpidas"]},
+"servicios_titulo":"Elegí tu *servicio*","servicios_texto":"¿No sabés cuál te conviene? Escribime y lo vemos.",
+"servicios":[
+{"nombre":"Esmaltado semipermanente","texto":"Color y brillo sobre tu uña natural.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Capping","texto":"Una capa de refuerzo sobre tu uña natural.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Soft gel","texto":"Extensiones con tips de gel, para sumar largo.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Esculpidas","texto":"Uñas construidas a medida, con la forma que quieras.","precio":"A consultar","precio_detalle":"Precio"}],
+"visita_titulo":"Hablemos de *tus uñas*",
+"datos_contacto":[["Zona","Villa Parque Sicardi"],["Instagram","@belumanicuria"],["Medios de pago","Efectivo, Mercado Pago y Cuenta DNI"]],
+"reserva_texto":"Completá estos datos: te armamos el mensaje, lo pegás en mi Instagram y te confirmo el horario.",
+"reserva":"dm","saludo":"¡Hola Belén!","pie":"Villa Parque Sicardi, La Plata · Instagram @belumanicuria"}
