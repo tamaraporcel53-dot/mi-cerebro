@@ -180,3 +180,7 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-01: 57 e/ 18 y 19 n.º 1198. Lun a sáb 9 a 20. 6.961 seguidores, 135 publicaciones, último posteo 2026-11-26. Sin link; turnos por mensaje de Instagram (según buscador). No apareció web. Destacadas: Uñas, Info, Nail art, Pestañas, Cejas. Fotos muy cuidadas, estilo editorial (denim, pizza, mantel a cuadros). **Tamy se hacía las uñas ahí** (según Tamy). Mensaje armado, SIN enviar. Prioridad ALTA.
 - 2026-12-01: **Mensaje ENVIADO por Tamy (según Tamy).** Llegó una respuesta automática (falta que Tamy pase qué dice). Muestra SIN armar.
 - 2026-12-01: respuesta automática: pide qué servicio interesa y, para reservar, disponibilidad de días y horarios. Sin link, precios ni WhatsApp. Confirma que coordinan a mano por mensaje: la muestra debería mandar servicio + diseño + días + franja horaria. Firma "Boomer Studio"; el Instagram dice "Boomer estudio": confirmar el nombre.
+
+## keys.brows (@keys.brows) — cejas, lifting de pestañas y cursos, La Plata
+
+- 2026-12-01: 2.381 seguidores, 257 publicaciones, activa (2026-11-23). Diseño y laminado de cejas, lifting, cursos de cejas. El link de la bio es el **catálogo de WhatsApp** (wa.me/c/5492215441743), no solo el chat: ya puede tener servicios cargados (no visto). Destacadas: Curso Cejas, Importante, Ubicación, Servicios, Clientas, Mis cursos (2). No apareció web. Varias imágenes parecen de banco o IA: en la muestra, solo fotos que sean claramente suyas. Mensaje armado, SIN enviar. Prioridad media-alta; ángulo: cursos.
