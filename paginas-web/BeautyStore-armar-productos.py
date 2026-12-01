@@ -16,6 +16,7 @@ EX="Desarrollada para usar después de la coloración Colormaster. Su pH extra �
 EXM="Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien."
 AL="Contiene aceite de almendras. Aporta vitaminas e hidratación profunda, para un cabello sano y fuerte."
 CO="Remueve los residuos y produce una renovación capilar. Reestructura el cabello. Exquisita fragancia."
+SP="Spray y bruma"
 S,AC,T,A,P,RP="Shampoo","Acondicionador","Máscaras y tratamientos","Ampollas","Cremas de peinar","Reparador de puntas"
 # nombre, descripción, precio (None = falta), portada, foto, modo de uso, contenido
 L=[
@@ -44,6 +45,9 @@ L=[
 ("Ampolla Caviar Hidro-Nutritiva 15 ml","Con extracto de caviar, proteínas vegetales y D-Pantenol. Para cabellos débiles, opacos y ásperos. Vitalidad y brillo en una sola aplicación. Sin enjuague. Precio por unidad.",2200,A,"ampolla-caviar","Aplicar el contenido de la ampolla sobre el cabello acondicionado y húmedo. Masajear y esparcir por toda la cabellera, evitando las raíces. No enjuagar. Proceder al peinado.","1 ampolla de 15 ml"),
 ("Crema de Peinar Caviar Multi-Acción 230 ml","Hidrata y modela todo tipo de cabellos. "+CV,6500,P,"caviar-crema-multiaccion-230",PEI,"230 ml"),
 ("Crema de Peinar Caviar Rulos 230 ml","Para rulos, rizos y ondas: los define y controla, hidratados, naturales y sin frizz. Prolonga el efecto obtenido con bucleras. "+CV,6500,P,"caviar-crema-rulos-230",PEI,"230 ml"),
+("Spray Kill Frizz 120 ml","Bruma capilar que otorga brillo, suavidad e hidratación profunda. Ayuda a combatir el frizz y deja el cabello suave y fácil de peinar. Ultraligera, no deja efecto oleoso.",10500,SP,"killfrizz-spray-120","Agitar antes de usar. Vaporizar a 15 cm de distancia sobre el cabello húmedo o seco, evitando el contacto con el cuero cabelludo. Peinar en forma habitual. No enjuagar.","120 ml"),
+("Shampoo Kill Frizz 230 ml","Tratamiento anti-frizz. Hidrata el cuero cabelludo, repara las cutículas dañadas desde el primer lavado, y aporta brillo y suavidad. Fragancia delicada.",6900,S,"killfrizz-shampoo",SH,"230 ml"),
+("Máscara Kill Frizz 250 ml","Máscara capilar ultra hidratante. Aporta nutrición y luminosidad. Repara la cutícula dañada desde la primera aplicación y ayuda a controlar el frizz.",None,T,"killfrizz-mascara","Aplicar una generosa cantidad en la palma de la mano y distribuir sobre el cabello mojado. Dejar actuar no menos de 5 minutos y enjuagar con abundante agua. Frecuencia recomendada: de 2 a 3 veces por semana.","250 ml"),
 ("Sérum Reparador de Puntas Semillas de Lino 30 ml","Para cabellos finos y delicados. Previene y reduce las puntas dobles y repara las ya dañadas. Con filtro UV.",12900,RP,"reparador-puntas","Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.","30 ml"),
 ]
 # Accesorios: nombre, marca, descripción, precio, tipo, foto
@@ -59,7 +63,7 @@ ACC=[
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow("nombre,marca,descripcion,precio,precio mayorista,categoria,foto,mostrar,nota,modo de uso,contenido".split(','))
-    for n,d,p,c,i,m,k in sorted(L,key=lambda x:[S,AC,T,A,P,RP].index(x[3])):
+    for n,d,p,c,i,m,k in sorted(L,key=lambda x:[S,AC,T,A,P,SP,RP].index(x[3])):
         i='fidelite-'+i+'.jpg'
         assert os.path.exists('beautystore/img/'+i),i
         w.writerow([n,'Fidelité',d,p or '','',c,i,'si','',m,k])
