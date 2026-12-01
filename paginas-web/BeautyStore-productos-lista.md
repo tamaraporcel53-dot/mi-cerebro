@@ -19,3 +19,17 @@ Todos Fidelité. Foto = archivo en beautystore/img/. NADA cargado todavía en la
 | MASCARA CAPILAR KERATINA 270ML | 5500 | FALTA | |
 
 Fotos sin precio: fidelite-colormaster-acondicionador, fidelite-caviar-mascara-1000, fidelite-argan-mascara-1000, fidelite-argan-mascara-chica, fidelite-ampolla-lino, fidelite-ampolla-caviar.
+
+## Segunda lista (pegada por Tamy el 2026-12-01): completa las fotos sin precio
+
+| Producto | Precio | Foto |
+|---|---|---|
+| AMPOLLA COMPLEJO HIDRO NUTRITIVO 15ML (Caviar) | 2200 c/u | fidelite-ampolla-caviar.jpg |
+| AMPOLLA SEMILLA DE LINO 15ML | 2200 c/u | fidelite-ampolla-lino.jpg |
+| MASCARA CAPILAR MYTHICAL ARGAN 250ML | 9500 | fidelite-argan-mascara-chica.jpg |
+| MASCARA CAPILAR MYTHICAL ARGAN 1000ML | 15900 | fidelite-argan-mascara-1000.jpg |
+| ACONDICIONADOR CREMOSO ACIDO 1000ML (Colormaster) | 8500 | fidelite-colormaster-acondicionador.jpg |
+| MASCARA CAPILAR HIDRO NUTRITIVA 1000ML (Caviar) | 15900 | fidelite-caviar-mascara-1000.jpg |
+| SERUM REPARADOR DE PUNTAS SEMILLAS DE LINO 30ML | SIGUE SIN PRECIO | fidelite-reparador-puntas.jpg |
+
+Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
