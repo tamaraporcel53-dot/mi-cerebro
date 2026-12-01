@@ -4,7 +4,7 @@
 - **Página:** la vidriera, donde la clienta elige.
 - **Planilla:** la lista de productos que editan ellas. La página la lee.
 - **WhatsApp:** donde les llega el pedido. Ahí confirman y cobran ellas.
-- **Link gratis / dominio:** la dirección. Gratis termina en netlify.app; el dominio es propio (.com.ar).
+- **Link gratis / dominio:** la dirección. Gratis termina en netlify.app; el dominio es propio.
 - **Hosting:** el lugar de internet donde se guarda la página (Netlify).
 
 ## Antes de salir
@@ -42,7 +42,7 @@
 | ¿Si borramos algo sin querer? | La planilla tiene historial de versiones y se puede volver atrás. |
 | ¿Cualquiera puede cambiar los precios? | No, solo quien tenga permiso para editar la planilla. |
 | ¿Las clientas ven el precio mayorista? | Sí, al llegar a 60. Y la planilla publicada se puede leer: no poner costos ni datos privados. |
-| ¿Qué es el 1.er año incluido? | La dirección .com.ar del plan de $190.000. Desde el 2.º año, $15.000 por año, al precio de hoy. |
+| ¿Qué es el 1.er año incluido? | La dirección propia del plan de $190.000. Desde el 2.º año, $15.000 por año, al precio de hoy. |
 | ¿Hay que pagar todos los meses? | No es obligatorio. El mantenimiento es opcional: $15.000 por mes. |
 | ¿Cuánto sale? | $150.000 con link gratis o $190.000 con dominio. Pago único. |
 | ¿En cuotas? | Lo último que ofreciste: 2 de $75.000 por el de $150.000. Antes mencionaste 3 de $50.000: elegí cuál sostener. |

@@ -30,7 +30,7 @@ Paso a paso completo (para vos y para ellas): [BeautyStore-planilla-instruccione
 
 ### ⚠️ "¿Qué es el 1.er año incluido?"
 Es **solo para el plan con dominio** ($190.000):
-- **Dominio** = la dirección propia, tipo `beautystorelp.com.ar` *(nombre de ejemplo: hay que ver si está libre)*.
+- **Dominio** = la dirección propia, en este caso `beautystorelp.shop`.
 - El **primer año del dominio ya está pago** dentro de los $190.000, y queda **a nombre de ellas**.
 - **Desde el 2.º año**: renovación **$15.000 por año** (si no se renueva, la dirección se pierde).
 - Con el **plan simple** ($150.000) la dirección es gratis, tipo `beautystore.netlify.app`, y **no tiene costo anual**.

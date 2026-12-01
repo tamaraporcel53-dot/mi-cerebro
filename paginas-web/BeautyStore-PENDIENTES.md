@@ -33,7 +33,7 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [x] Portadas por categoría: se toca una y aparecen sus productos; salen de la columna `categoria` de la planilla (pedido de Juli y Ro según Tamy, 2026-11-30). Falta la lista exacta de categorías y una foto por cada una
 - [ ] Corregir el texto de la portada ("te llega listo a nuestro WhatsApp") si Tamy da el OK
 - [x] (2026-11-30) Achicar el apretado del botón "Armá tu pedido" del menú en compu
-- [ ] Verificar en nic.ar requisitos y precio del .com.ar
+- [x] (Ya no hace falta, 2026-12-01: no se usa .com.ar) Verificar en nic.ar requisitos y precio
 - [ ] Probar Netlify y las fotos de Drive
 - [x] (2026-12-01) Hoja Puntos publicada y conectada; 100 códigos en 0 (`BeautyStore-codigos-puntos.csv`). Hoja 1 vacía, solo encabezados; copia de los 8 ejemplos en `BeautyStore-copia-ejemplos-productos-2026-12-01.csv`
 - [ ] SACAR del index.html los productos de muestra escritos adentro (se ven si la planilla está vacía o no carga)
