@@ -188,3 +188,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-01: **@masajesthm DESCARTADO**: tiene web propia funcionando y cuidada (thm-masajes.com, servicios y turnos por WhatsApp).
 - 2026-12-01: @esteticasilviaflamini revisada a fondo: Diag. 76 e/ 46 y 47 n.º 724; destacadas Opiniones, Staff, Antes y después, Cursos, Productos, Voucher, Corporales, Faciales, Soprano Ice. No apareció web en la búsqueda; falta ver el otro link de la bio. Firma en posteos: "Estética Silvia Flamini". Precio: no pasar la lista sin ver alcance. Mensaje armado, SIN enviar. Prioridad ALTA.
 - 2026-12-01: @esteticasilviaflamini: según Tamy, los links de la bio son solo para mensajes (sin página). Listo para mandar el mensaje; falta confirmar el envío.
+- 2026-12-01: @esteticasilviaflamini: **mensaje ENVIADO por Tamy (según Tamy).** Muestra SIN armar, esperando respuesta. Van 8 contactadas en el día.

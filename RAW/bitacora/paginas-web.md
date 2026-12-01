@@ -26,3 +26,4 @@
 - 2026-12-01 — Nahi & Sol: contestaron "muchas gracias" (según Tamy; sin confirmar si es un mensaje nuevo o el del 2026-11-30). No dijeron si les interesa. Un solo recordatorio el 2026-12-03 y, si no responden, se cierra.
 - 2026-12-01 — Nahi & Sol: Tamy ya les mandó el "¿qué les pareció?" (según Tamy). Reemplaza al recordatorio del 2026-12-03: no mandar otro; si no responden, se cierra.
 - 2026-12-01 — Se sumaron Boomer Estudio y keys.brows: 7 contactadas en el día (Renuova dijo no). Boomer, Petita, Osiris y keys.brows van sin muestra armada.
+- 2026-12-01 — Silvia Flamini contactada (8 en el día). THM Masajes descartado: web propia que no aparecía en la bio, salió al buscar el nombre. Regla: buscar siempre el nombre del negocio antes de escribir.
