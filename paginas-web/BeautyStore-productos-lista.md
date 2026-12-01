@@ -48,3 +48,6 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Total: 26 productos; 19 con foto y precio.
 - 2026-12-01: precios: Shampoo Mythical Argán 260ML $6.900. Máscaras Keratina 1000 $15.900 y 270 $5.500 (iguales a los ya anotados). Siguen sin precio 6: Almendras 270 y 1000, Shampoo Keratina 900, Coco & Vainilla 270 y 1000, Acondicionador Argán 260. Tamy pide que las descripciones las ponga yo (textos oficiales en fidelite-textos-oficiales.txt).
 - 2026-12-01: precios de los 6 restantes (pegados por Tamy): Acond. Argán 6900; Coco & Vainilla 1000 15900 y 270 5500; Shampoo Keratina 900 14900; Almendras 1000 15900 y 270 5500. Los 26 completos.
+
+## Jessamy (2026-12-01)
+- Cepillo Delfín Grande J160, varios colores (en la foto: turquesa, lila, rojo, fucsia): 4500. Foto jessamy-cepillo-delfin-j160.jpg. Recibido, SIN cargar en la planilla (se carga por tanda).
