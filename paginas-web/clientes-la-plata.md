@@ -178,3 +178,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 ## Boomer Estudio (@boomer.estudio) — uñas, cejas y pestañas, La Plata
 
 - 2026-12-01: 57 e/ 18 y 19 n.º 1198. Lun a sáb 9 a 20. 6.961 seguidores, 135 publicaciones, último posteo 2026-11-26. Sin link; turnos por mensaje de Instagram (según buscador). No apareció web. Destacadas: Uñas, Info, Nail art, Pestañas, Cejas. Fotos muy cuidadas, estilo editorial (denim, pizza, mantel a cuadros). **Tamy se hacía las uñas ahí** (según Tamy). Mensaje armado, SIN enviar. Prioridad ALTA.
+- 2026-12-01: **Mensaje ENVIADO por Tamy (según Tamy).** Llegó una respuesta automática (falta que Tamy pase qué dice). Muestra SIN armar.
