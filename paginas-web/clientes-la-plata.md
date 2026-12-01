@@ -184,3 +184,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 ## keys.brows (@keys.brows) — cejas, lifting de pestañas y cursos, La Plata
 
 - 2026-12-01: 2.381 seguidores, 257 publicaciones, activa (2026-11-23). Diseño y laminado de cejas, lifting, cursos de cejas. El link de la bio es el **catálogo de WhatsApp** (wa.me/c/5492215441743), no solo el chat: ya puede tener servicios cargados (no visto). Destacadas: Curso Cejas, Importante, Ubicación, Servicios, Clientas, Mis cursos (2). No apareció web. Varias imágenes parecen de banco o IA: en la muestra, solo fotos que sean claramente suyas. Mensaje armado, SIN enviar. Prioridad media-alta; ángulo: cursos.
+- 2026-12-01: **Mensaje ENVIADO por Tamy (según Tamy).** Muestra SIN armar, esperando respuesta. Con esta van 7 contactadas en el día.

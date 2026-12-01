@@ -25,3 +25,4 @@
 - 2026-12-01 (según Tamy): ni Malena Zans (desde el 2026-11-29) ni Nahi & Sol contestaron todavía.
 - 2026-12-01 — Nahi & Sol: contestaron "muchas gracias" (según Tamy; sin confirmar si es un mensaje nuevo o el del 2026-11-30). No dijeron si les interesa. Un solo recordatorio el 2026-12-03 y, si no responden, se cierra.
 - 2026-12-01 — Nahi & Sol: Tamy ya les mandó el "¿qué les pareció?" (según Tamy). Reemplaza al recordatorio del 2026-12-03: no mandar otro; si no responden, se cierra.
+- 2026-12-01 — Se sumaron Boomer Estudio y keys.brows: 7 contactadas en el día (Renuova dijo no). Boomer, Petita, Osiris y keys.brows van sin muestra armada.
