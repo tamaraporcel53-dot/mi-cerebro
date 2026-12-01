@@ -74,3 +74,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - (2026-12-01) LOS 26 PRODUCTOS CARGADOS EN LA HOJA 1 y comprobados contra el CSV. Falta: revisión de Juli y Ro, mayorista, envíos, y todo lo de publicar.
 - [x] (2026-12-01) Mayorista CONFIRMADO por Tamy y hablado con Juli y Ro: 60 productos en total (mezclados) = 20 % automático en todo el pedido.
 - [x] (2026-12-01) Audio de ellas: portadas por MARCA y adentro por tipo. Hecho y probado (columna marca = portada; categoria = botones). Confirmar nombres: "Fremont" del dictado sería Primont; "High Therapy" sin confirmar. DUDA ABIERTA: 20% mayorista, ¿60 del mismo producto o mezclados?, ¿y más de 60? No tocar hasta que Tamy responda.
+- [x] (2026-12-01) CONFIRMADO por Tamy: los 60 del mayorista SE MEZCLAN. La página ya estaba así (20% sobre todo el pedido, de 60 para arriba). Falta saber si se elige color en los cepillos.
