@@ -15,3 +15,4 @@ Forma de pago: 50% al empezar, 50% al entregar.
 
 > Antes (2026-11-27): el plan de $190.000 ofrecía "dominio .com.ar". Cambiado por Tamy el 2026-12-01: no se pone más. Pendiente: si el dominio va a nombre de la clienta o de Tamy, y si alcanza $15.000 de renovación (Spaceship, visto en su web el 2026-12-01: .shop USD 0,70 el 1.er año en promo, renovación USD 31,05 por año).
 - **Renovación: queda en $15.000 (decisión de Tamy, 2026-12-01)**, sabiendo que a ese día el .shop renueva a USD 31,05 por año. No volver a preguntar. Primera renovación: Beauty Store, 2027-11-30.
+- **Cómo lo explica Tamy (2026-12-01):** la lista dice $15.000 y en la reunión o ante dudas aclara que la renovación depende del dólar; si hay que pagar más, avisa con anticipación. A Juli y Ro (Beauty Store) ya se lo dijo así.

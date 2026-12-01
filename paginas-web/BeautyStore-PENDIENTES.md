@@ -21,6 +21,7 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [x] Mandarles los mensajes con lo que falta (2026-11-28, según Tamy)
 - [x] Dominio COMPRADO el 2026-11-30: beautystorelp.shop, a nombre de Tamy, en Spaceship (verificado). Vence 2027-11-30 21:10 hora AR, renovacion automatica apagada. Falta conectarlo
   > Antes (2026-11-28): .com.ar a nombre de una de ellas
+- [x] Renovación del dominio: Tamy ya les dijo que son $15.000 por año y que, si sube el dólar, les avisa con anticipación (según Tamy, 2026-12-01). **Avisarles el valor unos 2 meses antes del vencimiento: hacia 2027-09-30** (vence 2027-11-30)
 - [ ] Definir con ellas la fecha de la 2.ª cuota ($95.000)
 - [x] Cuenta de Netlify creada, plan gratis (2026-11-30, visto en captura de Tamy). 300 creditos por mes, 15 por publicacion
 - [ ] Subir una foto de prueba a Drive ("Cualquier persona con el enlace") y pasar el link
