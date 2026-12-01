@@ -75,3 +75,5 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [x] (2026-12-01) Mayorista CONFIRMADO por Tamy y hablado con Juli y Ro: 60 productos en total (mezclados) = 20 % automático en todo el pedido.
 - [x] (2026-12-01) Audio de ellas: portadas por MARCA y adentro por tipo. Hecho y probado (columna marca = portada; categoria = botones). Confirmar nombres: "Fremont" del dictado sería Primont; "High Therapy" sin confirmar. DUDA ABIERTA: 20% mayorista, ¿60 del mismo producto o mezclados?, ¿y más de 60? No tocar hasta que Tamy responda.
 - [x] (2026-12-01) CONFIRMADO por Tamy: los 60 del mayorista SE MEZCLAN. La página ya estaba así (20% sobre todo el pedido, de 60 para arriba). Falta saber si se elige color en los cepillos.
+- [x] (2026-12-01) Tamy: portada Accesorios para cepillos, peines, limas, etc. (todas las marcas juntas). categoria = 'Accesorios, Cepillos'.
+- [x] (2026-12-01) Cargados 5 accesorios Jessamy: van 31 en la Hoja 1.

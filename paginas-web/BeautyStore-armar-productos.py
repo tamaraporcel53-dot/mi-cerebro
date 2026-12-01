@@ -46,6 +46,15 @@ L=[
 ("Crema de Peinar Caviar Rulos 230 ml","Para rulos, rizos y ondas: los define y controla, hidratados, naturales y sin frizz. Prolonga el efecto obtenido con bucleras. "+CV,6500,P,"caviar-crema-rulos-230",PEI,"230 ml"),
 ("Sérum Reparador de Puntas Semillas de Lino 30 ml","Para cabellos finos y delicados. Previene y reduce las puntas dobles y repara las ya dañadas. Con filtro UV.",12900,RP,"reparador-puntas","Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.","30 ml"),
 ]
+# Accesorios: nombre, marca, descripción, precio, tipo, foto
+CE,LI="Accesorios, Cepillos","Accesorios, Limas"
+ACC=[
+("Cepillo Delfín Grande J160","Jessamy","Cepillo de la línea Delfín, tamaño grande. Varios colores. Consultá los disponibles.",4500,CE,"jessamy-cepillo-delfin-j160"),
+("Cepillo Neumático Metalizado C951","Jessamy","Cepillo neumático metalizado, con mango negro.",7500,CE,"jessamy-cepillo-neumatico-c951"),
+("Cepillo Ultraliviano Cuadrado C2303","Jessamy","Cepillo cuadrado ultraliviano. Consultá los colores disponibles.",8500,CE,"jessamy-cepillo-ultraliviano-c2303"),
+("Cepillo Tipo Spazzola Plateado C106","Jessamy","Cepillo tipo spazzola, color plateado.",7500,CE,"jessamy-cepillo-spazzola-c106"),
+("Lima Recta Negra 100/180 L26","Jessamy","Lima recta negra, grano 100/180.",900,LI,"jessamy-lima-recta-negra-l26"),
+]
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow("nombre,marca,descripcion,precio,precio mayorista,categoria,foto,mostrar,nota,modo de uso,contenido".split(','))
@@ -53,5 +62,7 @@ with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
         i='fidelite-'+i+'.jpg'
         assert os.path.exists('beautystore/img/'+i),i
         w.writerow([n,'Fidelité',d,p or '','',c,i,'si','',m,k])
-print(len(L),sum(1 for x in L if x[2]),'con precio')
-
+    for n,ma,d,p,c,i in sorted(ACC,key=lambda x:x[4]):
+        assert os.path.exists('beautystore/img/'+i+'.jpg'),i
+        w.writerow([n,ma,d,p or '','',c,i+'.jpg','si','','',''])
+print(len(L)+len(ACC),'productos')
