@@ -27,3 +27,4 @@
 - 2026-12-01 — Nahi & Sol: Tamy ya les mandó el "¿qué les pareció?" (según Tamy). Reemplaza al recordatorio del 2026-12-03: no mandar otro; si no responden, se cierra.
 - 2026-12-01 — Se sumaron Boomer Estudio y keys.brows: 7 contactadas en el día (Renuova dijo no). Boomer, Petita, Osiris y keys.brows van sin muestra armada.
 - 2026-12-01 — Silvia Flamini contactada (8 en el día). THM Masajes descartado: web propia que no aparecía en la bio, salió al buscar el nombre. Regla: buscar siempre el nombre del negocio antes de escribir.
+- 2026-12-01 — Beauty Store: Juli y Ro pidieron (audio) que al tocar la foto se vea descripción, modo de uso y demás. Agregada la ficha en beautystore/index.html: lee descripcion y las columnas opcionales de la Hoja 1 'modo de uso', 'contenido', 'ingredientes', 'precauciones' (faltan crear en la planilla al cargar). Modo de uso y precauciones solo del envase o la web del fabricante, nunca inventados.

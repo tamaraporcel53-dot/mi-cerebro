@@ -60,3 +60,6 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 | **Mié 2/12** | **Última revisión y entrega** |
 
 - 2026-11-30 18:13 (Tamy): Juli y Ro dijeron que pasan el material hoy a la tarde/noche. Al recibirlo, controlar contra la lista de arriba.
+
+- [ ] (2026-12-01) Crear en la Hoja 1 las columnas: modo de uso, contenido, ingredientes, precauciones. La ficha que las muestra ya está en la página.
+- [ ] (2026-12-01) Pedirles foto del dorso del envase de cada producto y que revisen los textos antes de publicar.
