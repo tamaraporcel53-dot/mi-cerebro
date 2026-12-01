@@ -24,7 +24,7 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] Definir con ellas la fecha de la 2.ª cuota ($95.000)
 - [x] Cuenta de Netlify creada, plan gratis (2026-11-30, visto en captura de Tamy). 300 creditos por mes, 15 por publicacion
 - [ ] Subir una foto de prueba a Drive ("Cualquier persona con el enlace") y pasar el link
-- [ ] Dar el OK para publicar la hoja Puntos y tocar Aceptar en Chrome
+- [x] OK para publicar la hoja Puntos (2026-12-01)
 - [ ] Decirles que la tarjeta de puntos es un extra de regalo
 - [ ] Dar permiso de Editor en la planilla (recién con los datos reales cargados)
 
@@ -35,7 +35,8 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [x] (2026-11-30) Achicar el apretado del botón "Armá tu pedido" del menú en compu
 - [ ] Verificar en nic.ar requisitos y precio del .com.ar
 - [ ] Probar Netlify y las fotos de Drive
-- [ ] Publicar y conectar la hoja Puntos; 100 códigos en 0 (sacar los 3 de ejemplo)
+- [x] (2026-12-01) Hoja Puntos publicada y conectada; 100 códigos en 0 (`BeautyStore-codigos-puntos.csv`). Hoja 1 vacía, solo encabezados; copia de los 8 ejemplos en `BeautyStore-copia-ejemplos-productos-2026-12-01.csv`
+- [ ] SACAR del index.html los productos de muestra escritos adentro (se ven si la planilla está vacía o no carga)
 - [ ] Cargar productos y fotos reales; sacar precios de ejemplo y la nota "MUESTRA"
 - [ ] Conectar el WhatsApp, mayorista, envíos y test
 - [ ] Sacar "Propuesta de diseño", "Página de muestra" y el título de propuesta
