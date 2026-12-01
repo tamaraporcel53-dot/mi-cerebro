@@ -70,3 +70,5 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] (2026-12-01) Tamy: portadas por TIPO de producto (ej. Tratamientos capilares con todos adentro), se arman cuando avise que están todos. Juli y Ro mandan solo algunos productos; el resto se suma después.
 - (2026-12-01) Lista de precios recibida: ver BeautyStore-productos-lista.md
 - (2026-12-01) 7 descripciones recibidas: BeautyStore-descripciones.md. Cortadas: Multi-Acción y Rulos. Ampolla Keratina: 1 unidad, confirmado.
+- (2026-12-01) BeautyStore-productos.csv: los 26 con foto, descripcion y modo de uso; 20 con precio. Falta pasarlo a la Hoja 1.
+- (2026-12-01) LOS 26 PRODUCTOS CARGADOS EN LA HOJA 1 y comprobados contra el CSV. Falta: revisión de Juli y Ro, mayorista, envíos, y todo lo de publicar.

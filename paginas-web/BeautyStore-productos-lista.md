@@ -46,3 +46,5 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Repetidas: Shampoo Keratina 900 (x2). Máscaras Keratina 270 y 1000 y Acondicionador Keratina (x2 cada una): mandadas por ellas, confirman las bajadas de la web. Acondicionador de ellas (380 px): keratin-acondicionador-230-ellas.jpg, envase distinto al de la web.
 - Sospecha: el Shampoo Keratina 900 llegó dos veces; capaz una debía ser el Acondicionador Keratina 900.
 - Total: 26 productos; 19 con foto y precio.
+- 2026-12-01: precios: Shampoo Mythical Argán 260ML $6.900. Máscaras Keratina 1000 $15.900 y 270 $5.500 (iguales a los ya anotados). Siguen sin precio 6: Almendras 270 y 1000, Shampoo Keratina 900, Coco & Vainilla 270 y 1000, Acondicionador Argán 260. Tamy pide que las descripciones las ponga yo (textos oficiales en fidelite-textos-oficiales.txt).
+- 2026-12-01: precios de los 6 restantes (pegados por Tamy): Acond. Argán 6900; Coco & Vainilla 1000 15900 y 270 5500; Shampoo Keratina 900 14900; Almendras 1000 15900 y 270 5500. Los 26 completos.
