@@ -33,3 +33,4 @@
 - 2026-12-01 — Error mío: ordené portadas por tipo de producto; Juli y Ro las quieren por marca y adentro por tipo. Mi borrador de portadas no pasó por ellas antes de cargar.
 - 2026-12-01 — Error mío: abrevié descripciones que Juli y Ro habían mandado completas. Tamy: van tal cual, la clienta tiene que reconocer su texto. Aplica a toda página: no resumir lo que manda la clienta.
 - 2026-12-01 — Petita: no por ahora ("cuando tengamos más flujo de gente"). Objeción: ve la página como algo para cuando ya hay mucha clientela.
+- 2026-12-01 — Cierre Beauty Store: 38 productos en la Hoja 1 (36 con ficha larga), página con portadas por marca + Accesorios, ficha, 60/20 automático. Las chicas vieron una muestra; Netlify se sube al final, una sola vez. Antes: volver a correr BeautyStore-netlify.py. Pendientes en paginas-web/BeautyStore-PENDIENTES.md.
