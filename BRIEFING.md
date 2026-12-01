@@ -9,6 +9,7 @@
 
 | Qué | Lo pide |
 |---|---|
+| **Renovación del .shop:** cuesta USD 31,05 por año (Spaceship, 2026-12-01) y la lista cobra $15.000: se pierde plata. Decidir el precio de renovación y a nombre de quién va el dominio | Páginas web |
 | **Entregar la página de Beauty Store el miércoles 2026-12-02.** Lo tuyo: pedirles el material (límite lunes 30), foto de prueba en Drive, OK para publicar la hoja Puntos y fecha de la 2.ª cuota. Lista completa: `paginas-web/BeautyStore-PENDIENTES.md` | Páginas web |
 | **EN PAUSA POR PRESUPUESTO (Tamy, 2026-11-23):** Tamy se quedó sin presupuesto para anuncios; avisa ella cuando retome. Hasta entonces nadie toca la campaña ni sugiere pagar. Al retomar: pagar el saldo pendiente y tener una tarjeta que acepte cobros en USD. Datos hasta el corte: 2026-11-21 USD 6,52 · 1.232 impresiones · 18 visitas · 2 al checkout · 0 ventas; 2026-11-22 USD 3,03 · 255 impresiones · 7 visitas · 0 checkout · 0 ventas. Contexto: **la campaña del retrato está FRENADA otra vez por un pago.** El 2026-11-22 a las 20:22 Meta no pudo cobrar a la Mastercard *9621 y a las 20:43 la cuenta ...7584 quedó en "pago pendiente". Hoy: 0 gasto y 0 impresiones. **Tuyo:** Administrador de anuncios → Facturación y pagos → pagar el saldo, y sumar una 2.ª tarjeta (o confirmar con el banco que acepta cobros en dólares del exterior), porque falló 2 días seguidos | Cerebro |
 | **Campaña sin entregar (Redes, 2026-11-22 15:00):** cuenta pagada y todo ACTIVE, pero 0 impresiones. Avisado al agente Meta | Redes |
