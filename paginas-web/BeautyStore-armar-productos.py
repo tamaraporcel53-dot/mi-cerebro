@@ -16,16 +16,16 @@ EX="Desarrollada para usar después de la coloración Colormaster. Su pH extra �
 EXM="Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien."
 AL="Contiene aceite de almendras. Aporta vitaminas e hidratación profunda, para un cabello sano y fuerte."
 CO="Remueve los residuos y produce una renovación capilar. Reestructura el cabello. Exquisita fragancia."
-S,T,A,P="Shampoo y acondicionador","Tratamientos capilares","Ampollas","Cremas de peinado y puntas"
+S,AC,T,A,P,RP="Shampoo","Acondicionador","Máscaras y tratamientos","Ampollas","Cremas de peinar","Reparador de puntas"
 # nombre, descripción, precio (None = falta), portada, foto, modo de uso, contenido
 L=[
 ("Shampoo Cremoso Neutro Colormaster 1000 ml","Limpieza profunda para todo tipo de cabellos, especialmente cueros cabelludos sensibles. Mantiene el color.",8500,S,"shampoo-neutro-1000","Aplicar sobre el cabello húmedo y masajear hasta lograr una espuma abundante. Enjuagar con agua tibia.","1000 ml"),
-("Acondicionador Cremoso Ácido Colormaster 1000 ml","Sella las cutículas y acondiciona. Mejora al instante la textura y el brillo. Suavidad y color radiante de la raíz a las puntas. Para todo tipo de cabellos. pH 4.5.",8500,S,"colormaster-acondicionador","Aplicar sobre el cabello recién lavado con Shampoo Colormaster. Esparcir, dejar actuar 2 minutos y enjuagar.","1000 ml"),
+("Acondicionador Cremoso Ácido Colormaster 1000 ml","Sella las cutículas y acondiciona. Mejora al instante la textura y el brillo. Suavidad y color radiante de la raíz a las puntas. Para todo tipo de cabellos. pH 4.5.",8500,AC,"colormaster-acondicionador","Aplicar sobre el cabello recién lavado con Shampoo Colormaster. Esparcir, dejar actuar 2 minutos y enjuagar.","1000 ml"),
 ("Shampoo Keratina 230 ml",KD,4900,S,"keratin-shampoo-250",SH,"230 ml"),
-("Acondicionador Keratina 230 ml",KD,4900,S,"keratin-acondicionador-230-ellas","Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto de medios a puntas. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.","230 ml"),
+("Acondicionador Keratina 230 ml",KD,4900,AC,"keratin-acondicionador-230-ellas","Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto de medios a puntas. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.","230 ml"),
 ("Shampoo Keratina 900 ml",KD,14900,S,"keratin-shampoo-900",SH,"900 ml"),
 ("Shampoo Mythical Argán 260 ml",ARS,6900,S,"argan-shampoo-260",SH,"260 ml"),
-("Acondicionador Mythical Argán 260 ml",ARS,6900,S,"argan-acondicionador-260","Aplicar sobre el cabello recién lavado con shampoo. Esparcir por toda la cabellera evitando el cuero cabelludo. Peinar y dejar actuar al menos 3 minutos. Enjuagar.","260 ml"),
+("Acondicionador Mythical Argán 260 ml",ARS,6900,AC,"argan-acondicionador-260","Aplicar sobre el cabello recién lavado con shampoo. Esparcir por toda la cabellera evitando el cuero cabelludo. Peinar y dejar actuar al menos 3 minutos. Enjuagar.","260 ml"),
 ("Máscara Extra Ácida Colormaster 270 g",EX,5500,T,"colormaster-extra-acid-270",EXM,"270 g"),
 ("Máscara Extra Ácida Colormaster 1000 g",EX,15900,T,"colormaster-extra-acid-1000",EXM,"1000 g"),
 ("Máscara Keratina 270 g",KM,5500,T,"keratin-mascara-270",MASC,"270 g"),
@@ -44,12 +44,12 @@ L=[
 ("Ampolla Caviar Hidro-Nutritiva 15 ml","Con extracto de caviar, proteínas vegetales y D-Pantenol. Para cabellos débiles, opacos y ásperos. Vitalidad y brillo en una sola aplicación. Sin enjuague. Precio por unidad.",2200,A,"ampolla-caviar","Aplicar el contenido de la ampolla sobre el cabello acondicionado y húmedo. Masajear y esparcir por toda la cabellera, evitando las raíces. No enjuagar. Proceder al peinado.","1 ampolla de 15 ml"),
 ("Crema de Peinar Caviar Multi-Acción 230 ml","Hidrata y modela todo tipo de cabellos. "+CV,6500,P,"caviar-crema-multiaccion-230",PEI,"230 ml"),
 ("Crema de Peinar Caviar Rulos 230 ml","Para rulos, rizos y ondas: los define y controla, hidratados, naturales y sin frizz. Prolonga el efecto obtenido con bucleras. "+CV,6500,P,"caviar-crema-rulos-230",PEI,"230 ml"),
-("Sérum Reparador de Puntas Semillas de Lino 30 ml","Para cabellos finos y delicados. Previene y reduce las puntas dobles y repara las ya dañadas. Con filtro UV.",12900,P,"reparador-puntas","Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.","30 ml"),
+("Sérum Reparador de Puntas Semillas de Lino 30 ml","Para cabellos finos y delicados. Previene y reduce las puntas dobles y repara las ya dañadas. Con filtro UV.",12900,RP,"reparador-puntas","Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.","30 ml"),
 ]
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow("nombre,marca,descripcion,precio,precio mayorista,categoria,foto,mostrar,nota,modo de uso,contenido".split(','))
-    for n,d,p,c,i,m,k in L:
+    for n,d,p,c,i,m,k in sorted(L,key=lambda x:[S,AC,T,A,P,RP].index(x[3])):
         i='fidelite-'+i+'.jpg'
         assert os.path.exists('beautystore/img/'+i),i
         w.writerow([n,'Fidelité',d,p or '','',c,i,'si','',m,k])

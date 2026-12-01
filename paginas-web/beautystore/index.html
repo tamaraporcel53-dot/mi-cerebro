@@ -103,6 +103,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-f
 .cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .cat{position:relative;border-radius:26px;overflow:hidden;border:1px solid var(--linea);max-width:100%;background:var(--negro);color:var(--blanco);text-decoration:none;display:flex;flex-direction:column}
 .cat img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;transition:transform .7s}
+.cat:only-child{grid-column:1/-1;width:min(420px,100%)}
 .cat:hover img{transform:scale(1.04)}
 .cat>div{background:var(--negro);flex:1;width:100%}
 .cat div{position:relative;z-index:1;padding:26px}
@@ -342,7 +343,7 @@ footer p{font-size:14px}
     <div class="wrap">
       <div class="head">
         <div><span class="eyebrow">Armá tu pedido</span><h2>Elegí tus <em>productos</em></h2></div>
-        <p class="lead">Elegí una categoría y tocá "Agregar" en lo que quieras. Cuando termines, mandás el pedido por WhatsApp y te confirmamos precio y entrega.</p>
+        <p class="lead">Elegí una marca y tocá "Agregar" en lo que quieras. Cuando termines, mandás el pedido por WhatsApp y te confirmamos precio y entrega.</p>
       </div>
       <div class="buscar" role="search">
         <input type="search" id="buscar" placeholder="Buscá un producto" aria-label="Buscar un producto" autocomplete="off" enterkeyhint="search">
@@ -350,7 +351,7 @@ footer p{font-size:14px}
       </div>
       <div class="cats" id="portadas"></div>
       <div class="cat-cab" id="cat-cab" hidden>
-        <a class="btn btn-linea btn-sm" href="#productos" id="volver">← Categorías</a>
+        <a class="btn btn-linea btn-sm" href="#productos" id="volver">← Marcas</a>
         <h3 id="cat-tit" tabindex="-1"></h3>
         <span class="cuantos" id="cuantos" aria-live="polite"></span>
       </div>
@@ -561,32 +562,34 @@ footer p{font-size:14px}
     $$("#horarios li").forEach(function(li){if(li.getAttribute("data-dias").split(",").indexOf(String(dia))>-1)li.classList.add("hoy")});
   }catch(e){}
 
-  /* Portadas por categoría: salen solas de la planilla, en el orden en que aparecen.
-     Foto de la portada = la del primer producto. Para fijar otra: PORTADAS={"perfumeria":"img/archivo.jpg"} */
+  /* Portadas por MARCA (columna marca) y adentro, botones por TIPO (columna categoria). Salen solos de la planilla.
+     Foto de la portada = la del primer producto. Para fijar otra: PORTADAS={"fidelite":"img/archivo.jpg"} */
   var PORTADAS={};
-  var fCat="",fMarca="",fTexto="",CATS=[["capilar","Capilar"],["accesorios","Accesorios"],["ampollas","Ampollas"]];
+  var fCat="",fTipo="",fTexto="",MARCAS=[],CATS=[["capilar","Capilar"],["accesorios","Accesorios"],["ampollas","Ampollas"]];
   function marcaDe(pr){return $("small",pr).textContent.trim()}
   function catsDe(pr){return pr.getAttribute("data-cat").split(" ")}
-  function nombreCat(k){var c=CATS.filter(function(x){return x[0]===k})[0];return c?c[1]:"Todos los productos"}
+  function claveMarca(pr){return slug(marcaDe(pr))||"otros"}
+  function nombreCat(k){var c=MARCAS.filter(function(x){return x[0]===k})[0];return c?c[1]:"Todos los productos"}
   function aplicar(){
-    var pal=slug(fTexto).split("-").filter(Boolean),busca=pal.length>0||!!fMarca,n=0;
+    var pal=slug(fTexto).split("-").filter(Boolean),busca=pal.length>0,n=0;
     var tapa=!fCat&&!busca;
     $$("#prods .prod").forEach(function(pr){
       var cs=catsDe(pr),info=slug(marcaDe(pr)+" "+$("h3",pr).textContent+" "+$("p",pr).textContent+" "+cs.join(" ")+" "+$("img",pr).alt);
-      var ok=!tapa&&(!fCat||fCat==="todos"||cs.indexOf(fCat)>-1)&&(!fMarca||slug(marcaDe(pr))===fMarca)&&pal.every(function(x){return info.indexOf(x)>-1});
+      var ok=!tapa&&(!fCat||fCat==="todos"||claveMarca(pr)===fCat)&&(!fTipo||cs.indexOf(fTipo)>-1)&&pal.every(function(x){return info.indexOf(x)>-1});
       pr.hidden=!ok;if(ok)n++;
     });
     $("#portadas").hidden=!tapa;$("#prods").hidden=tapa;$("#cat-cab").hidden=tapa;$("#filtros").hidden=tapa||!fCat;
     $("#vacio").hidden=tapa||n>0;
     $("#cat-tit").textContent=fCat?nombreCat(fCat):"Resultados";
     $("#cuantos").textContent=n+(n===1?" producto":" productos");
-    $$("#filtros button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-f")===fCat?"true":"false")});
+    $$("#filtros button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-f")===fTipo?"true":"false")});
   }
   function armarPortadas(){
-    var p=$("#portadas"),fil=$("#filtros"),marcas={},sel=$("#marca"),prods=$$("#prods .prod");
-    p.innerHTML="";fil.innerHTML="";
-    CATS.forEach(function(c){
-      var de=prods.filter(function(x){return catsDe(x).indexOf(c[0])>-1});if(!de.length)return;
+    var p=$("#portadas"),prods=$$("#prods .prod"),vistas={};
+    MARCAS=[];p.innerHTML="";$("#marca").hidden=true;
+    prods.forEach(function(x){var k=claveMarca(x);if(!vistas[k]){vistas[k]=1;MARCAS.push([k,marcaDe(x)||"Otros"])}});
+    MARCAS.forEach(function(c){
+      var de=prods.filter(function(x){return claveMarca(x)===c[0]});
       var a=document.createElement("a"),i=document.createElement("img");a.className="cat";a.href="#cat-"+c[0];
       i.alt="";i.src=PORTADAS[c[0]]||$("img",de[0]).getAttribute("src");i.onerror=function(){this.remove()};
       a.appendChild(i);
@@ -594,28 +597,30 @@ footer p{font-size:14px}
       $("b",d).textContent=c[1];$("span",d).textContent=de.length+(de.length===1?" producto":" productos");
       a.appendChild(d);p.appendChild(a);
     });
-    CATS.concat([["todos","Todos"]]).forEach(function(c){
-      if(c[0]!=="todos"&&!prods.some(function(x){return catsDe(x).indexOf(c[0])>-1}))return;
+    armarTipos();
+  }
+  // Botones de adentro de la marca: Todo, Shampoo, Acondicionador...
+  function armarTipos(){
+    var fil=$("#filtros");fil.innerHTML="";
+    var de=$$("#prods .prod").filter(function(x){return claveMarca(x)===fCat});
+    var hay=CATS.filter(function(c){return de.some(function(x){return catsDe(x).indexOf(c[0])>-1})});
+    if(!hay.some(function(c){return c[0]===fTipo}))fTipo="";
+    if(hay.length<2)return;
+    [["","Todo"]].concat(hay).forEach(function(c){
       var b=document.createElement("button");b.type="button";b.setAttribute("data-f",c[0]);b.textContent=c[1];fil.appendChild(b);
     });
-    prods.forEach(function(x){var m=marcaDe(x),k=slug(m);if(k&&!marcas[k])marcas[k]=m});
-    var ks=Object.keys(marcas).sort(function(x,y){return marcas[x].localeCompare(marcas[y],"es")});
-    sel.innerHTML='<option value="">Todas las marcas</option>';
-    ks.forEach(function(k){var o=document.createElement("option");o.value=k;o.textContent=marcas[k];sel.appendChild(o)});
-    if(!marcas[fMarca])fMarca="";
-    sel.value=fMarca;sel.hidden=ks.length<2;
   }
   // La categoría va en la dirección (#cat-...), así el botón "atrás" del celu vuelve a las portadas
   function leerDir(){
     var h=location.hash,k=h.indexOf("#cat-")===0?h.slice(5):"";
-    return k==="todos"||$$("#filtros button").some(function(b){return b.getAttribute("data-f")===k})?k:"";
+    return k==="todos"||MARCAS.some(function(m){return m[0]===k})?k:"";
   }
-  function limpiarBusqueda(){fMarca="";fTexto="";$("#buscar").value="";$("#marca").value=""}
+  function limpiarBusqueda(){fTipo="";fTexto="";$("#buscar").value=""}
   function irArriba(){$("#productos .buscar").scrollIntoView()}
   function navegar(){
     var h=location.hash;
     if(h!=="#productos"&&h.indexOf("#cat-")!==0&&h)return;
-    limpiarBusqueda();fCat=leerDir();aplicar();
+    limpiarBusqueda();fCat=leerDir();armarTipos();aplicar();
     if(fCat){irArriba();$("#cat-tit").focus({preventScroll:true})}
   }
   window.addEventListener("hashchange",navegar);
@@ -627,12 +632,11 @@ footer p{font-size:14px}
     var a=e.target.closest("a");if(!a)return;
     if(location.hash===a.getAttribute("href")){e.preventDefault();navegar()}
   });
-  $("#filtros").addEventListener("click",function(e){var b=e.target.closest("button");if(b)location.hash="#cat-"+b.getAttribute("data-f")});
+  $("#filtros").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;fTipo=b.getAttribute("data-f");aplicar();irArriba()});
   $("#buscar").addEventListener("input",function(){fTexto=this.value;aplicar()});
   $("#buscar").addEventListener("keydown",function(e){if(e.key==="Enter")this.blur()});
-  $("#marca").addEventListener("change",function(){fMarca=this.value;aplicar()});
   $("#limpiar").addEventListener("click",verPortadas);
-  armarPortadas();fCat=leerDir();aplicar();
+  armarPortadas();fCat=leerDir();armarTipos();aplicar();
 
   /* Catálogo: nombre -> precios. Arranca con los productos de muestra; la planilla lo reemplaza */
   var CAT={},conPlanilla=false;
@@ -698,8 +702,8 @@ footer p{font-size:14px}
       var cont=$("#prods");cont.innerHTML="";
       lista.forEach(function(p){if(!p.agotado)CAT[p.nombre]={precio:p.precio,mayor:p.mayor};cont.appendChild(tarjeta(p))});verMas();
       CATS=cats;armarPortadas();
-      if(location.hash.indexOf("#cat-")===0)fCat=leerDir();else if(fCat!=="todos"&&!cats.some(function(c){return c[0]===fCat}))fCat="";
-      aplicar();
+      if(location.hash.indexOf("#cat-")===0)fCat=leerDir();else if(fCat!=="todos"&&!MARCAS.some(function(c){return c[0]===fCat}))fCat="";
+      armarTipos();aplicar();
       if(fCat&&location.hash.indexOf("#cat-")===0)irArriba();
       pintar();
     }).catch(function(){/* si la planilla no carga, quedan los productos de muestra */});
