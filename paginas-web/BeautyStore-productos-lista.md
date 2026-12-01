@@ -54,3 +54,4 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Lima Recta Negra 100/180 (China) L26: 900. Foto jessamy-lima-recta-negra-l26.jpg. Recibida, SIN cargar.
 - Cepillo Neumático Metalizado C951: 7500. Foto jessamy-cepillo-neumatico-c951.jpg. Recibido, SIN cargar.
 - Cepillo Ultraliviano Cuadrado C2303 (en la foto: lila y negro): 8500. Foto jessamy-cepillo-ultraliviano-c2303.jpg. Recibido, SIN cargar.
+- Cepillo Tipo Spazzola (Plateado) C106: 7500. Foto jessamy-cepillo-spazzola-c106.jpg. Recibido, SIN cargar.
