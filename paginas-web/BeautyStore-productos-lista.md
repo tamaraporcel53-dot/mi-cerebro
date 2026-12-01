@@ -33,3 +33,8 @@ Fotos sin precio: fidelite-colormaster-acondicionador, fidelite-caviar-mascara-1
 | SERUM REPARADOR DE PUNTAS SEMILLAS DE LINO 30ML | SIGUE SIN PRECIO | fidelite-reparador-puntas.jpg |
 
 Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
+
+## Fotos faltantes (2026-12-01): bajadas de fidelite.com.ar (web oficial) a pedido de Tamy
+- fidelite-shampoo-neutro-1000, fidelite-keratin-acondicionador-230, fidelite-keratin-mascara-1000, fidelite-keratin-mascara-270. Juli y Ro tienen que confirmar que son los que venden.
+- Contenido Shampoo y Acondicionador Keratina: la web oficial los llama 230 ml (dirección vieja "250-ml") y el envase de la foto dice 250 ml. La lista de ellas dice 230: usar 230 y que miren el envase.
+- Estado: 19 productos con foto; 18 con precio; falta el del Reparador de Puntas. La web oficial tiene descripción y modo de empleo de respaldo.
