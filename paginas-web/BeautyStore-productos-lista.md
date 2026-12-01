@@ -1,0 +1,21 @@
+# Beauty Store: productos recibidos (precio minorista según Juli y Ro, pegado por Tamy el 2026-12-01)
+
+Todos Fidelité. Foto = archivo en beautystore/img/. NADA cargado todavía en la planilla.
+
+| Producto (texto de ellas) | Precio | Foto | Duda |
+|---|---|---|---|
+| SHAMPOO NEUTRO 1000ML | 8500 | FALTA | |
+| MASCARA CAPILAR EXTRA ACIDA 270ML | 5500 | fidelite-colormaster-extra-acid-270.jpg | el envase dice 270 g |
+| MASCARA CAPILAR EXTRA ACIDA 1000ML | 15900 | fidelite-colormaster-extra-acid-1000.jpg | el envase dice 1000 g |
+| MASCARA CAPILAR HIDRO NUTRITIVA 250ML | 8500 | fidelite-caviar-mascara-chica.jpg | sería la Caviar chica: confirmar |
+| SERUM REPARADOR DE PUNTAS SEMILLAS DE LINO 30ML | FALTA | fidelite-reparador-puntas.jpg | sin precio |
+| AMPOLLA COMPLEJO NUTRITIVO INSTANTANEO 15ML | 2200 c/u | fidelite-complejo-nutritivo.jpg | por unidad |
+| CAVIAR CREMA DE PEINAR MULTI-ACCION 230ML | 6500 | fidelite-caviar-crema-multiaccion-230.jpg | |
+| CAVIAR CREMA DE PEINAR RULOS 230ML | 6500 | fidelite-caviar-crema-rulos-230.jpg | |
+| AMPOLLA KERATINA 15ML | 2200 | fidelite-ampolla-keratina.jpg | se supone c/u |
+| SHAMPOO KERATINA 230ML | 4900 | fidelite-keratin-shampoo-250.jpg | el envase dice 250 ml |
+| ACONDICIONADOR KERATINA 230ML | 4900 | FALTA | revisar ml |
+| MASCARA CAPILAR KERATINA 1000ML | 15900 | FALTA | |
+| MASCARA CAPILAR KERATINA 270ML | 5500 | FALTA | |
+
+Fotos sin precio: fidelite-colormaster-acondicionador, fidelite-caviar-mascara-1000, fidelite-argan-mascara-1000, fidelite-argan-mascara-chica, fidelite-ampolla-lino, fidelite-ampolla-caviar.

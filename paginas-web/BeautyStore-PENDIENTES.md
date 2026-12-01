@@ -68,3 +68,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] (2026-12-01) +2 fotos (Caviar crema de peinado Rulos 230 ml, azul; Multi-Acción 230 ml, violeta): van 13. Tamy pasa primero todas las fotos y después todos los textos; repaso juntas y OK antes de cargar.
 - [ ] (2026-12-01) +2 fotos (Keratin Shampoo 250 ml; ampollas Complejo Keratínico): van 15.
 - [ ] (2026-12-01) Tamy: portadas por TIPO de producto (ej. Tratamientos capilares con todos adentro), se arman cuando avise que están todos. Juli y Ro mandan solo algunos productos; el resto se suma después.
+- (2026-12-01) Lista de precios recibida: ver BeautyStore-productos-lista.md
