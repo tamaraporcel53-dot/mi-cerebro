@@ -1,5 +1,6 @@
 # Genera BeautyStore-productos.csv (listo para la Hoja 1). Textos: Juli y Ro + fidelite.com.ar
 import csv, os
+from BeautyStore_textos import texto
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 MASC="Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana."
 SH="Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua."
@@ -63,15 +64,18 @@ ACC=[
 # Otras marcas: nombre, marca, descripción, precio, tipo, foto, modo de uso, contenido
 OTR=[
 ("Tratamiento Acondicionador Equave 2 Phase 250 ml","Revlon","Tratamiento nutritivo en dos fases. Hidrata y nutre el cabello seco, dañado y frágil. Sin enjuague. Industria argentina.",18000,"Tratamientos","revlon-equave-2phase-250","Agitar bien antes de usar para mezclar las dos fases. Vaporizar sobre el cabello húmedo o seco y peinar. No enjuagar.","250 ml"),
+("Sérum Lisso Look Lovely Color 100 ml","Revlon","Controller serum. Alisa, controla y nutre los cabellos secos, rebeldes y encrespados. Industria argentina.",23500,"Sérum","lovely-lissolook-serum-100","","100 ml"),
 ]
 with open('BeautyStore-productos.csv','w',newline='',encoding='utf-8') as f:
     w=csv.writer(f)
     w.writerow("nombre,marca,descripcion,precio,precio mayorista,categoria,foto,mostrar,nota,modo de uso,contenido".split(','))
     for n,d,p,c,i,m,k in sorted(L,key=lambda x:[S,AC,T,A,P,SP,RP].index(x[3])):
+        d,m=texto(n,d,m)
         i='fidelite-'+i+'.jpg'
         assert os.path.exists('beautystore/img/'+i),i
         w.writerow([n,'Fidelité',d,p or '','',c,i,'si','',m,k])
     for n,ma,d,p,c,i,m,k in OTR:
+        d,m=texto(n,d,m)
         assert os.path.exists('beautystore/img/'+i+'.jpg'),i
         w.writerow([n,ma,d,p or '','',c,i+'.jpg','si','',m,k])
     for n,ma,d,p,c,i in sorted(ACC,key=lambda x:x[4]):

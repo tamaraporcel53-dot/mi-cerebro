@@ -1,33 +1,280 @@
 nombre	marca	descripcion	precio	precio mayorista	categoria	foto	mostrar	nota	modo de uso	contenido
-Shampoo Cremoso Neutro Colormaster 1000 ml	Fidelité	Limpieza profunda para todo tipo de cabellos, especialmente cueros cabelludos sensibles. Mantiene el color.	8500		Shampoo	fidelite-shampoo-neutro-1000.jpg	si		Aplicar sobre el cabello húmedo y masajear hasta lograr una espuma abundante. Enjuagar con agua tibia.	1000 ml
-Shampoo Keratina 230 ml	Fidelité	Reestructurante y anti-frizz. Repara y fortalece la fibra capilar dañada. Le devuelve su soltura y flexibilidad natural, logrando un cabello suave, con brillo y vitalidad. Ideal para cabellos quebradizos y maltratados.	4900		Shampoo	fidelite-keratin-shampoo-250.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	230 ml
-Shampoo Keratina 900 ml	Fidelité	Reestructurante y anti-frizz. Repara y fortalece la fibra capilar dañada. Le devuelve su soltura y flexibilidad natural, logrando un cabello suave, con brillo y vitalidad. Ideal para cabellos quebradizos y maltratados.	14900		Shampoo	fidelite-keratin-shampoo-900.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	900 ml
-Shampoo Mythical Argán 260 ml	Fidelité	Tratamiento capilar anti-age con aceite virgen de argán, para todo tipo de cabellos. Combate el frizz, aporta hidratación profunda, nutrición intensa y brillo instantáneo. Gran poder desenredante. Con filtro UV.	6900		Shampoo	fidelite-argan-shampoo-260.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	260 ml
-Acondicionador Cremoso Ácido Colormaster 1000 ml	Fidelité	Sella las cutículas y acondiciona. Mejora al instante la textura y el brillo. Suavidad y color radiante de la raíz a las puntas. Para todo tipo de cabellos. pH 4.5.	8500		Acondicionador	fidelite-colormaster-acondicionador.jpg	si		Aplicar sobre el cabello recién lavado con Shampoo Colormaster. Esparcir, dejar actuar 2 minutos y enjuagar.	1000 ml
-Acondicionador Keratina 230 ml	Fidelité	Reestructurante y anti-frizz. Repara y fortalece la fibra capilar dañada. Le devuelve su soltura y flexibilidad natural, logrando un cabello suave, con brillo y vitalidad. Ideal para cabellos quebradizos y maltratados.	4900		Acondicionador	fidelite-keratin-acondicionador-230-ellas.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto de medios a puntas. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	230 ml
-Acondicionador Mythical Argán 260 ml	Fidelité	Tratamiento capilar anti-age con aceite virgen de argán, para todo tipo de cabellos. Combate el frizz, aporta hidratación profunda, nutrición intensa y brillo instantáneo. Gran poder desenredante. Con filtro UV.	6900		Acondicionador	fidelite-argan-acondicionador-260.jpg	si		Aplicar sobre el cabello recién lavado con shampoo. Esparcir por toda la cabellera evitando el cuero cabelludo. Peinar y dejar actuar al menos 3 minutos. Enjuagar.	260 ml
-Máscara Extra Ácida Colormaster 270 g	Fidelité	Desarrollada para usar después de la coloración Colormaster. Su pH extra ácido sella la fibra capilar y fija el color. Hidratación profunda y gran poder desenredante, para un cabello saludable y con brillo.	5500		Máscaras y tratamientos	fidelite-colormaster-extra-acid-270.jpg	si		Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien.	270 g
-Máscara Extra Ácida Colormaster 1000 g	Fidelité	Desarrollada para usar después de la coloración Colormaster. Su pH extra ácido sella la fibra capilar y fija el color. Hidratación profunda y gran poder desenredante, para un cabello saludable y con brillo.	15900		Máscaras y tratamientos	fidelite-colormaster-extra-acid-1000.jpg	si		Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien.	1000 g
-Máscara Keratina 270 g	Fidelité	Repara y fortalece la fibra capilar dañada. Devuelve la vitalidad y el brillo, y otorga suavidad al cabello.	5500		Máscaras y tratamientos	fidelite-keratin-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
-Máscara Keratina 1000 g	Fidelité	Repara y fortalece la fibra capilar dañada. Devuelve la vitalidad y el brillo, y otorga suavidad al cabello.	15900		Máscaras y tratamientos	fidelite-keratin-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
-Máscara Caviar Hidro-Nutritiva 250 ml	Fidelité	Tratamiento anti-age con extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz. Combate y retrasa el envejecimiento capilar. Devuelve la vitalidad perdida, con brillo, suavidad e hidratación. Con filtro UV.	8500		Máscaras y tratamientos	fidelite-caviar-mascara-chica.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto por toda la cabellera. Dejar actuar de 3 a 5 minutos y enjuagar con abundante agua.	250 ml
-Máscara Caviar Hidro-Nutritiva 1000 ml	Fidelité	Tratamiento anti-age con extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz. Combate y retrasa el envejecimiento capilar. Devuelve la vitalidad perdida, con brillo, suavidad e hidratación. Con filtro UV.	15900		Máscaras y tratamientos	fidelite-caviar-mascara-1000.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto por toda la cabellera. Dejar actuar de 3 a 5 minutos y enjuagar con abundante agua.	1000 ml
-Máscara Mythical Argán 250 ml	Fidelité	Para todo tipo de cabellos, a base de aceite virgen de argán. Tratamiento anti-age de hidratación profunda y nutrición intensa, con textura ligera y brillo instantáneo. Anti-frizz y con filtro UV.	9500		Máscaras y tratamientos	fidelite-argan-mascara-chica.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Esparcir de manera uniforme de medios a puntas (a 1 cm de la raíz). Masajear y peinar. Dejar actuar no menos de 10 minutos. Enjuagar con abundante agua.	250 ml
-Máscara Mythical Argán 1000 ml	Fidelité	Para todo tipo de cabellos, a base de aceite virgen de argán. Tratamiento anti-age de hidratación profunda y nutrición intensa, con textura ligera y brillo instantáneo. Anti-frizz y con filtro UV.	15900		Máscaras y tratamientos	fidelite-argan-mascara-1000.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Esparcir de manera uniforme de medios a puntas (a 1 cm de la raíz). Masajear y peinar. Dejar actuar no menos de 10 minutos. Enjuagar con abundante agua.	1000 ml
-Máscara Almendras 270 g	Fidelité	Contiene aceite de almendras. Aporta vitaminas e hidratación profunda, para un cabello sano y fuerte.	5500		Máscaras y tratamientos	fidelite-almendras-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
-Máscara Almendras 1000 g	Fidelité	Contiene aceite de almendras. Aporta vitaminas e hidratación profunda, para un cabello sano y fuerte.	15900		Máscaras y tratamientos	fidelite-almendras-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
-Máscara Coco & Vainilla 270 g	Fidelité	Remueve los residuos y produce una renovación capilar. Reestructura el cabello. Exquisita fragancia.	5500		Máscaras y tratamientos	fidelite-coco-vainilla-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
-Máscara Coco & Vainilla 1000 g	Fidelité	Remueve los residuos y produce una renovación capilar. Reestructura el cabello. Exquisita fragancia.	15900		Máscaras y tratamientos	fidelite-coco-vainilla-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
-Ampolla Complejo Nutritivo Instantáneo 15 ml	Fidelité	Para cabellos opacos, debilitados y quebradizos. Repara al instante gracias a la acción nutritiva e hidratante del D-Pantenol y la vitamina B6. Alto poder desenredante. Precio por unidad.	2200		Ampollas	fidelite-complejo-nutritivo.jpg	si		"Si tiene partes blancas (congelamiento), sumergir la ampolla en agua caliente hasta que recupere su transparencia.
+Shampoo Cremoso Neutro Colormaster 1000 ml	Fidelité	"SHAMPOO CREMOSO NEUTRO - LÍNEA COLORMASTER
+
+Shampoo de limpieza profunda que respeta el color. Es apto para todo tipo de cabellos y está especialmente indicado para cueros cabelludos sensibles.
+
+Beneficios principales
+• Limpia en profundidad.
+• Ayuda a mantener el color.
+• Cuida los cueros cabelludos sensibles.
+• Para todo tipo de cabellos."	8500		Shampoo	fidelite-shampoo-neutro-1000.jpg	si		Aplicar sobre el cabello húmedo y masajear hasta lograr una espuma abundante. Enjuagar con agua tibia.	1000 ml
+Shampoo Keratina 230 ml	Fidelité	"SHAMPOO KERATINA RESTAURADOR - LÍNEA TRATAMIENTOS REPARACIÓN
+
+REESTRUCTURANTE Y ANTI-FRIZZ
+
+• Repara y fortalece la fibra capilar dañada.
+• Le devuelve su soltura y flexibilidad natural, logrando un cabello suave con brillo y vitalidad.
+• Es un producto reestructurante y anti frizz.
+• Ideal para tratar cabellos quebradizos y maltratados."	4900		Shampoo	fidelite-keratin-shampoo-250.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	230 ml
+Shampoo Keratina 900 ml	Fidelité	"SHAMPOO KERATINA RESTAURADOR - LÍNEA TRATAMIENTOS REPARACIÓN
+
+REESTRUCTURANTE Y ANTI-FRIZZ
+
+• Repara y fortalece la fibra capilar dañada.
+• Le devuelve su soltura y flexibilidad natural, logrando un cabello suave con brillo y vitalidad.
+• Es un producto reestructurante y anti frizz.
+• Ideal para tratar cabellos quebradizos y maltratados."	14900		Shampoo	fidelite-keratin-shampoo-900.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	900 ml
+Shampoo Mythical Argán 260 ml	Fidelité	"SHAMPOO MYTHICAL - LÍNEA ARGÁN
+
+Shampoo anti-age con aceite virgen de argán que revitaliza y embellece el cabello. Limpia mientras nutre en profundidad.
+
+Beneficios principales
+• Aporta hidratación profunda y nutrición intensa.
+• Brillo instantáneo desde la aplicación.
+• Combate el frizz y ayuda a desenredar.
+• Combate el envejecimiento capilar (anti-age).
+• Con filtro UV que protege del sol.
+• Apto para todo tipo de cabellos."	6900		Shampoo	fidelite-argan-shampoo-260.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	260 ml
+Shampoo Kill Frizz 230 ml	Fidelité	"SHAMPOO KILL FRIZZ - TU CABELLO BAJO CONTROL
+
+Shampoo de tratamiento anti-frizz con una fragancia delicada que perdura sutilmente. Hidrata el cuero cabelludo y cuida la cutícula desde el primer lavado.
+
+Beneficios principales
+• Repara las cutículas dañadas.
+• Hidrata el cuero cabelludo.
+• Aporta brillo y suavidad.
+• Ayuda a combatir el frizz."	6900		Shampoo	fidelite-killfrizz-shampoo.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto en toda la cabellera. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	230 ml
+Acondicionador Cremoso Ácido Colormaster 1000 ml	Fidelité	"ACONDICIONADOR CREMOSO ÁCIDO - LÍNEA COLORMASTER
+
+Acondicionador con pH 4.5 que sella las cutículas y acondiciona. Complementa al Shampoo Colormaster y mejora al instante la textura del cabello.
+
+Beneficios principales
+• Sella las cutículas.
+• Aporta brillo y suavidad.
+• Color radiante de la raíz a las puntas.
+• Para todo tipo de cabellos."	8500		Acondicionador	fidelite-colormaster-acondicionador.jpg	si		Aplicar sobre el cabello recién lavado con Shampoo Colormaster. Esparcir, dejar actuar 2 minutos y enjuagar.	1000 ml
+Acondicionador Keratina 230 ml	Fidelité	"ACONDICIONADOR KERATINA RESTAURADOR - LÍNEA TRATAMIENTOS REPARACIÓN
+
+REESTRUCTURANTE Y ANTI-FRIZZ
+
+• Repara y fortalece la fibra capilar dañada.
+• Le devuelve su soltura y flexibilidad natural, logrando un cabello suave con brillo y vitalidad.
+• Es un producto reestructurante y anti frizz.
+• Ideal para tratar cabellos quebradizos y maltratados."	4900		Acondicionador	fidelite-keratin-acondicionador-230-ellas.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto de medios a puntas. Dejar actuar al menos 1 minuto y enjuagar con abundante agua.	230 ml
+Acondicionador Mythical Argán 260 ml	Fidelité	"ACONDICIONADOR MYTHICAL - LÍNEA ARGÁN
+
+Acondicionador anti-age con aceite virgen de argán. Acondiciona, desenreda y realza el brillo natural del cabello.
+
+Beneficios principales
+• Aporta hidratación profunda y nutrición intensa.
+• Brillo instantáneo desde la aplicación.
+• Combate el frizz y ayuda a desenredar.
+• Combate el envejecimiento capilar (anti-age).
+• Con filtro UV que protege del sol.
+• Apto para todo tipo de cabellos."	6900		Acondicionador	fidelite-argan-acondicionador-260.jpg	si		Aplicar sobre el cabello recién lavado con shampoo. Esparcir por toda la cabellera evitando el cuero cabelludo. Peinar y dejar actuar al menos 3 minutos. Enjuagar.	260 ml
+Máscara Extra Ácida Colormaster 270 g	Fidelité	"CREMA EXTRA ÁCIDA - LÍNEA COLORMASTER
+
+Crema con pH extra ácido y D-Pantenol, pensada para usar después de la coloración Colormaster. Restaura el cabello, sella la fibra capilar y ayuda a fijar el color.
+
+Beneficios principales
+• Sella la fibra y fija el color.
+• Hidratación profunda.
+• Gran poder desenredante.
+• Cabello saludable y con brillo."	5500		Máscaras y tratamientos	fidelite-colormaster-extra-acid-270.jpg	si		Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien.	270 g
+Máscara Extra Ácida Colormaster 1000 g	Fidelité	"CREMA EXTRA ÁCIDA - LÍNEA COLORMASTER
+
+Crema con pH extra ácido y D-Pantenol, pensada para usar después de la coloración Colormaster. Restaura el cabello, sella la fibra capilar y ayuda a fijar el color.
+
+Beneficios principales
+• Sella la fibra y fija el color.
+• Hidratación profunda.
+• Gran poder desenredante.
+• Cabello saludable y con brillo."	15900		Máscaras y tratamientos	fidelite-colormaster-extra-acid-1000.jpg	si		Aplicar la cantidad necesaria, de medios a puntas, sobre el cabello mojado. Dejar actuar de 3 a 5 minutos. Enjuagar bien.	1000 g
+Máscara Keratina 270 g	Fidelité	"MÁSCARA CAPILAR KERATINA - LÍNEA REPARACIÓN
+Repara y devuelve la keratina al cabello.
+
+• Repara y fortalece la fibra capilar dañada.
+• Devuelve la vitalidad y el brillo.
+• Otorga suavidad al cabello."	5500		Máscaras y tratamientos	fidelite-keratin-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
+Máscara Keratina 1000 g	Fidelité	"MÁSCARA CAPILAR KERATINA - LÍNEA REPARACIÓN
+Repara y devuelve la keratina al cabello.
+Presentación: Pote 1000 gr.
+
+• Repara y fortalece la fibra capilar dañada.
+• Devuelve la vitalidad y el brillo.
+• Otorga suavidad al cabello."	15900		Máscaras y tratamientos	fidelite-keratin-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
+Máscara Caviar Hidro-Nutritiva 250 ml	Fidelité	"MÁSCARA CAPILAR HIDRO-NUTRITIVA - LÍNEA CAVIAR
+
+Tratamiento capilar anti-age de suavidad y reparación intensivas. Su fórmula combina extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz para combatir y retrasar el envejecimiento del cabello.
+
+Beneficios principales
+• Devuelve la vitalidad perdida.
+• Aporta brillo, suavidad e hidratación.
+• Repara de manera intensiva.
+• Con filtro UV que protege de los rayos ultravioleta."	8500		Máscaras y tratamientos	fidelite-caviar-mascara-chica.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto por toda la cabellera. Dejar actuar de 3 a 5 minutos y enjuagar con abundante agua.	250 ml
+Máscara Caviar Hidro-Nutritiva 1000 ml	Fidelité	"MÁSCARA CAPILAR HIDRO-NUTRITIVA - LÍNEA CAVIAR
+
+Tratamiento capilar anti-age de suavidad y reparación intensivas. Su fórmula combina extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz para combatir y retrasar el envejecimiento del cabello.
+
+Beneficios principales
+• Devuelve la vitalidad perdida.
+• Aporta brillo, suavidad e hidratación.
+• Repara de manera intensiva.
+• Con filtro UV que protege de los rayos ultravioleta."	15900		Máscaras y tratamientos	fidelite-caviar-mascara-1000.jpg	si		Aplicar una pequeña cantidad sobre el cabello mojado. Masajear con la yema de los dedos hasta esparcir el producto por toda la cabellera. Dejar actuar de 3 a 5 minutos y enjuagar con abundante agua.	1000 ml
+Máscara Mythical Argán 250 ml	Fidelité	"MÁSCARA CAPILAR - LÍNEA ARGÁN
+
+Máscara a base de aceite virgen de argán, pensada para todo tipo de cabellos. Trabaja como tratamiento anti-age: combate y retarda el envejecimiento capilar mientras hidrata en profundidad, con una textura liviana que no apelmaza.
+
+Beneficios principales
+• Hidratación profunda y nutrición intensa.
+• Devuelve la vitalidad perdida.
+• Brillo instantáneo.
+• Acción anti-frizz.
+• Con filtro UV que protege de los rayos ultravioleta."	9500		Máscaras y tratamientos	fidelite-argan-mascara-chica.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Esparcir de manera uniforme de medios a puntas (a 1 cm de la raíz). Masajear y peinar. Dejar actuar no menos de 10 minutos. Enjuagar con abundante agua.	250 ml
+Máscara Mythical Argán 1000 ml	Fidelité	"MÁSCARA CAPILAR - LÍNEA ARGÁN
+
+Máscara a base de aceite virgen de argán, pensada para todo tipo de cabellos. Trabaja como tratamiento anti-age: combate y retarda el envejecimiento capilar mientras hidrata en profundidad, con una textura liviana que no apelmaza.
+
+Beneficios principales
+• Hidratación profunda y nutrición intensa.
+• Devuelve la vitalidad perdida.
+• Brillo instantáneo.
+• Acción anti-frizz.
+• Con filtro UV que protege de los rayos ultravioleta."	15900		Máscaras y tratamientos	fidelite-argan-mascara-1000.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Esparcir de manera uniforme de medios a puntas (a 1 cm de la raíz). Masajear y peinar. Dejar actuar no menos de 10 minutos. Enjuagar con abundante agua.	1000 ml
+Máscara Almendras 270 g	Fidelité	"MÁSCARA CAPILAR ALMENDRAS - LÍNEA HIDRATACIÓN
+
+Máscara hidratante con aceite de almendras, un ingrediente con acción anti-age. Aporta vitaminas y una hidratación profunda, para lograr un cabello sano y fuerte.
+
+Beneficios principales
+• Hidratación profunda.
+• Aporta vitaminas.
+• Fortalece el cabello.
+• Con filtros UV."	5500		Máscaras y tratamientos	fidelite-almendras-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
+Máscara Almendras 1000 g	Fidelité	"MÁSCARA CAPILAR ALMENDRAS - LÍNEA HIDRATACIÓN
+
+Máscara hidratante con aceite de almendras, un ingrediente con acción anti-age. Aporta vitaminas y una hidratación profunda, para lograr un cabello sano y fuerte.
+
+Beneficios principales
+• Hidratación profunda.
+• Aporta vitaminas.
+• Fortalece el cabello.
+• Con filtros UV."	15900		Máscaras y tratamientos	fidelite-almendras-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
+Máscara Coco & Vainilla 270 g	Fidelité	"MÁSCARA CAPILAR COCO & VAINILLA - LÍNEA RENOVACIÓN
+
+Máscara renovadora que remueve los residuos acumulados, reestructura el cabello y promueve su renovación. Tiene una fragancia exquisita a coco y vainilla.
+
+Beneficios principales
+• Remueve los residuos.
+• Reestructura y renueva el cabello.
+• Exquisita fragancia.
+• Con filtros UV."	5500		Máscaras y tratamientos	fidelite-coco-vainilla-mascara-270.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	270 g
+Máscara Coco & Vainilla 1000 g	Fidelité	"MÁSCARA CAPILAR COCO & VAINILLA - LÍNEA RENOVACIÓN
+
+Máscara renovadora que remueve los residuos acumulados, reestructura el cabello y promueve su renovación. Tiene una fragancia exquisita a coco y vainilla.
+
+Beneficios principales
+• Remueve los residuos.
+• Reestructura y renueva el cabello.
+• Exquisita fragancia.
+• Con filtros UV."	15900		Máscaras y tratamientos	fidelite-coco-vainilla-mascara-1000.jpg	si		Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar de 3 a 5 minutos y enjuagar. Frecuencia de uso recomendada: dos veces por semana.	1000 g
+Máscara Kill Frizz 250 ml	Fidelité	"MÁSCARA CAPILAR KILL FRIZZ - TU CABELLO BAJO CONTROL
+
+Máscara ultra hidratante que aporta nutrición y luminosidad, y ayuda a disciplinar cada fibra del cabello.
+
+Beneficios principales
+• Controla el frizz.
+• Repara la cutícula dañada desde la primera aplicación.
+• Nutrición y luminosidad."			Máscaras y tratamientos	fidelite-killfrizz-mascara.jpg	si		Aplicar una generosa cantidad en la palma de la mano y distribuir sobre el cabello mojado. Dejar actuar no menos de 5 minutos y enjuagar con abundante agua. Frecuencia recomendada: de 2 a 3 veces por semana.	250 ml
+Ampolla Complejo Nutritivo Instantáneo 15 ml	Fidelité	"COMPLEJO NUTRITIVO INSTANTÁNEO (1 unidad)
+
+Tratamiento intensivo de nutrición a base de vitaminas y D-Pantenol, para cabellos opacos, debilitados y quebradizos, expuestos a agresiones. Restaura la fibra capilar al instante.
+
+Beneficios principales
+• Nutre e hidrata con D-Pantenol y vitamina B6.
+• Repara el daño al instante.
+• Cabello sano y luminoso.
+• Alto poder desenredante."	2200		Ampollas	fidelite-complejo-nutritivo.jpg	si		"Si tiene partes blancas (congelamiento), sumergir la ampolla en agua caliente hasta que recupere su transparencia.
 Mezclar los 15 ml con 60 ml de agua tibia en un bol, con pincel, hasta obtener una crema homogénea. Aplicar sobre el cabello lavado y húmedo, evitando la raíz. Dejar actuar mínimo 10 minutos con vapor o 20 minutos con gorra plástica y enjuagar. Para una recuperación intensiva, dos veces por semana."	1 ampolla de 15 ml
-Ampolla Keratina 15 ml	Fidelité	Complejo keratínico reestructurante para cabellos débiles, dañados y quebradizos. Forma un microfilm que reconstituye y protege la fibra. Brillo desde la primera aplicación. Anti-frizz. Precio por unidad.	2200		Ampollas	fidelite-ampolla-keratina.jpg	si		Aplicar el contenido de la ampolla sobre el cabello lavado y húmedo. Esparcir, evitando la raíz. Dejar actuar mínimo 5 minutos. Enjuagar con agua tibia. Para una recuperación intensiva, aplicar dos veces por semana.	1 ampolla de 15 ml
-Ampolla Semillas de Lino 15 ml	Fidelité	Para cabellos sensibilizados y dañados. Con ácidos grasos, ceramidas y siliconas: reestructura la fibra capilar, aporta nutrientes y cierra la cutícula. Anti-frizz. Precio por unidad.	2200		Ampollas	fidelite-ampolla-lino.jpg	si		Aplicar el contenido de la ampolla sobre el cabello lavado y húmedo. Esparcir, evitando la raíz. Dejar actuar mínimo 5 minutos. Enjuagar con agua tibia. Para una recuperación intensiva, aplicar dos veces por semana.	1 ampolla de 15 ml
-Ampolla Caviar Hidro-Nutritiva 15 ml	Fidelité	Con extracto de caviar, proteínas vegetales y D-Pantenol. Para cabellos débiles, opacos y ásperos. Vitalidad y brillo en una sola aplicación. Sin enjuague. Precio por unidad.	2200		Ampollas	fidelite-ampolla-caviar.jpg	si		Aplicar el contenido de la ampolla sobre el cabello acondicionado y húmedo. Masajear y esparcir por toda la cabellera, evitando las raíces. No enjuagar. Proceder al peinado.	1 ampolla de 15 ml
-Crema de Peinar Caviar Multi-Acción 230 ml	Fidelité	Hidrata y modela todo tipo de cabellos. Tratamiento anti-age con extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz. Combate y retrasa el envejecimiento capilar. Devuelve la vitalidad perdida, con brillo, suavidad e hidratación. Con filtro UV.	6500		Cremas de peinar	fidelite-caviar-crema-multiaccion-230.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Masajear esparciendo el producto por toda la cabellera y proceder al peinado. No enjuagar. Dejar secar naturalmente o con secador de cabello.	230 ml
-Crema de Peinar Caviar Rulos 230 ml	Fidelité	Para rulos, rizos y ondas: los define y controla, hidratados, naturales y sin frizz. Prolonga el efecto obtenido con bucleras. Tratamiento anti-age con extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz. Combate y retrasa el envejecimiento capilar. Devuelve la vitalidad perdida, con brillo, suavidad e hidratación. Con filtro UV.	6500		Cremas de peinar	fidelite-caviar-crema-rulos-230.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Masajear esparciendo el producto por toda la cabellera y proceder al peinado. No enjuagar. Dejar secar naturalmente o con secador de cabello.	230 ml
-Sérum Reparador de Puntas Semillas de Lino 30 ml	Fidelité	Para cabellos finos y delicados. Previene y reduce las puntas dobles y repara las ya dañadas. Con filtro UV.	12900		Reparador de puntas	fidelite-reparador-puntas.jpg	si		Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.	30 ml
+Ampolla Keratina 15 ml	Fidelité	"COMPLEJO KERATÍNICO REESTRUCTURANTE (1 unidad)
+
+RECUPERA LA KERATINA NATURAL
+• Exclusiva fórmula desarrollada a base de Keratina.
+• Para cabellos débiles, dañados y quebradizos.
+• Forma un microfilm que reconstituye y protege la fibra, reparando el deterioro.
+• Brillo y salud para el cabello desde la primer aplicación.
+• Anti-Frizz."	2200		Ampollas	fidelite-ampolla-keratina.jpg	si		Aplicar el contenido de la ampolla sobre el cabello lavado y húmedo. Esparcir, evitando la raíz. Dejar actuar mínimo 5 minutos. Enjuagar con agua tibia. Para una recuperación intensiva, aplicar dos veces por semana.	1 ampolla de 15 ml
+Ampolla Semillas de Lino 15 ml	Fidelité	"TRATAMIENTO REESTRUCTURANTE SEMILLAS DE LINO (1 unidad)
+
+Fórmula a base de extracto de semillas de lino para cabellos sensibilizados y dañados. Contiene ácidos grasos, ceramidas y siliconas.
+
+Beneficios principales
+• Reestructura la fibra capilar.
+• Aporta nutrientes esenciales.
+• Cierra la cutícula.
+• Anti-frizz."	2200		Ampollas	fidelite-ampolla-lino.jpg	si		Aplicar el contenido de la ampolla sobre el cabello lavado y húmedo. Esparcir, evitando la raíz. Dejar actuar mínimo 5 minutos. Enjuagar con agua tibia. Para una recuperación intensiva, aplicar dos veces por semana.	1 ampolla de 15 ml
+Ampolla Caviar Hidro-Nutritiva 15 ml	Fidelité	"COMPLEJO HIDRO-NUTRITIVO CAVIAR SIN ENJUAGUE (1 unidad)
+
+Tratamiento intensivo anti-age a base de extracto de caviar, D-Pantenol y proteínas de arroz, trigo, seda y soja, para cabellos débiles, opacos y ásperos. Ideal para realzar el cabello en una ocasión especial.
+
+Beneficios principales
+• Reestructura el cabello al instante.
+• Vitalidad y brillo en una sola aplicación.
+• No necesita enjuague."	2200		Ampollas	fidelite-ampolla-caviar.jpg	si		Aplicar el contenido de la ampolla sobre el cabello acondicionado y húmedo. Masajear y esparcir por toda la cabellera, evitando las raíces. No enjuagar. Proceder al peinado.	1 ampolla de 15 ml
+Crema de Peinar Caviar Multi-Acción 230 ml	Fidelité	"CREMA DE PEINADO - LÍNEA PREMIUM CAVIAR
+Multi-Acción. Para todo tipo de cabellos.
+
+HIDRATA Y MODELA TODO TIPO DE CABELLOS
+• Es un tratamiento anti-age que combate y retarda el envejecimiento capilar.
+• Contiene extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz.
+• Devuelve la vitalidad perdida otorgando brillo, suavidad e hidratación.
+• Posee filtros UV que lo protegen de los rayos ultravioleta.
+
+PROPIEDADES DEL EXTRACTO DE CAVIAR
+• Antioxidante
+• Protege y nutre"	6500		Cremas de peinar	fidelite-caviar-crema-multiaccion-230.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Masajear esparciendo el producto por toda la cabellera y proceder al peinado. No enjuagar. Dejar secar naturalmente o con secador de cabello.	230 ml
+Crema de Peinar Caviar Rulos 230 ml	Fidelité	"CREMA DE PEINADO - LÍNEA PREMIUM CAVIAR
+Para cabellos con rulos, rizos y ondas.
+
+DEFINE Y CONTROLA LOS RIZOS
+• Es un tratamiento anti-age que combate y retarda el envejecimiento capilar.
+• Prolonga el efecto obtenido con bucleras.
+• Rizos hidratados, naturales y sin frizz.
+• Contiene extracto de caviar, D-Pantenol y proteínas de trigo, seda, soja y arroz.
+• Devuelve la vitalidad perdida otorgando brillo, suavidad e hidratación.
+• Posee filtros UV que lo protegen de los rayos ultravioleta."	6500		Cremas de peinar	fidelite-caviar-crema-rulos-230.jpg	si		Aplicar la cantidad necesaria sobre el cabello húmedo. Masajear esparciendo el producto por toda la cabellera y proceder al peinado. No enjuagar. Dejar secar naturalmente o con secador de cabello.	230 ml
+Spray Kill Frizz 120 ml	Fidelité	"LOCIÓN CAPILAR KILL FRIZZ - TU CABELLO BAJO CONTROL
+
+Bruma capilar delicada que aporta brillo, suavidad e hidratación profunda. Es ultraligera, no deja efecto oleoso, y su fragancia de notas florales y frutales perdura en el cabello.
+
+Beneficios principales
+• Ayuda a combatir el frizz.
+• Deja el cabello suave y fácil de peinar.
+• Brillo e hidratación.
+• No necesita enjuague."	10500		Spray y bruma	fidelite-killfrizz-spray-120.jpg	si		Agitar antes de usar. Vaporizar a 15 cm de distancia sobre el cabello húmedo o seco, evitando el contacto con el cuero cabelludo. Peinar en forma habitual. No enjuagar.	120 ml
+Sérum Reparador de Puntas Semillas de Lino 30 ml	Fidelité	"REPARADOR DE PUNTAS CON SEMILLAS DE LINO - DENSIDAD MEDIA
+
+Sérum desarrollado para cabellos finos y delicados. Previene y reduce la formación de puntas dobles y repara al instante las que ya están dañadas.
+
+Beneficios principales
+• Repara las puntas dañadas.
+• Brillo instantáneo.
+• Acción anti-frizz y anti-age.
+• Con filtro UV."	12900		Reparador de puntas	fidelite-reparador-puntas.jpg	si		Colocar una pequeña cantidad en la palma de las manos y distribuir en forma uniforme sobre el cabello húmedo o seco. En seco, alisa y sella la cutícula. Para un acabado más liso, esparcir en húmedo antes del secador y después aplicar un poco en las puntas.	30 ml
+Tratamiento Acondicionador Equave 2 Phase 250 ml	Revlon	"El Tratamiento Acondicionador Equave 2 Phase es la solución ideal para revitalizar cabellos secos, dañados y frágiles. Gracias a su fórmula bifásica innovadora, actúa simultáneamente sobre la cutícula y la corteza del cabello, proporcionando una hidratación profunda y nutrición que devuelve la salud y vitalidad a tu melena.
+
+Este acondicionador no necesita enjuague, lo que facilita su uso diario y maximiza sus beneficios. Es especialmente recomendado para cabellos sensibilizados por procesos químicos como la permanente o la coloración, gracias a su pH 2.5 que protege y fija el color, además de definir el rizo.
+
+Beneficios principales
+• Hidrata y nutre intensamente el cabello seco y dañado.
+• Aporta suavidad, brillo y volumen para un acabado espectacular.
+• Fija el color y ayuda a mantener la definición del rizo.
+• Fórmula sin enjuague que facilita su aplicación y potencia el cuidado.
+• Ideal para cabellos sensibilizados y tratados químicamente.
+
+Dale a tu cabello el cuidado profesional que merece con el Tratamiento Acondicionador Equave 2 Phase de Revlon, y luce una melena radiante y llena de vida todos los días."	18000		Tratamientos	revlon-equave-2phase-250.jpg	si		Agita bien el producto para mezclar sus dos fases. Aplica sobre el cabello húmedo, distribuyendo uniformemente, sin enjuagar. Peina como de costumbre y disfruta de un cabello suelto, suave y con un brillo saludable.	250 ml
 Cepillo Delfín Grande J160	Jessamy	Cepillo de la línea Delfín, tamaño grande. Varios colores. Consultá los disponibles.	4500		Accesorios, Cepillos	jessamy-cepillo-delfin-j160.jpg	si			
 Cepillo Neumático Metalizado C951	Jessamy	Cepillo neumático metalizado, con mango negro.	7500		Accesorios, Cepillos	jessamy-cepillo-neumatico-c951.jpg	si			
 Cepillo Ultraliviano Cuadrado C2303	Jessamy	Cepillo cuadrado ultraliviano. Consultá los colores disponibles.	8500		Accesorios, Cepillos	jessamy-cepillo-ultraliviano-c2303.jpg	si			
 Cepillo Tipo Spazzola Plateado C106	Jessamy	Cepillo tipo spazzola, color plateado.	7500		Accesorios, Cepillos	jessamy-cepillo-spazzola-c106.jpg	si			
 Lima Recta Negra 100/180 L26	Jessamy	Lima recta negra, grano 100/180.	900		Accesorios, Limas	jessamy-lima-recta-negra-l26.jpg	si			
+Pinza para Depilar Punta Dorada P430	XZN	Pinza para depilar con punta dorada. Industria argentina. 1 unidad.	4500		Accesorios, Pinzas	xzn-pinza-depilar-p430.jpg	si			

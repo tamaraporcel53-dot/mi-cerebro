@@ -60,3 +60,4 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 
 ## Revlon (2026-12-01)
 - Tratamiento Acondicionador Equave 2 Phase 250 ml: 18000. Envase: hidrata, nutre el cabello seco/dañado/frágil, no se enjuaga, industria argentina.
+- Revlon Lovely Color Sérum Lisso Look 100 ml: 23500. El envase dice Lovely Color (no se lee Revlon): confirmar marca. Falta descripción y modo de uso de ellas. En el script, SIN pegar.

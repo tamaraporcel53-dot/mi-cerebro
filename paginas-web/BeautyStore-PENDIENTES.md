@@ -77,3 +77,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [x] (2026-12-01) CONFIRMADO por Tamy: los 60 del mayorista SE MEZCLAN. La página ya estaba así (20% sobre todo el pedido, de 60 para arriba). Falta saber si se elige color en los cepillos.
 - [x] (2026-12-01) Tamy: portada Accesorios para cepillos, peines, limas, etc. (todas las marcas juntas). categoria = 'Accesorios, Cepillos'.
 - [x] (2026-12-01) Cargados 5 accesorios Jessamy: van 31 en la Hoja 1.
+- REGLA (2026-12-01, Tamy): las descripciones de Juli y Ro van COMPLETAS y tal cual, con beneficios y modo de uso; nunca abreviar. Textos en BeautyStore_textos.py (los de ellas marcados ELLAS; el resto redactados por nosotros con datos del fabricante, para que ellas los reemplacen si quieren).

@@ -31,3 +31,4 @@
 - 2026-12-01 — Fidelité: fotos y modos de uso oficiales en fidelite.com.ar (fotos en /img/productos/<id>/, se bajan con curl). Fuente primaria para completar fichas. Al pie tiene texto spam de apuestas: ignorarlo.
 - 2026-12-01 — Beauty Store: 26 productos Fidelité cargados en la Hoja 1 pegando un TSV con el portapapeles (Set-Clipboard + cuadro de nombres A1 + ctrl+v en Chrome): mucho más rápido que cargar por columna, y respeta celdas con saltos. Script BeautyStore-pegar.py.
 - 2026-12-01 — Error mío: ordené portadas por tipo de producto; Juli y Ro las quieren por marca y adentro por tipo. Mi borrador de portadas no pasó por ellas antes de cargar.
+- 2026-12-01 — Error mío: abrevié descripciones que Juli y Ro habían mandado completas. Tamy: van tal cual, la clienta tiene que reconocer su texto. Aplica a toda página: no resumir lo que manda la clienta.
