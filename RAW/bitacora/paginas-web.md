@@ -18,3 +18,4 @@
 2026-12-01 · Decisión de Tamy: la renovación queda en $15.000, avisado que el .shop cuesta USD 31,05 por año. Cierra el pedido anterior.
 2026-12-01 · Tamy explica la renovación de palabra: $15.000, sujeto al dólar, con aviso anticipado; Juli y Ro ya lo saben (según Tamy). Corrige lo que se le dijo hoy de que había que avisarles.
 2026-12-01 · Renuova (depilación láser) dijo que no: quiere atención personal por WhatsApp, no pedidos armados. Para servicios íntimos, no presentar la página como reemplazo de las preguntas ('sin tener que ir preguntando' jugó en contra, hipótesis); ofrecerla como apoyo que termina en la charla.
+2026-12-01 · Historia 7 (pregunta: qué te preguntan todos los días) armada en Descargas/posteos-tamy/historia-7.png, sin subir. La reunión de respuestas sirve para detectar interesadas.
