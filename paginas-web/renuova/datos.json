@@ -1,0 +1,15 @@
+{"nombre":"Renuova","carpeta":"Renuova","subtitulo":"Depilación láser","instagram":"renuova.depi","estilo":"moderno",
+"colores":{"primario":"#6B4A2B","oscuro":"#2B211A","fondo":"#FBF8F4","fondo2":"#F0E7DC","texto":"#2B211A"},
+"descripcion":"Renuova: depilación láser en La Plata, calle 54 n.º 767. Todos los días de 9 a 21.","nota_propuesta":"Con fotos de su Instagram · Precios y datos se completan con ustedes",
+"hero":{"antetitulo":"La Plata · Calle 54 n.º 767","titulo":"Depilación láser, *todos los días*","texto":"De lunes a domingo, de 9 a 21. Elegí tus zonas, armá tu combo y pedí turno por WhatsApp.","foto":"v11.jpg","foto_alt":"Recepción de Renuova","foto2":"v10.jpg","foto2_alt":"Equipo láser de Renuova","chips":["Mujeres","Hombres","Lunes a domingo"]},
+"servicios_titulo":"Para *vos*","servicios_texto":"Elegí por zona o armá tu combo.",
+"servicios":[
+{"nombre":"Depilación láser mujeres","texto":"Rostro, axilas, cavado, tira de cola y piernas.","precio":"A consultar","precio_detalle":"Precio por zona"},
+{"nombre":"Depilación láser hombres","texto":"Pecho, abdomen, espalda y piernas.","precio":"A consultar","precio_detalle":"Precio por zona"},
+{"nombre":"Combo de zonas","texto":"Elegí varias zonas y consultá el valor del combo.","precio":"A consultar","precio_detalle":"Precio"}],
+"visita_titulo":"Te *esperamos*",
+"datos_contacto":[["Dirección","Calle 54 n.º 767, La Plata"],["WhatsApp","221 606-1041"],["Instagram","@renuova.depi"]],
+"mapa":"Calle 54 767, La Plata",
+"horario":{"0":[[9,21]],"1":[[9,21]],"2":[[9,21]],"3":[[9,21]],"4":[[9,21]],"5":[[9,21]],"6":[[9,21]]},
+"horario_texto":[["Lunes a domingos","9 a 21 h","0,1,2,3,4,5,6"]],
+"reserva":"whatsapp","whatsapp":"5492216061041","saludo":"¡Hola Renuova!","pie":"Calle 54 n.º 767, La Plata · WhatsApp 221 606-1041 · Lunes a domingos de 9 a 21"}
