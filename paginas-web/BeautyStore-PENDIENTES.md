@@ -29,9 +29,10 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - [ ] Dar permiso de Editor en la planilla (recién con los datos reales cargados)
 
 ## Claude (en esta página)
-- [ ] Filtro por marca y buscador
+- [x] Filtro por marca y buscador (2026-11-30)
+- [x] Portadas por categoría: se toca una y aparecen sus productos; salen de la columna `categoria` de la planilla (pedido de Juli y Ro según Tamy, 2026-11-30). Falta la lista exacta de categorías y una foto por cada una
 - [ ] Corregir el texto de la portada ("te llega listo a nuestro WhatsApp") si Tamy da el OK
-- [ ] Achicar el apretado del botón "Armá tu pedido" del menú en compu
+- [x] (2026-11-30) Achicar el apretado del botón "Armá tu pedido" del menú en compu
 - [ ] Verificar en nic.ar requisitos y precio del .com.ar
 - [ ] Probar Netlify y las fotos de Drive
 - [ ] Publicar y conectar la hoja Puntos; 100 códigos en 0 (sacar los 3 de ejemplo)
