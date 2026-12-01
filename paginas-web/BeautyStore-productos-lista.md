@@ -40,3 +40,9 @@ Estado: 19 productos; 14 con foto y precio, 4 sin foto, 1 sin precio.
 - Estado: 19 productos con foto; 18 con precio; falta el del Reparador de Puntas. La web oficial tiene descripción y modo de empleo de respaldo.
 - 2026-12-01: Shampoo Keratina = 230 ml (según Tamy). Para el acondicionador se usa 230 de la lista. Para no mostrar un envase que dice 250, la foto dice 250: avisar si lo notan.
 - 2026-12-01: Acondicionador Keratina 230 ml confirmado (según Tamy). Reparador de Puntas 30 ml: $12.900 (según Tamy). **Los 19 productos tienen foto y precio.** Faltan 12 descripciones: Shampoo Neutro, Acondicionador Colormaster, Extra Ácida 270 y 1000, Caviar 250 y 1000, Argán 250 y 1000, Reparador, ampollas Complejo Nutritivo, Lino y Caviar; más el final de Multi-Acción y Rulos.
+
+## Tercera tanda de fotos (2026-12-01): 14 fotos, 7 productos nuevos sin precio
+- almendras-mascara-270, almendras-mascara-1000, keratin-shampoo-900, coco-vainilla-mascara-270, coco-vainilla-mascara-1000, argan-acondicionador-260, argan-shampoo-260.
+- Repetidas: Shampoo Keratina 900 (x2). Máscaras Keratina 270 y 1000 y Acondicionador Keratina (x2 cada una): mandadas por ellas, confirman las bajadas de la web. Acondicionador de ellas (380 px): keratin-acondicionador-230-ellas.jpg, envase distinto al de la web.
+- Sospecha: el Shampoo Keratina 900 llegó dos veces; capaz una debía ser el Acondicionador Keratina 900.
+- Total: 26 productos; 19 con foto y precio.
