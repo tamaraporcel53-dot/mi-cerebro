@@ -10,6 +10,7 @@ Todo a las **20:00 h**. Imágenes en `Descargas/posteos-tamy`. Textos en `textos
 | Lun 2026-11-30 | Qué incluye tu página | ✅ `carrusel-lunes-30` (1 a 7), reemplaza a post-4.png. Subido a la mañana del 2026-11-30, según Tamy | ✅ `historia-video-LISTA.mp4`, subida a la mañana según Tamy. Además, el carrusel compartido a la historia. ✅ `adelanto-beauty-store.png` subida con mención a @beauty.storelp, con el OK de ellas (según Tamy) |
 | Mar 2026-12-01 | (sin posteo) | — | `historia-7.png` (¿Qué te preguntan todos los días? + cajita de preguntas). ✅ Subida el 2026-12-01, según Tamy |
 | Mié 2026-12-02 | ✅ 5 cosas que te hacen perder clientas (subido según Tamy) + ✅ reel caso real Beauty Store (reel-beautystore-caso-real.mp4, subido según Tamy) | post-5.png | historia 9:16 armada. Todo junto en Descargas/posteos-tamy/MIERCOLES 2-12 - SUBIR HOY (Tamy sin celular desde 2026-12-02: sube desde la compu) |
+| Jue 2026-12-03 | Reel caso real Beauty Store como publicación (feed + reels), etiquetando a @beauty.storelp, 20:00. Texto en la charla del 2026-12-02 | reel-beautystore-caso-real.mp4 | — |
 | Vie 2026-12-04 | Cómo trabajo | post-6.png | post-6.png como historia |
 
 Historias con encuesta o preguntas: no se pueden programar. Se suben en el momento desde el celular.
