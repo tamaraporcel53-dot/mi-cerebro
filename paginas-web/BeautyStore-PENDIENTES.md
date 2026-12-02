@@ -94,3 +94,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - 2026-12-02: Créditos de Netlify: las visitas también gastan (20 por GB + 2 cada 10.000 pedidos); se comparten entre todos los sitios de la cuenta de Tamy y si se acaban se pausan todos. Ver Usage en Netlify de vez en cuando.
 - 2026-12-02 (Tamy): les mandó el mensaje de que la página ya está online (beautystorelp.shop). Están ocupadas; esperando respuesta. Pendiente pedirles los Gmail para compartir la planilla (como Editor, solo sus dos Gmail) y mandar el Paso a paso.
 - 2026-12-02 (Tamy): Juli y Ro subieron una historia mostrando su página. Pendiente: su OK para que Tamy suba el reel caso real.
+- 2026-12-02 (Tamy): "ya lo subí a historia" (sin aclarar si fue la historia de ellas compartida o el reel).
