@@ -297,7 +297,7 @@ footer p{font-size:14px}
 </head>
 <body>
 
-<div class="propuesta"><b>Página de prueba</b> · Todavía estamos cargando productos</div>
+
 
 <header id="header">
   <nav class="wrap nav" aria-label="Principal">
@@ -693,7 +693,7 @@ footer p{font-size:14px}
       if(!lista.length)return;
       CAT={};pedido={};conPlanilla=true;
       var cont=$("#prods");cont.innerHTML="";
-      lista.forEach(function(p){if(!p.agotado)CAT[p.nombre]={precio:p.precio,mayor:p.mayor};cont.appendChild(tarjeta(p))});verMas();
+      lista.forEach(function(p){if(!p.agotado)CAT[p.nombre]={precio:p.precio,mayor:p.mayor};cont.appendChild(tarjeta(p))});verMas();ocultarTest();
       CATS=cats;armarPortadas();
       if(location.hash.indexOf("#cat-")===0)fCat=leerDir();else if(fCat!=="todos"&&!MARCAS.some(function(c){return c[0]===fCat}))fCat="";
       armarTipos();aplicar();
@@ -837,6 +837,8 @@ footer p{font-size:14px}
   });
   // La ampolla del test se busca en el catálogo (así toma el precio de la planilla)
   function buscarAmpolla(clave,nombre){var ks=Object.keys(CAT);for(var i=0;i<ks.length;i++){var s=slug(ks[i]);if(s.indexOf(clave)>-1&&(s.indexOf("ampolla")>-1||clave==="complejo"))return ks[i]}return conPlanilla?null:nombre}
+  // Solo se ofrecen las opciones cuya ampolla está en la planilla (2026-12-02)
+  function ocultarTest(){$$("#opc button").forEach(function(x){var k=x.getAttribute("data-r");x.hidden=!buscarAmpolla(k,AMPOLLAS[k].n)})}
   $("#r-add").addEventListener("click",function(){if(!actual)return;var a=buscarAmpolla(actual.k,actual.n);if(!a){this.textContent="No disponible por ahora";return}agregar(a);this.textContent="✓ Agregada"});
   cargarPlanilla();
 })();

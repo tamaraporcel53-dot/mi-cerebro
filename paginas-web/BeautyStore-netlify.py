@@ -10,13 +10,12 @@ h = h.replace('<title>Beauty Store · Juli &amp; Ro · Propuesta de diseño</tit
 h = h.replace('Página de muestra: el pedido todavía no está conectado al número del local.', 'El pedido se manda por WhatsApp y se paga directo con el local.')
 h = h.replace('.catch(function(){/* si la planilla no carga, quedan los productos de muestra */})', '.catch(function(){$("#portadas").innerHTML="<p>No pudimos cargar los productos. Recargá la página o escribinos por WhatsApp.</p>"})')
 h = h.replace(' (o si la planilla no carga) = se ven los productos de muestra que están escritos en la página.', ' = no se ven productos.')
+h = h.replace('<div class="propuesta"><b>Página de prueba</b> · Todavía estamos cargando productos</div>', '')  # 2026-12-02: publicada de verdad (Tamy)
 if 'noindex' not in h:
     h = h.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">\n<meta name="robots" content="noindex">', 1)
 open('beautystore/index.html', 'w', encoding='utf-8', newline='').write(h)
 D = 'C:/Users/Tamara/Downloads/BEAUTY STORE - SUBIR A NETLIFY'
 os.makedirs(D + '/img', exist_ok=True)
-for v in os.listdir(D + '/img'):
-    os.remove(D + '/img/' + v)  # carpeta generada por este script
 shutil.copy('beautystore/index.html', D)
 usa = set(re.findall(r'img/([\w.-]+\.\w+)', h)) | {r['foto'] for r in csv.DictReader(open('BeautyStore-productos.csv', encoding='utf-8', newline=''))}
 falta = [n for n in usa if not os.path.exists('beautystore/img/' + n)]
