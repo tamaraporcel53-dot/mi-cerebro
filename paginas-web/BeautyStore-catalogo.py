@@ -13,7 +13,7 @@ PROFESIONAL = 0.10  # dato de Rocío 2026-12-03: 10 % menos sobre el precio púb
 MUESTRA = PROFESIONAL is None
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 
-txt = urllib.request.urlopen(URL, timeout=30).read().decode('utf-8')
+txt = urllib.request.urlopen(URL + '&t=' + str(datetime.datetime.now().timestamp()), timeout=30).read().decode('utf-8')
 filas = list(csv.DictReader(io.StringIO(txt)))
 def col(r, k):
     for kk in r:
