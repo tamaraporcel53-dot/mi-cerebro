@@ -112,3 +112,5 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - 2026-12-03: Claude compartió la planilla con Rocío como Editor (pedido de Tamy), con aviso por mail de Google, sin mensaje. Acceso general sigue Restringido. Verificado en el cuadro Compartir. Falta Juli.
 
 - 2026-12-03: Juli pasó su Gmail. Planilla compartida con Juli como **Editor** (verificado en el cuadro Compartir: Tamy propietaria, Rocío y Juli editoras, acceso general Restringido). Ya no falta nadie.
+
+- 2026-12-03: Las chicas pidieron un CATÁLOGO PDF (sin fotos, por marca, columnas Descripción · Público · Profesional · Mayorista, como la lista de Fidelité que mandaron). Tamy les mandó el mensaje preguntando: profesional (% fijo o por producto, para quién, desde cuántas u.), confirmar mayorista 20% desde 60, precios faltantes (Kill Frizz, Shampoo y Acondicionador Trufa Negra). Presupuesto ofrecido: $25.000 el catálogo + $5.000 cada actualización. ESPERANDO RESPUESTA. Público = columna precio; mayorista = precio x 0,8; profesional NO existe todavía, no inventar.
