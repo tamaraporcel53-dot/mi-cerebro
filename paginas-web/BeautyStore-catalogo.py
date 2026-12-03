@@ -2,13 +2,15 @@
 # con Descripción · Público · Mayorista. Lee la planilla PUBLICADA (lo que ven las clientas en la página, no el CSV local).
 # - Público = columna precio. Vacío = "Consultá".
 # - Mayorista = columna "precio mayorista" si la cargaron; si no, precio x 0,8 (20 % desde 60 productos mezclados, igual que la página).
-# - Profesional: todavía NO existe. Cuando las chicas lo definan, se agrega acá (PROFESIONAL).
+# - Profesional: todavía NO existe. Cuando lo definan: PROFESIONAL = 0.10 (10 % menos), o columna por producto.
 # - Muestra mostrar=si y agotado (con "Sin stock"); mostrar=no no sale.
 # Uso: python BeautyStore-catalogo.py  -> arma marca/catalogo-beautystore.html; el PDF se imprime con Edge.
 import csv, io, os, urllib.request, datetime
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv'
 MAYOR_DESC = 0.20
+PROFESIONAL = None  # None = todavía no definido: la columna sale con '—' y el PDF dice MUESTRA
+MUESTRA = PROFESIONAL is None
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 
 txt = urllib.request.urlopen(URL, timeout=30).read().decode('utf-8')
@@ -47,8 +49,9 @@ for marca in sorted(marcas, key=lambda x: x.lower()):
         pub = plata(p) if p else 'Consultá'
         may = plata(pm) if pm else (plata(p * (1 - MAYOR_DESC)) if p else 'Consultá')
         extra = ' <em>Sin stock</em>' if ago else ''
-        filas_html.append(f'<tr><td>{esc(nom)}{extra}<small>{esc(cat)}</small></td><td>{pub}</td><td>{may}</td></tr>')
-    bloques.append(f'<section><h2>{esc(marca)}</h2><table><thead><tr><th>Descripción</th><th>Público</th><th>Mayorista*</th></tr></thead><tbody>{"".join(filas_html)}</tbody></table></section>')
+        pro = plata(p * (1 - PROFESIONAL)) if (p and PROFESIONAL) else ('Consultá' if PROFESIONAL else '—')
+        filas_html.append(f'<tr><td>{esc(nom)}{extra}<small>{esc(cat)}</small></td><td>{pub}</td><td>{pro}</td><td>{may}</td></tr>')
+    bloques.append(f'<section><h2>{esc(marca)}</h2><table><thead><tr><th>Descripción</th><th>Público</th><th>Profesional</th><th>Mayorista*</th></tr></thead><tbody>{"".join(filas_html)}</tbody></table></section>')
 
 html = f'''<!doctype html><html lang="es"><meta charset="utf-8"><title>Catálogo Beauty Store</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Jost:wght@300;400;500&display=block" rel="stylesheet">
@@ -65,10 +68,11 @@ h2{{font:500 12.5pt Jost;letter-spacing:.06em;text-transform:uppercase;border-bo
 table{{width:100%;border-collapse:collapse}}thead{{display:table-header-group}}
 th{{text-align:left;font:500 8.5pt Jost;letter-spacing:.08em;text-transform:uppercase;color:#555;padding:1.2mm 2mm}}
 td{{padding:1.4mm 2mm;border-bottom:1px solid #ddd;vertical-align:top}}tr{{break-inside:avoid}}
-th:nth-child(n+2),td:nth-child(n+2){{text-align:right;white-space:nowrap;width:26mm}}td:nth-child(2){{font-weight:500}}
+th:nth-child(n+2),td:nth-child(n+2){{text-align:right;white-space:nowrap;width:25mm}}.muestra{{background:#b00020;color:#fff;font:500 9pt Jost;letter-spacing:.15em;text-align:center;padding:1.5mm;margin-bottom:3mm}}td:nth-child(2){{font-weight:500}}
 td small{{display:block;font-size:8pt;color:#777}}td em{{font-style:normal;font-size:8pt;background:#111;color:#fff;padding:.2mm 1.5mm;margin-left:1.5mm}}
 footer{{margin-top:6mm;font-size:8.5pt;color:#555;border-top:1px solid #ccc;padding-top:2mm}}
 </style><body>
+{'<p class="muestra">MUESTRA · el precio profesional todavía falta definirlo</p>' if MUESTRA else ''}
 <header><img src="../beautystore/img/perfil.jpg" alt=""><div><small>Catálogo</small><h1>Beauty Store</h1><small>Juli &amp; Ro · Los Hornos, La Plata</small></div>
 <div class="d">Precios al {fecha}<br>Pedidos: <b>beautystorelp.shop</b><br>WhatsApp <b>2396 57-7879</b></div></header>
 <p class="nota"><b>*Mayorista:</b> 20 % menos comprando 60 productos o más en total (se pueden mezclar). Precios sujetos a cambio: consultá antes de pagar.</p>
