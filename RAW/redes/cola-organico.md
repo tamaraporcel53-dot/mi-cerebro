@@ -68,3 +68,4 @@ COLA | W02 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/s
 COLA | W03 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289463044_w03-web-028f013f.mp4 | organico4/W03-WEB.mp4 | organico4/W03-thumb.jpg | 🐱 Hay cuadros que se compran. Y hay uno que vas a hacer vos: el de tu gato.⏎Una foto, aguja mágica y una guía paso a paso, sin experiencia.⏎{LINK}
 FB-OK | W01 | 2026-12-03 06:18 | 1122786720527445
 FB-OK | W02 | 2026-12-03 08:01 | 2096364884351491
+FB-OK | W03 | 2026-12-03 10:01 | 1622608625816477
