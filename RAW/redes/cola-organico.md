@@ -60,3 +60,9 @@ FB-OK | T03 | 2026-11-30 08:19 | 1510538764328436
 FB-OK | V01 | 2026-11-30 10:01 | 1648216636756294
 FB-OK | V02 | 2026-12-01 11:16 | 1169780188780261
 FB-OK | V03 | 2026-12-02 17:45 | 1876372630026683
+
+## Tanda 4 (Edición, 2026-12-03)
+
+COLA | W01 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289421733_w01-web-ae7dd688.mp4 | organico4/W01-WEB.mp4 | organico4/W01-thumb.jpg | 🎁 Imaginate la cara de tu mamá cuando abra esto: el retrato de su perro, bordado en lana por vos.⏎Con aguja mágica y una foto, sin saber dibujar 🧶⏎{LINK}
+COLA | W02 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289443338_w02-web-80e76dd3.mp4 | organico4/W02-WEB.mp4 | organico4/W02-thumb.jpg | 🪟 ¿No sabés dibujar? Usá la ventana.⏎Ponés el dibujo detrás de la tela, contra el vidrio, calcás las líneas con lápiz y las rellenás con aguja mágica.⏎{LINK}
+COLA | W03 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289463044_w03-web-028f013f.mp4 | organico4/W03-WEB.mp4 | organico4/W03-thumb.jpg | 🐱 Hay cuadros que se compran. Y hay uno que vas a hacer vos: el de tu gato.⏎Una foto, aguja mágica y una guía paso a paso, sin experiencia.⏎{LINK}
