@@ -9,7 +9,7 @@ import csv, io, os, urllib.request, datetime
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv'
 MAYOR_DESC = 0.20
-PROFESIONAL = None  # None = todavía no definido: la columna sale con '—' y el PDF dice MUESTRA
+PROFESIONAL = 0.10  # dato de Rocío 2026-12-03: 10 % menos sobre el precio público. None = sale '—' y el PDF dice MUESTRA
 MUESTRA = PROFESIONAL is None
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 
@@ -75,7 +75,7 @@ footer{{margin-top:6mm;font-size:8.5pt;color:#555;border-top:1px solid #ccc;padd
 {'<p class="muestra">MUESTRA · el precio profesional todavía falta definirlo</p>' if MUESTRA else ''}
 <header><img src="../beautystore/img/perfil.jpg" alt=""><div><small>Catálogo</small><h1>Beauty Store</h1><small>Juli &amp; Ro · Los Hornos, La Plata</small></div>
 <div class="d">Precios al {fecha}<br>Pedidos: <b>beautystorelp.shop</b><br>WhatsApp <b>2396 57-7879</b></div></header>
-<p class="nota"><b>*Mayorista:</b> 20 % menos comprando 60 productos o más en total (se pueden mezclar). Precios sujetos a cambio: consultá antes de pagar.</p>
+<p class="nota"><b>Profesional:</b> 10 % menos que el precio público. <b>*Mayorista:</b> 20 % menos comprando 60 productos o más en total (se pueden mezclar). Precios sujetos a cambio: consultá antes de pagar.</p>
 {"".join(bloques)}
 <footer>Fotos, ficha de cada producto y pedido online en <b>beautystorelp.shop</b> · Precios al {fecha}.</footer>
 </body></html>'''

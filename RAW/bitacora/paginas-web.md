@@ -39,3 +39,4 @@
 - 2026-12-02 — Decisión de Tamy: se buscan clientas también en Buenos Aires (CABA y alrededores), no solo La Plata: la página se entrega digital. Mensajes sin "soy de La Plata"/reunión en persona; todo por mensaje y videollamada.
 - 2026-12-02: Productos de clienta llegan como zip armado (CSV+fotos); revisar que cada descripción corresponda a la foto: en Beauty Store la de Fithocolor era de otro producto.
 - 2026-12-03 — Beauty Store: los productos de Rocío llegaron en 3 zips crecientes (10.18, 10.41, 10.59); el último trae todo (24). Usar siempre el más nuevo. Un producto repetido con otro precio (Opción Protector 9400 → 9500) se actualiza, no se duplica. Netlify: subida de 86 archivos ~15 créditos (quedaban 193 antes).
+- 2026-12-03: catálogo PDF de Beauty Store sale de la planilla PUBLICADA con BeautyStore-catalogo.py (público, profesional -10%, mayorista -20%); rehacerlo tarda 2 min, por eso conviene cobrar la actualización aparte ($5.000 ofrecido).
