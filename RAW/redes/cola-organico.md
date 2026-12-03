@@ -67,3 +67,4 @@ COLA | W01 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/s
 COLA | W02 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289443338_w02-web-80e76dd3.mp4 | organico4/W02-WEB.mp4 | organico4/W02-thumb.jpg | 🪟 ¿No sabés dibujar? Usá la ventana.⏎Ponés el dibujo detrás de la tela, contra el vidrio, calcás las líneas con lápiz y las rellenás con aguja mágica.⏎{LINK}
 COLA | W03 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796289463044_w03-web-028f013f.mp4 | organico4/W03-WEB.mp4 | organico4/W03-thumb.jpg | 🐱 Hay cuadros que se compran. Y hay uno que vas a hacer vos: el de tu gato.⏎Una foto, aguja mágica y una guía paso a paso, sin experiencia.⏎{LINK}
 FB-OK | W01 | 2026-12-03 06:18 | 1122786720527445
+FB-OK | W02 | 2026-12-03 08:01 | 2096364884351491
