@@ -1,0 +1,80 @@
+# Catálogo PDF de Beauty Store (pedido de Juli y Ro, 2026-12-03): sin fotos, por marca, una fila por producto
+# con Descripción · Público · Mayorista. Lee la planilla PUBLICADA (lo que ven las clientas en la página, no el CSV local).
+# - Público = columna precio. Vacío = "Consultá".
+# - Mayorista = columna "precio mayorista" si la cargaron; si no, precio x 0,8 (20 % desde 60 productos mezclados, igual que la página).
+# - Profesional: todavía NO existe. Cuando las chicas lo definan, se agrega acá (PROFESIONAL).
+# - Muestra mostrar=si y agotado (con "Sin stock"); mostrar=no no sale.
+# Uso: python BeautyStore-catalogo.py  -> arma marca/catalogo-beautystore.html; el PDF se imprime con Edge.
+import csv, io, os, urllib.request, datetime
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv'
+MAYOR_DESC = 0.20
+MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
+
+txt = urllib.request.urlopen(URL, timeout=30).read().decode('utf-8')
+filas = list(csv.DictReader(io.StringIO(txt)))
+def col(r, k):
+    for kk in r:
+        if kk and kk.strip().lower() == k:
+            return (r[kk] or '').strip()
+    return ''
+def num(s):
+    s = s.replace('$', '').replace('.', '').replace(' ', '').replace(',', '.')
+    try: return float(s) if s else None
+    except ValueError: return None
+def plata(n):
+    return '$ ' + f'{round(n):,}'.replace(',', '.')
+def esc(s):
+    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+marcas = {}
+for r in filas:
+    m = col(r, 'mostrar').lower()
+    if not col(r, 'nombre') or not (m.startswith('si') or m.startswith('sí') or m.startswith('agotad')):
+        continue
+    cat = col(r, 'categoria')
+    cat = cat.split(',')[-1].strip() if cat.lower().startswith('accesorios') else cat.split(',')[0].strip()
+    marcas.setdefault(col(r, 'marca') or 'Otros', []).append((cat, col(r, 'nombre'), num(col(r, 'precio')), num(col(r, 'precio mayorista')), m.startswith('agotad')))
+
+hoy = datetime.date.today()
+fecha = f'{hoy.day} de {MESES[hoy.month-1]} de {hoy.year}'
+bloques, total, sinprecio = [], 0, 0
+for marca in sorted(marcas, key=lambda x: x.lower()):
+    filas_html = []
+    for cat, nom, p, pm, ago in sorted(marcas[marca], key=lambda x: (x[0].lower(), x[1].lower())):
+        total += 1
+        if p is None: sinprecio += 1
+        pub = plata(p) if p else 'Consultá'
+        may = plata(pm) if pm else (plata(p * (1 - MAYOR_DESC)) if p else 'Consultá')
+        extra = ' <em>Sin stock</em>' if ago else ''
+        filas_html.append(f'<tr><td>{esc(nom)}{extra}<small>{esc(cat)}</small></td><td>{pub}</td><td>{may}</td></tr>')
+    bloques.append(f'<section><h2>{esc(marca)}</h2><table><thead><tr><th>Descripción</th><th>Público</th><th>Mayorista*</th></tr></thead><tbody>{"".join(filas_html)}</tbody></table></section>')
+
+html = f'''<!doctype html><html lang="es"><meta charset="utf-8"><title>Catálogo Beauty Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Jost:wght@300;400;500&display=block" rel="stylesheet">
+<style>
+@page{{size:A4;margin:12mm 14mm 14mm}}*{{box-sizing:border-box;margin:0;padding:0}}
+body{{font:300 10pt/1.3 Jost;color:#111;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+header{{background:#111;color:#fff;padding:6mm 8mm;display:flex;align-items:center;gap:6mm;margin-bottom:5mm}}
+header img{{width:22mm;height:22mm;border-radius:50%;object-fit:cover}}
+header small{{font:400 8pt Jost;letter-spacing:.22em;text-transform:uppercase}}header h1{{font:italic 400 26pt/1.1 "Cormorant Garamond"}}
+header .d{{margin-left:auto;text-align:right;font-size:9pt;line-height:1.5}}
+.nota{{background:#f3f3f1;padding:3mm 5mm;font-size:9pt;margin-bottom:5mm}}
+section{{margin-bottom:5mm}}
+h2{{font:500 12.5pt Jost;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid #111;padding-bottom:1mm;margin-bottom:1mm;break-after:avoid}}
+table{{width:100%;border-collapse:collapse}}thead{{display:table-header-group}}
+th{{text-align:left;font:500 8.5pt Jost;letter-spacing:.08em;text-transform:uppercase;color:#555;padding:1.2mm 2mm}}
+td{{padding:1.4mm 2mm;border-bottom:1px solid #ddd;vertical-align:top}}tr{{break-inside:avoid}}
+th:nth-child(n+2),td:nth-child(n+2){{text-align:right;white-space:nowrap;width:26mm}}td:nth-child(2){{font-weight:500}}
+td small{{display:block;font-size:8pt;color:#777}}td em{{font-style:normal;font-size:8pt;background:#111;color:#fff;padding:.2mm 1.5mm;margin-left:1.5mm}}
+footer{{margin-top:6mm;font-size:8.5pt;color:#555;border-top:1px solid #ccc;padding-top:2mm}}
+</style><body>
+<header><img src="../beautystore/img/perfil.jpg" alt=""><div><small>Catálogo</small><h1>Beauty Store</h1><small>Juli &amp; Ro · Los Hornos, La Plata</small></div>
+<div class="d">Precios al {fecha}<br>Pedidos: <b>beautystorelp.shop</b><br>WhatsApp <b>2396 57-7879</b></div></header>
+<p class="nota"><b>*Mayorista:</b> 20 % menos comprando 60 productos o más en total (se pueden mezclar). Precios sujetos a cambio: consultá antes de pagar.</p>
+{"".join(bloques)}
+<footer>Fotos, ficha de cada producto y pedido online en <b>beautystorelp.shop</b> · Precios al {fecha}.</footer>
+</body></html>'''
+with open('marca/catalogo-beautystore.html', 'w', encoding='utf-8') as fh:
+    fh.write(html)
+print(total, 'productos;', len(marcas), 'marcas;', sinprecio, 'sin precio')
