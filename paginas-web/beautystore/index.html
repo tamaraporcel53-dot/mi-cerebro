@@ -235,6 +235,9 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,13,13,.94);backdrop-f
 .local{border-radius:24px;overflow:hidden;position:relative;min-height:280px}
 .local img{width:100%;height:100%;object-fit:cover;object-position:center 20%;position:absolute;inset:0}
 .local a{position:absolute;left:16px;right:16px;bottom:16px}
+.mapa{margin-top:20px;border-radius:24px;overflow:hidden;border:1px solid var(--linea-osc);height:380px}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:640px){.mapa{height:300px}}
 
 footer{background:var(--negro);color:#A9A398;padding-block:50px 110px;border-top:1px solid var(--linea-osc);text-align:center}
 footer .logo{justify-content:center;color:var(--blanco);margin-bottom:16px}
@@ -474,6 +477,9 @@ footer p{font-size:14px}
           <img src="img/v17.jpg" alt="Frente del local de Beauty Store" loading="lazy">
           <a class="btn btn-oro" href="https://maps.app.goo.gl/pD7w7wTY1kP6QTto9" target="_blank" rel="noopener">Cómo llegar</a>
         </div>
+      </div>
+      <div class="mapa">
+        <iframe src="https://maps.google.com/maps?q=Beauty%20Store%2C%20C.%20149%201426%2C%20Los%20Hornos%2C%20La%20Plata&amp;z=17&amp;output=embed" title="Beauty Store en Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </div>
   </section>
