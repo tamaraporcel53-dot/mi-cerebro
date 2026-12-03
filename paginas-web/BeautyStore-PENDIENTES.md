@@ -110,3 +110,5 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - 2026-12-03: Paso a paso ACTUALIZADO (marca = sectores, categoria = botones, precio vacío = Consultá precio, columnas modo de uso/contenido, test capilar lo suma Tamy). Fuente marca/guia-beautystore.html. Copia para mandar: Descargas/BEAUTY STORE - PARA MANDARLES A LAS CHICAS/Paso a paso - Beauty Store.pdf. Acuerdo (Tamy): en diciembre 2026 los productos los carga Tamy sin recargo; desde enero 2027 los cargan ellas.
 - 2026-12-03: Rocío pasó su Gmail para la planilla (Tamy lo tiene en el chat). Falta el de Juli. Compartir como Editor solo a esos dos.
 - 2026-12-03: Claude compartió la planilla con Rocío como Editor (pedido de Tamy), con aviso por mail de Google, sin mensaje. Acceso general sigue Restringido. Verificado en el cuadro Compartir. Falta Juli.
+
+- 2026-12-03: Juli pasó su Gmail. Planilla compartida con Juli como **Editor** (verificado en el cuadro Compartir: Tamy propietaria, Rocío y Juli editoras, acceso general Restringido). Ya no falta nadie.
