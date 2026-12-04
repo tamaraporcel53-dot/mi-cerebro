@@ -206,3 +206,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-04 CORRECCIÓN (Tamy): a @helpme.nails NO le había mandado (la línea anterior la dio por enviada por un "sisi" a una pregunta mía con 3 nombres). Pendiente de envío.
 - 2026-12-04: cuentas que encontró Tamy: @nail_art_daniela, @callmegrecia, @yasubelleza (perfiles no vistos por Claude: rubro y zona sin confirmar). Mensajes armados, SIN ENVIAR.
 - 2026-12-04: Tamy encontró también @bellachantal19 (perfil no visto; rubro sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-04: Tamy MANDÓ (según Tamy): @helpme.nails, @nail_art_daniela, @callmegrecia, @yasubelleza, @bellachantal19. Total hoy: 15 (8 + @dcnailss + @masajesthm + estos 5). Sin confirmar si mandó alguno más de la lista 4-12.
