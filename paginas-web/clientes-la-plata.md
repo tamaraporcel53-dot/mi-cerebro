@@ -203,3 +203,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 
 - **2026-12-04 (mañana): Tamy MANDÓ los primeros 8 del archivo MENSAJES 3-12 (según Tamy):** @yazrimini.estudio, @byestudioa, @dermoestetica.citybell, @sincera.citybell, @pelubella, @ag_centrodeestetica, @moodnailsroom, @angiecentenostudio. Faltan del 3-12: @dcnailss y @helpme.nails; después, los 10 del 4-12. Sin respuestas todavía.
 - 2026-12-04: Tamy mandó también @dcnailss, @helpme.nails y @masajesthm (según Tamy): 11 enviados hoy. Del 4-12 faltan 9.
+- 2026-12-04 CORRECCIÓN (Tamy): a @helpme.nails NO le había mandado (la línea anterior la dio por enviada por un "sisi" a una pregunta mía con 3 nombres). Pendiente de envío.
