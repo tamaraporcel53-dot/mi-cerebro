@@ -210,3 +210,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-04: Tamy MANDÓ a @esteticasilviaflamini (según Tamy). Total hoy: 16.
 - 2026-12-04: Tamy MANDÓ a @perfumeriaparis__ (según Tamy; ofrece CATÁLOGO PDF). Total hoy: 17 (flamahairstudio sin confirmar).
 - 2026-12-04: Tamy dijo "listo" después de las 3 que faltaban: tomo como MANDADAS @flamahairstudio, Estética Gemini y Estudio.RD (sin confirmar uno por uno). Total hoy: 20. Mañana 2026-12-05: revisar respuestas y hacer seguimiento a las que contestaron.
+- 2026-12-04: Estudio.RD contestó (según Tamy): "Muchas gracias Tami. Miro todo!". Interés tibio, sin pedir muestra. Seguimiento propuesto: ofrecer muestra con sus fotos; si no responde, volver a escribir 2026-12-08.
