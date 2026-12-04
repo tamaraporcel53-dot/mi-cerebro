@@ -73,3 +73,4 @@
 - 2026-11-23 · Según Cerebro: Tamy se quedó sin presupuesto para anuncios y avisa ella cuando retome · la campaña en 0 se anota como 'en pausa', no como urgente, y no se le pide que pague. El orgánico sigue normal.
 - 2026-12-03 · Cola orgánica vacía · sin videos no se publica (FB: los 13 de la cola ya salieron, el último V03 el 2026-12-02; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
 - 2026-12-03 · Edición sumó W01-W03 después del aviso de cola vacía · se publicó W01 en FB en la misma corrida; la línea de 'cola vacía' de hoy quedó superada
+- 2026-12-04 · Cola orgánica vacía · sin videos no se publica (FB: los 16 de la cola ya salieron, el último W03 el 2026-12-03 10:01; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
