@@ -211,3 +211,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-04: Tamy MANDÓ a @perfumeriaparis__ (según Tamy; ofrece CATÁLOGO PDF). Total hoy: 17 (flamahairstudio sin confirmar).
 - 2026-12-04: Tamy dijo "listo" después de las 3 que faltaban: tomo como MANDADAS @flamahairstudio, Estética Gemini y Estudio.RD (sin confirmar uno por uno). Total hoy: 20. Mañana 2026-12-05: revisar respuestas y hacer seguimiento a las que contestaron.
 - 2026-12-04: Estudio.RD contestó (según Tamy): "Muchas gracias Tami. Miro todo!". Interés tibio, sin pedir muestra. Seguimiento propuesto: ofrecer muestra con sus fotos; si no responde, volver a escribir 2026-12-08.
+- 2026-12-04: @masajesthm contestó (según Tamy, firma "Ana"): ya tienen un equipo dedicado a la web, "te tenemos en cuenta". **NO**. Cerrado, no se le hace seguimiento.
+  - Error mío: el 2026-12-01 ya estaba DESCARTADO (tiene web propia, thm-masajes.com) y aun así la puse en la lista del 4-12. Cómo se metió: armé la Parte A desde la lista de candidatos sin cruzarla con los descartes. De ahora en más, antes de pasar una lista, grep de cada cuenta contra "DESCARTADO" en este archivo.
