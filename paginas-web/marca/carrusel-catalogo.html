@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<!-- Carrusel del servicio "catálogo PDF" (2026-12-03). Se abre con ?n=1 a ?n=7. Muestra catalogo-ejemplo.png (negocio inventado). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400;500&display=block">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1350px;overflow:hidden}
+.p{width:1080px;height:1350px;position:relative;padding:110px 84px 130px;display:flex;flex-direction:column;justify-content:center}
+.negro{background:#0E0E0E;color:#F7F6F4}.blanco{background:#F7F6F4;color:#0E0E0E}
+h1,h2{font:300 92px/1.02 "Cormorant Garamond"}h1{font-size:136px}em{font-style:italic}
+.n{font:italic 300 140px/.8 "Cormorant Garamond";opacity:.45;margin-bottom:36px}
+.eb{font:400 25px Jost;letter-spacing:.34em;text-transform:uppercase;opacity:.75;margin-bottom:36px}
+.li{width:120px;height:1px;background:currentColor;opacity:.5;margin:40px 0}
+.tx{font:300 38px/1.42 Jost;opacity:.9}
+.fi{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;align-items:baseline;font:400 23px Jost;letter-spacing:.26em;text-transform:uppercase;opacity:.75}
+.fi i{font:italic 300 42px "Cormorant Garamond";letter-spacing:0;text-transform:none}
+.hoja{width:620px;border-radius:6px;overflow:hidden;box-shadow:0 40px 90px -20px #000b;background:#fff}
+.hoja img{width:100%;display:block}
+.fila{display:flex;gap:56px;align-items:center}
+.chips{display:flex;flex-direction:column;gap:22px;margin-top:10px}
+.chips div{font:300 34px Jost;display:flex;gap:18px;align-items:center}
+.chips div:before{content:"";width:14px;height:14px;border-radius:50%;background:currentColor;flex:none}
+.fotos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.fotos div{aspect-ratio:3/4;border-radius:14px;background:#0E0E0E18;display:grid;place-items:center;font:300 26px Jost;opacity:.75}
+.wsp{width:560px;border-radius:40px;background:#EFE7DF;padding:28px;box-shadow:0 40px 90px -20px #000b;flex:none}
+.bur{background:#fff;border-radius:22px;padding:18px;display:flex;gap:18px;align-items:center;color:#111;margin-bottom:16px}
+.pdf{width:78px;height:96px;border-radius:8px;background:#E2463B;color:#fff;display:grid;place-items:center;font:500 22px Jost;flex:none}
+.bur b{font:500 26px Jost;display:block}.bur small{font:300 21px Jost;opacity:.7}
+.msg{background:#D8F8C8;color:#111;border-radius:22px 6px 22px 22px;padding:20px 24px;font:400 27px/1.4 Jost;margin-left:60px}
+.tache{text-decoration:line-through;opacity:.45}
+.cta{display:inline-block;border:1.5px solid currentColor;border-radius:999px;padding:26px 60px;font:400 64px "Cormorant Garamond";font-style:italic;margin:6px 0 0}
+</style></head><body><script>
+var n=+new URLSearchParams(location.search).get('n')||1, H={
+1:'<section class="p negro"><div class="eb">Para locales y revendedoras de belleza</div><h1>¿Te piden el <em>catálogo?</em></h1><div class="li"></div><div class="tx">Y terminás mandando 40 fotos sueltas por WhatsApp.</div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+2:'<section class="p blanco"><div class="n">1</div><h2>Fotos sueltas, <em>precios viejos</em></h2><div class="li"></div><div class="tx">Tu clienta no sabe qué tenés, te pregunta producto por producto y vos perdés horas contestando.</div><div class="fotos"><div>foto</div><div>foto</div><div>foto</div><div>foto</div><div>foto</div><div>foto</div><div>foto</div><div>+33</div></div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+3:'<section class="p negro"><div class="n">2</div><div class="fila"><div style="flex:1"><h2>Te armo tu <em>catálogo en PDF</em></h2><div class="li"></div><div class="tx">Todos tus productos y precios en un solo archivo, con tu logo.</div></div><div class="hoja" style="width:470px;transform:rotate(2deg)"><img src="catalogo-ejemplo.png"></div></div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+4:'<section class="p blanco"><div class="n">3</div><h2>Ordenado y <em>claro</em></h2><div class="li"></div><div class="chips"><div>Por marca o por línea</div><div>Precio público, profesional y mayorista</div><div>Lo que no hay, marcado “Sin stock”</div><div>Tu logo y tu WhatsApp</div></div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+5:'<section class="p negro"><div class="n">4</div><div class="fila"><div style="flex:1"><h2 style="font-size:84px">Lo mandás en <em>un toque</em></h2><div class="li"></div><div class="tx">Un solo archivo. Tu clienta lo mira tranquila y te escribe con el pedido armado.</div></div><div class="wsp" style="width:470px"><div class="bur"><div class="pdf">PDF</div><div><b>Catálogo.pdf</b><small>6 páginas · PDF</small></div></div><div class="msg">Hola! Quiero 2 shampoo argán y la máscara keratina 💕</div></div></div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+6:'<section class="p blanco"><div class="n">5</div><h2>¿Cambiaron los precios? <em>Lo actualizo</em></h2><div class="li"></div><div class="tx">Me pasás los precios nuevos y te mando el catálogo al día, listo para compartir.</div><div class="tx" style="margin-top:40px;font-size:46px"><span class="tache">$ 9.800</span> &nbsp;→&nbsp; <b style="font-weight:500">$ 10.900</b></div><div class="fi"><span>Deslizá →</span><i>tamy</i></div></section>',
+7:'<section class="p negro"><div class="eb">¿Querés el tuyo?</div><h1>Escribime</h1><div><span class="cta">CATÁLOGO</span></div><div class="li"></div><div class="tx">por mensaje directo y te cuento cómo lo armamos.<br>Guardá este posteo para tenerlo a mano.</div><div class="fi"><span>Diseño web · La Plata</span><i>tamy</i></div></section>'};
+document.write(H[n]);
+</script></body></html>
