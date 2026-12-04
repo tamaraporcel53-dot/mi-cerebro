@@ -77,3 +77,4 @@ COLA | X02 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/s
 COLA | X03 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796379456871_x03-web-e6267644.mp4 | organico5/X03-WEB.mp4 | organico5/X03-thumb.jpg | 🔄 Lo más importante de la aguja mágica: se borda desde el revés.⏎Trabajás de un lado y los rulitos aparecen del otro. Por eso el dibujo se calca espejado.⏎{LINK}
 FB-OK | X01 | 2026-12-04 07:18 | 1163547889620268
 FB-OK | X02 | 2026-12-04 11:02 | 1939913457416286
+FB-OK | X03 | 2026-12-04 10:02 | 1625695755547258
