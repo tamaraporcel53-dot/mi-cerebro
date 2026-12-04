@@ -200,3 +200,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - Sin Instagram (sacadas de Fresha el 2026-12-04, Tamy las busca a mano): Estudio.RD (Av. 13 n.º 1313), Cande beauty / "Cande by zebra studio" (12 y 46 n.º 853), Estética Gemini (fila 8), NETA (66 e/ 16 y 17, dirección deducida del link de Fresha), Lander Studio (Bv. 82 y 34), Studio Nails Artist (fila 7). Ángulo: página con su marca y botón a su Fresha.
 - Reserva: Pino Peluquería (fila 4), @bioesteticayspa (ciudad sin confirmar).
 - Estado: SIN ENVIAR. Todo sin confirmar hasta que Tamy vea cada perfil.
+
+- **2026-12-04 (mañana): Tamy MANDÓ los primeros 8 del archivo MENSAJES 3-12 (según Tamy):** @yazrimini.estudio, @byestudioa, @dermoestetica.citybell, @sincera.citybell, @pelubella, @ag_centrodeestetica, @moodnailsroom, @angiecentenostudio. Faltan del 3-12: @dcnailss y @helpme.nails; después, los 10 del 4-12. Sin respuestas todavía.
