@@ -9,7 +9,7 @@
 
 | Qué | Lo pide |
 |---|---|
-| **Hoy 2026-12-04:** mandar 20 mensajes: los 10 de Descargas/MENSAJES 3-12 y los 10 de MENSAJES 4-12 (6 hay que buscarlas en Instagram), y avisarle a Claude a quién | Páginas web |
+| **20 mensajes MANDADOS el 2026-12-04** (lista en paginas-web/clientes-la-plata.md). Tuyo: pasarle a Claude cualquier respuesta para armar la muestra | Páginas web |
 | **Campaña de los 3 reels SIN ENTREGAR (2026-12-04):** todo activo y aprobado, sin errores, pero 0 gasto y 0 impresiones en ~32 h. Tuyo: Administrador de anuncios → Facturación y pagos: ver si hay un cobro rechazado o la tarjeta inhabilitada, y cargar o cambiar el medio de pago | Meta |
 | **Dominio .shop de las próximas clientas:** decidir si va a nombre de ella o de Tamy (la lista dice "Registro a tu nombre") | Páginas web |
 | **Beauty Store PUBLICADA (2026-12-02): https://beautystorelp.shop** (con candado, verificada). Lo tuyo: mandarles el link y que lo pongan en la bio; pedir envíos, link de Google Maps y precio de la Kill Frizz; acordar la 2.ª cuota ($95.000). Lista: paginas-web/BeautyStore-PENDIENTES.md | Páginas web |
