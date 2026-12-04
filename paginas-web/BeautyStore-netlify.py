@@ -16,7 +16,7 @@ open('beautystore/index.html', 'w', encoding='utf-8', newline='').write(h)
 D = 'C:/Users/Tamara/Downloads/BEAUTY STORE - SUBIR A NETLIFY'
 os.makedirs(D + '/img', exist_ok=True)
 shutil.copy('beautystore/index.html', D)
-usa = set(re.findall(r'img/([\w.-]+\.\w+)', h)) | {r['foto'] for r in csv.DictReader(open('BeautyStore-productos.csv', encoding='utf-8', newline=''))}
+usa = set(re.findall(r'img/([\w.-]+\.\w+)', h)) | {r['foto'] for r in csv.DictReader(open('BeautyStore-productos.csv', encoding='utf-8', newline='')) if r['foto']}
 falta = [n for n in usa if not os.path.exists('beautystore/img/' + n)]
 for n in usa - set(falta):
     shutil.copy('beautystore/img/' + n, D + '/img')
