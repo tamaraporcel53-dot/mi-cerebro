@@ -10,7 +10,7 @@
 | Qué | Lo pide |
 |---|---|
 | **20 mensajes MANDADOS el 2026-12-04** (lista en paginas-web/clientes-la-plata.md). Tuyo: pasarle a Claude cualquier respuesta para armar la muestra | Páginas web |
-| **Meta BLOQUEÓ la cuenta de anuncios por seguridad (2026-12-04, error #3858385):** no deja crear ni cambiar anuncios. Tuyo: en el Administrador de anuncios, botón azul "Iniciar autenticación" y seguir los pasos. Después se cargan los 3 reels en la campaña nueva (120250831209720298, publicada sin anuncios) y la publicás | Meta |
+| **Campaña reels (2026-12-04 ~14:55):** Meta había bloqueado la cuenta por seguridad (#3858385). La campaña VIEJA (120250796378830298) volvió a estar activa con sus 3 reels; la copia (120250831209720298) quedó pausada y sin anuncios, de reserva. Tuyo: si todavía no lo hiciste, "Iniciar autenticación" en el Administrador. Revisar en 1-2 h si empezó a gastar | Meta |
 | **Dominio .shop de las próximas clientas:** decidir si va a nombre de ella o de Tamy (la lista dice "Registro a tu nombre") | Páginas web |
 | **Beauty Store PUBLICADA (2026-12-02): https://beautystorelp.shop** (con candado, verificada). Lo tuyo: mandarles el link y que lo pongan en la bio; pedir envíos, link de Google Maps y precio de la Kill Frizz; acordar la 2.ª cuota ($95.000). Lista: paginas-web/BeautyStore-PENDIENTES.md | Páginas web |
 | **Cuenta USD PAGADA (2026-12-04):** quedó activa; la campaña de la mascota está EN PAUSA (la pausó Claude al pagar, para que no gaste USD 40/día). Se prende solo si Tamy lo pide | Meta |
