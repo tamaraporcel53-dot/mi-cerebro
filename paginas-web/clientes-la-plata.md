@@ -193,3 +193,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-01 — Petita contestó (pegado por Tamy): por el momento no necesitan página; quizás a futuro, cuando tengan más flujo de gente; agradecen y tienen en cuenta la propuesta. Queda como contacto tibio: no insistir; un solo saludo a partir de marzo de 2027 si sigue activa. Muestra no armada.
 - 2026-12-02: mensajes de presentación armados para las 5 elegidas (archivo `Descargas/MENSAJES 3-12 - para mandar.txt`), SIN enviar; los manda Tamy el 2026-12-03. Como ejemplo se nombra el video de Beauty Store en el Instagram de Tamy, no el link de la página (no hay permiso confirmado de Juli y Ro para usarla de muestra). @pelubella: Tamy revisa el perfil antes de mandar.
 - 2026-12-02: **5 de CABA elegidas para el 2026-12-03** (encontradas por búsqueda web, perfiles NO vistos por dentro; seguidores y actividad sin confirmar salvo AG ~4.800 según el buscador): @ag_centrodeestetica (Caballito, facial y corporal), @moodnailsroom (uñas, Núñez y Belgrano), @angiecentenostudio (cejas y pestañas), @dcnailss (uñas, Almagro), @helpme.nails (uñas, Villa Crespo). Buscadas por nombre: ninguna mostró web propia. Repuesto: @kalaesteticabsas, @nailsbyzailu. Mensajes en el mismo archivo de Descargas; Tamy revisa cada perfil (activa, sin web, de Capital) antes de mandar.
+
+## Tanda del 2026-12-04 (10 nuevas, ELEGIDAS PARA CONTACTAR; archivo Descargas/MENSAJES 4-12 - para mandar.txt)
+
+- Con Instagram: @masajesthm, @esteticasilviaflamini, @flamahairstudio (fila 10), @perfumeriaparis__ (se le ofrece el CATÁLOGO PDF, no página).
+- Sin Instagram (sacadas de Fresha el 2026-12-04, Tamy las busca a mano): Estudio.RD (Av. 13 n.º 1313), Cande beauty / "Cande by zebra studio" (12 y 46 n.º 853), Estética Gemini (fila 8), NETA (66 e/ 16 y 17, dirección deducida del link de Fresha), Lander Studio (Bv. 82 y 34), Studio Nails Artist (fila 7). Ángulo: página con su marca y botón a su Fresha.
+- Reserva: Pino Peluquería (fila 4), @bioesteticayspa (ciudad sin confirmar).
+- Estado: SIN ENVIAR. Todo sin confirmar hasta que Tamy vea cada perfil.
