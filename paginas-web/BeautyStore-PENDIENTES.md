@@ -130,3 +130,4 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - 2026-12-03 (según Tamy): las chicas van a pagar el catálogo ($25.000) seguramente junto con la 2.ª cuota ($95.000) = $120.000. Cobrar cuando se entregue el catálogo final.
 
 - 2026-12-04 (según Tamy): las chicas ya pasaron más productos (están en una carpeta) pero faltan 4 más. ESPERAR esos 4 y subir todo junto en una sola subida a Netlify. No tocar nada hasta que Tamy avise.
+- 2026-12-04 16:25: MUESTRA del catálogo para pedir el OK del formato (pedido de Tamy): 4 marcas (Fidelité, Jessamy, Opción, Primont), 6 productos c/u = 24, precios reales de la planilla, cartel rojo MUESTRA. Archivo: Descargas/BEAUTY STORE - PARA MANDARLES A LAS CHICAS/Catálogo Beauty Store - MUESTRA para aprobar.pdf. Armador: `python BeautyStore-catalogo.py muestra`. El catálogo completo (91 productos, 3-12) NO se manda: se rehace cuando lleguen los 4 productos que faltan y den el OK.

@@ -5,11 +5,13 @@
 # - Profesional: todavía NO existe. Cuando lo definan: PROFESIONAL = 0.10 (10 % menos), o columna por producto.
 # - Muestra mostrar=si y agotado (con "Sin stock"); mostrar=no no sale.
 # Uso: python BeautyStore-catalogo.py  -> arma marca/catalogo-beautystore.html; el PDF se imprime con Edge.
-import csv, io, os, urllib.request, datetime
+#      python BeautyStore-catalogo.py muestra -> solo 4 marcas, 6 productos c/u, + cartel MUESTRA (marca/catalogo-beautystore-muestra.html), para pedir el OK del formato.
+import csv, io, os, sys, urllib.request, datetime
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=0&single=true&output=csv'
 MAYOR_DESC = 0.20
 PROFESIONAL = 0.10  # dato de Rocío 2026-12-03: 10 % menos sobre el precio público. None = sale '—' y el PDF dice MUESTRA
+SOLO_MUESTRA = len(sys.argv) > 1 and sys.argv[1] == 'muestra'
 MUESTRA = PROFESIONAL is None
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 
@@ -41,9 +43,13 @@ for r in filas:
 hoy = datetime.date.today()
 fecha = f'{hoy.day} de {MESES[hoy.month-1]} de {hoy.year}'
 bloques, total, sinprecio = [], 0, 0
-for marca in sorted(marcas, key=lambda x: x.lower()):
+orden = sorted(marcas, key=lambda x: x.lower())
+if SOLO_MUESTRA:  # las 4 marcas con más productos, en orden alfabético
+    orden = sorted(sorted(marcas, key=lambda x: -len(marcas[x]))[:4], key=lambda x: x.lower())
+for marca in orden:
     filas_html = []
-    for cat, nom, p, pm, ago in sorted(marcas[marca], key=lambda x: (x[0].lower(), x[1].lower())):
+    lista = sorted(marcas[marca], key=lambda x: (x[0].lower(), x[1].lower()))
+    for cat, nom, p, pm, ago in (lista[:6] if SOLO_MUESTRA else lista):
         total += 1
         if p is None: sinprecio += 1
         pub = plata(p) if p else 'Consultá'
@@ -72,13 +78,13 @@ th:nth-child(n+2),td:nth-child(n+2){{text-align:right;white-space:nowrap;width:2
 td small{{display:block;font-size:8pt;color:#777}}td em{{font-style:normal;font-size:8pt;background:#111;color:#fff;padding:.2mm 1.5mm;margin-left:1.5mm}}
 footer{{margin-top:6mm;font-size:8.5pt;color:#555;border-top:1px solid #ccc;padding-top:2mm}}
 </style><body>
-{'<p class="muestra">MUESTRA · el precio profesional todavía falta definirlo</p>' if MUESTRA else ''}
+{'<p class="muestra">MUESTRA · el precio profesional todavía falta definirlo</p>' if MUESTRA else ''}{'<p class="muestra">MUESTRA · algunas marcas de ejemplo · el catálogo final trae todos los productos</p>' if SOLO_MUESTRA else ''}
 <header><img src="../beautystore/img/perfil.jpg" alt=""><div><small>Catálogo</small><h1>Beauty Store</h1><small>Juli &amp; Ro · Los Hornos, La Plata</small></div>
 <div class="d">Precios al {fecha}<br>Pedidos: <b>beautystorelp.shop</b><br>WhatsApp <b>2396 57-7879</b></div></header>
 <p class="nota"><b>Profesional:</b> 10 % menos que el precio público. <b>*Mayorista:</b> 20 % menos comprando 60 productos o más en total (se pueden mezclar). Precios sujetos a cambio: consultá antes de pagar.</p>
 {"".join(bloques)}
 <footer>Fotos, ficha de cada producto y pedido online en <b>beautystorelp.shop</b> · Precios al {fecha}.</footer>
 </body></html>'''
-with open('marca/catalogo-beautystore.html', 'w', encoding='utf-8') as fh:
+with open('marca/catalogo-beautystore' + ('-muestra' if SOLO_MUESTRA else '') + '.html', 'w', encoding='utf-8') as fh:
     fh.write(html)
-print(total, 'productos;', len(marcas), 'marcas;', sinprecio, 'sin precio')
+print(total, 'productos;', len(orden), 'marcas;', sinprecio, 'sin precio')
