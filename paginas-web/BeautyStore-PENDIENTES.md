@@ -128,3 +128,5 @@ Anotado el 2026-11-28. Cuando algo se resuelve, se tilda con la fecha. Vendido: 
 - 2026-12-03 (noche): sumados al TEST los nuevos Primont (Tamy: 'sumalos'): seco +Maroc Oil sh/acond; áspero +Desenredante TF; frizz +Paso 5, Protector TF; puntas +Maroc x2, Color Plex N°0 y N°4; color y quebradizo +BTX, N°0, N°4, Paso 5. Cera, Destellos y Revelador quedan fuera (no son tratamiento). Netlify publicado (~147 créditos). Verificado en vivo: 7 opciones del test con los nuevos, 0 fotos rotas.
 - 2026-12-03: acordado con Tamy: las fotos de productos nuevos se suben a Netlify UNA VEZ POR SEMANA, todas juntas. Las chicas cargan en la planilla cuando quieran (sale el logo hasta que se sube la foto). Primera subida: cuando confirmen que están todos los productos que faltan.
 - 2026-12-03 (según Tamy): las chicas van a pagar el catálogo ($25.000) seguramente junto con la 2.ª cuota ($95.000) = $120.000. Cobrar cuando se entregue el catálogo final.
+
+- 2026-12-04 (según Tamy): las chicas ya pasaron más productos (están en una carpeta) pero faltan 4 más. ESPERAR esos 4 y subir todo junto en una sola subida a Netlify. No tocar nada hasta que Tamy avise.
