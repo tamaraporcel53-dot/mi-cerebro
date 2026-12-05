@@ -75,3 +75,4 @@
 - 2026-12-03 · Edición sumó W01-W03 después del aviso de cola vacía · se publicó W01 en FB en la misma corrida; la línea de 'cola vacía' de hoy quedó superada
 - 2026-12-04 · Cola orgánica vacía · sin videos no se publica (FB: los 16 de la cola ya salieron, el último W03 el 2026-12-03 10:01; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
 - 2026-12-04 · Edición sumó X01-X03 después del aviso de cola vacía · se publicó X01 en FB en la misma corrida; la línea de 'cola vacía' de hoy quedó superada
+- 2026-12-05 · Cola orgánica vacía · sin videos no se publica (FB: los 19 de la cola ya salieron, el último X02 el 2026-12-04 11:02; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
