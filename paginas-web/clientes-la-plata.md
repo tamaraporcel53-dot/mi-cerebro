@@ -237,3 +237,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy MANDÓ (según Tamy: 'ya les mande a todas') a @blessedwoman.ok, @nailsby.valenr, @juanita.nailstudio, @naumaestetica. Total hoy: 12. Seguimiento si no contestan: 2026-12-08.
 - 2026-12-05: Tamy encontró @lovely.nails.cba (perfil no visto; uñas, 'cba' sugiere Córdoba, sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @lasmarys.nails (perfil no visto; uñas, zona sin confirmar; el nombre sugiere más de una persona). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Tamy encontró @crazy.studiook (perfil no visto; rubro y zona sin confirmar). Mensaje armado general, SIN ENVIAR.
