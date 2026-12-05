@@ -223,3 +223,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: @masbella_instituto_estetica: Instagram NO deja mandarle mensaje (según Tamy). Causa sin confirmar (mensajes cerrados de su lado o límite de la cuenta de Tamy). Alternativa: WhatsApp de la bio si tiene.
 - 2026-12-05: Tamy encontró @antonia.estetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @fobsbi.nails (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Tamy encontró @jolieenaiilss (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
