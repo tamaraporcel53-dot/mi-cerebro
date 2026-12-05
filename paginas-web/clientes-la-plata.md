@@ -224,3 +224,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy encontró @antonia.estetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @fobsbi.nails (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @jolieenaiilss (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Tamy encontró @pauli.manicuria (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR. Pendiente que Tamy confirme cuáles mandó de reynas/antonia/fobsbi/jolie (dijo 'ya le mande', sin aclarar).
