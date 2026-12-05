@@ -220,3 +220,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy MANDÓ (según Tamy) a @glow.ccare, @theskinatelier.ml y @mar.alisados. Total hoy: 3. Seguimiento si no contestan: 2026-12-08.
 - 2026-12-05: Tamy encontró @reynas_.estetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @masbella_instituto_estetica (perfil no visto; instituto de estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: @masbella_instituto_estetica: Instagram NO deja mandarle mensaje (según Tamy). Causa sin confirmar (mensajes cerrados de su lado o límite de la cuenta de Tamy). Alternativa: WhatsApp de la bio si tiene.
