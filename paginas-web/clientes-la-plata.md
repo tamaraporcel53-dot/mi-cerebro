@@ -229,3 +229,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy MANDÓ (según Tamy) a @pauli.manicuria. Total hoy: 8.
 - 2026-12-05: Tamy encontró @blessedwoman.ok (perfil no visto; rubro y zona sin confirmar). Mensaje armado general, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @nailsby.valenr (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Contestó una cuenta de 'terapeuta de la piel' (según Tamy; cuál de las de hoy sin confirmar, ¿@theskinatelier.ml o @glow.ccare?). Secretaria Mariel: compartió la propuesta 'con las chicas'; dice 'mejorar nuestra página' (puede que YA tengan web, sin confirmar). Interés tibio, esperan decisión del equipo. Respuesta armada.
