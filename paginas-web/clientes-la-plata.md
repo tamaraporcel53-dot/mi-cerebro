@@ -218,3 +218,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy encontró @glow.ccare y @theskinatelier.ml (nunca contactadas, según Tamy; no figuran en DESCARTADO). Perfiles no vistos por Claude: por el nombre parecen cuidado de la piel/estética (rubro y zona sin confirmar). Mensajes armados, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @mar.alisados (perfil no visto; por el nombre, alisados/peluquería, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy MANDÓ (según Tamy) a @glow.ccare, @theskinatelier.ml y @mar.alisados. Total hoy: 3. Seguimiento si no contestan: 2026-12-08.
+- 2026-12-05: Tamy encontró @reynas_.estetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
