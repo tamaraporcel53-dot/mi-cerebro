@@ -4,8 +4,26 @@
     {
       "name": "paginas-web",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "5517", "--directory", "paginas-web"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5517",
+        "--directory",
+        "paginas-web"
+      ],
       "port": 5517
+    },
+    {
+      "name": "prueba-beautystore",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5518",
+        "--directory",
+        "C:/Users/Tamara/AppData/Local/Temp/claude/2c4df6b31619abad/1137da5f-03bf-4d0b-afda-50ac05c2ac86/scratchpad/prueba-bs"
+      ],
+      "port": 5518
     }
   ]
 }

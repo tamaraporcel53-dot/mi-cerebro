@@ -575,7 +575,9 @@ footer p{font-size:14px}
   var fCat="",fTipo="",fTexto="",MARCAS=[],CATS=[["capilar","Capilar"],["accesorios","Accesorios"],["ampollas","Ampollas"]];
   function marcaDe(pr){return $("small",pr).textContent.trim()}
   function catsDe(pr){return pr.getAttribute("data-cat").split(" ")}
-  function claveMarca(pr){return catsDe(pr).indexOf("accesorios")>-1?"accesorios":slug(marcaDe(pr))||"otros"}
+  // "Accesorios, X" y "Tinturas, X" (2026-12-05) van a su propia portada, sin separar por marca
+  var JUNTAS={accesorios:"Accesorios",tinturas:"Tinturas"};
+  function claveMarca(pr){var cs=catsDe(pr);for(var k in JUNTAS)if(cs.indexOf(k)>-1)return k;return slug(marcaDe(pr))||"otros"}
   function nombreCat(k){var c=MARCAS.filter(function(x){return x[0]===k})[0];return c?c[1]:"Todos los productos"}
   function aplicar(){
     var pal=slug(fTexto).split("-").filter(Boolean),busca=pal.length>0,n=0;
@@ -594,7 +596,7 @@ footer p{font-size:14px}
   function armarPortadas(){
     var p=$("#portadas"),prods=$$("#prods .prod"),vistas={};
     MARCAS=[];p.innerHTML="";$("#marca").hidden=true;
-    prods.forEach(function(x){var k=claveMarca(x);if(!vistas[k]){vistas[k]=1;MARCAS.push([k,k==="accesorios"?"Accesorios":marcaDe(x)||"Otros"])}});
+    prods.forEach(function(x){var k=claveMarca(x);if(!vistas[k]){vistas[k]=1;MARCAS.push([k,JUNTAS[k]||marcaDe(x)||"Otros"])}});
     MARCAS.forEach(function(c){
       var de=prods.filter(function(x){return claveMarca(x)===c[0]});
       var a=document.createElement("a"),i=document.createElement("img");a.className="cat";a.href="#cat-"+c[0];
@@ -610,7 +612,7 @@ footer p{font-size:14px}
   function armarTipos(){
     var fil=$("#filtros");fil.innerHTML="";
     var de=$$("#prods .prod").filter(function(x){return claveMarca(x)===fCat});
-    var hay=CATS.filter(function(c){return c[0]!=="accesorios"&&de.some(function(x){return catsDe(x).indexOf(c[0])>-1})});
+    var hay=CATS.filter(function(c){return !JUNTAS[c[0]]&&de.some(function(x){return catsDe(x).indexOf(c[0])>-1})});
     if(!hay.some(function(c){return c[0]===fTipo}))fTipo="";
     if(hay.length<2)return;
     [["","Todo"]].concat(hay).forEach(function(c){

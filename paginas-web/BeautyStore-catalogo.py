@@ -40,6 +40,36 @@ for r in filas:
     cat = cat.split(',')[-1].strip() if cat.lower().startswith('accesorios') else cat.split(',')[0].strip()
     marcas.setdefault(col(r, 'marca') or 'Otros', []).append((cat, col(r, 'nombre'), num(col(r, 'precio')), num(col(r, 'precio mayorista')), m.startswith('agotad')))
 
+
+# Orden adentro de cada marca (pedido de Juli y Ro vía Tamy, 2026-12-04): por tamaño de mayor a menor y,
+# en cada tamaño, shampoo -> acondicionador -> máscaras/tratamientos -> el resto. Los que no dicen tamaño van al final.
+import re as _re
+def tamano(nom):
+    n = nom.lower().replace(',', '.')
+    if _re.search(r'(?<![\d.])1\s*(litro|lt|l)(?![a-z])', n): return 1000
+    m = _re.search(r'(\d+(?:\.\d+)?)\s*(ml|g|gr|grs|cc)(?![a-z])', n)
+    return float(m.group(1)) if m else -1
+TIPOS = ['shampoo', 'acondicionador', 'máscara', 'mascara', 'tratamiento']
+def tipo(cat, nom):
+    t = (nom + ' ' + cat).lower()
+    for i, k in enumerate(TIPOS):
+        if t.startswith(k) or cat.lower().startswith(k): return min(i, 2) if i < 2 else 2
+    return 3
+def orden_producto(x):
+    cat, nom = x[0], x[1]
+    return (-tamano(nom), tipo(cat, nom), cat.lower(), nom.lower())
+# Tinturas: una fila por línea con la cantidad de tonos ("Tintura Colormaster 60 g · Tono 10/1" -> "Tintura Colormaster 60 g (93 tonos)")
+def juntar_tonos(lista):
+    out, grupos = [], {}
+    for x in lista:
+        if ' · ' in x[1] and x[1].lower().startswith('tintura'):
+            base = x[1].split(' · ')[0]
+            g = grupos.setdefault(base, [x[0], base, x[2], x[3], x[4], 0]); g[5] += 1
+        else: out.append(x)
+    for g in grupos.values():
+        out.append((g[0], f'{g[1]} ({g[5]} tonos, mismo precio)', g[2], g[3], False))
+    return out
+
 hoy = datetime.date.today()
 fecha = f'{hoy.day} de {MESES[hoy.month-1]} de {hoy.year}'
 bloques, total, sinprecio = [], 0, 0
@@ -48,7 +78,7 @@ if SOLO_MUESTRA:  # las 4 marcas con más productos, en orden alfabético
     orden = sorted(sorted(marcas, key=lambda x: -len(marcas[x]))[:4], key=lambda x: x.lower())
 for marca in orden:
     filas_html = []
-    lista = sorted(marcas[marca], key=lambda x: (x[0].lower(), x[1].lower()))
+    lista = sorted(juntar_tonos(marcas[marca]), key=orden_producto)
     for cat, nom, p, pm, ago in (lista[:6] if SOLO_MUESTRA else lista):
         total += 1
         if p is None: sinprecio += 1
