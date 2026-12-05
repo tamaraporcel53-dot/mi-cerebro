@@ -233,3 +233,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: @glow.ccare contestó (según Tamy): 'pronto voy a incorporar este método, cualquier cosa te escribo'. Interés tibio/a futuro. Por descarte, la de Mariel (secretaria, 'terapeuta de la piel') sería @theskinatelier.ml (sin confirmar). Seguimiento @glow.ccare: ofrecer muestra; volver a escribir 2026-12-12 si no responde.
 - 2026-12-05: Tamy RESPONDIÓ (según Tamy) a Mariel (@theskinatelier.ml, sin confirmar) y a @glow.ccare, ofreciendo muestra gratis. Esperando respuesta.
 - 2026-12-05: Tamy encontró @juanita.nailstudio (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Tamy encontró @naumaestetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
