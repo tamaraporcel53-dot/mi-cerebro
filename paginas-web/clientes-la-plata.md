@@ -234,3 +234,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy RESPONDIÓ (según Tamy) a Mariel (@theskinatelier.ml, sin confirmar) y a @glow.ccare, ofreciendo muestra gratis. Esperando respuesta.
 - 2026-12-05: Tamy encontró @juanita.nailstudio (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @naumaestetica (perfil no visto; estética, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-05: Tamy MANDÓ (según Tamy: 'ya les mande a todas') a @blessedwoman.ok, @nailsby.valenr, @juanita.nailstudio, @naumaestetica. Total hoy: 12. Seguimiento si no contestan: 2026-12-08.
