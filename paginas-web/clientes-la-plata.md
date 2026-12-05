@@ -228,3 +228,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy MANDÓ (confirmado por ella: 'le mande a las 4 cuentas') a @reynas_.estetica, @antonia.estetica, @fobsbi.nails, @jolieenaiilss. Total hoy: 7 (+ @masbella que no recibe mensajes). @pauli.manicuria sin enviar. Seguimiento si no contestan: 2026-12-08.
 - 2026-12-05: Tamy MANDÓ (según Tamy) a @pauli.manicuria. Total hoy: 8.
 - 2026-12-05: Tamy encontró @blessedwoman.ok (perfil no visto; rubro y zona sin confirmar). Mensaje armado general, SIN ENVIAR.
+- 2026-12-05: Tamy encontró @nailsby.valenr (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
