@@ -60,3 +60,4 @@
 - 2026-12-05 · Catálogo PDF: el orden por tamaño no andaba porque las regex tenían caracteres de retroceso (^H) en vez de \b (se metieron al escribir el archivo desde un heredoc). Se cambió por lookarounds (?![a-z]) que no dependen de \b. Chequear con grep $'\x08' cuando una regex "no matchea nada".
 - 2026-12-05 · Tinturas: una fila por tono en la página (las clientas eligen el tono), pero en el PDF se juntan en una línea por línea de color: 102 filas → 2.
 - 2026-12-05 · Libro versículos 2027 (pedido particular): BibleGateway RVR1960 se puede bajar con urllib + User-Agent y parsear div.passage-text (sacar sup.versenum, chapternum, crossreference, footnote, h3). Los Salmos traen el título como texto pegado al v.1: hay que sacarlo.
+- 2026-12-06 · Beauty Store: cobrados $25.000 (catálogo PDF), según Tamy. Pendiente 2.ª cuota $95.000.
