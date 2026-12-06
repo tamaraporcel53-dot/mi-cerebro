@@ -85,3 +85,4 @@ COLA | Y01 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/s
 COLA | Y02 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796485004196_y02-web-9f0cd5cd.mp4 | organico6/Y02-WEB.mp4 | organico6/Y02-thumb.jpg | 🪡 ¿Miedo a que se desarme?⏎En aguja mágica no se hace un nudo en cada punto: la tela tensa sostiene la lana. El secreto es que la aguja vaya arrastrando, sin levantarse.⏎{LINK}
 COLA | Y03 | https://aekpgsbqjzqntlbucbts.supabase.co/storage/v1/object/public/store-resources/0033f199-b863-461b-ab01-5b01fa40bf9e/1796485023965_y03-web-6b1a82a6.mp4 | organico6/Y03-WEB.mp4 | organico6/Y03-thumb.jpg | 📱 ¿No tenés una ventana a mano para calcar? Usá el celular.⏎Brillo al máximo, la tela encima del dibujo, y la pantalla te muestra las líneas.⏎{LINK}
 FB-OK | Y01 | 2026-12-05 12:37 | 1110999758587742
+FB-OK | Y02 | 2026-12-06 13:54 | 1028448489625831
