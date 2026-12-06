@@ -238,3 +238,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy encontró @lovely.nails.cba (perfil no visto; uñas, 'cba' sugiere Córdoba, sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @lasmarys.nails (perfil no visto; uñas, zona sin confirmar; el nombre sugiere más de una persona). Mensaje armado, SIN ENVIAR.
 - 2026-12-05: Tamy encontró @crazy.studiook (perfil no visto; rubro y zona sin confirmar). Mensaje armado general, SIN ENVIAR.
+- 2026-12-05: **@nailsby.valenr (Vale Rivero) contestó: QUIERE LA MUESTRA** (según Tamy). Mensaje armado pidiendo fotos, servicios con precios, WhatsApp, zona, horarios, logo/colores. Esperando material.
