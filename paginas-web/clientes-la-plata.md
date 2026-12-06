@@ -249,3 +249,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy le MANDÓ a Vale los precios (según Tamy). Esperando respuesta.
 - 2026-12-05: Vale respondió a los precios: 'voy a ver y en estos días te voy a mandar mensaje, muy bueno tu trabajo'. Interesada, lo piensa. Seguimiento si no escribe: 2026-12-09.
 - 2026-12-05: Tamy guardó @ro_gnails para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
+- 2026-12-05: Tamy pasó @pimponailss; guardada para ESCRIBIRLE EL LUNES 2026-12-07 junto con @ro_gnails (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
