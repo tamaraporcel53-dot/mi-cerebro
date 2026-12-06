@@ -1,0 +1,15 @@
+{"nombre":"Valen Rivero Nails","carpeta":"Valen Rivero Nails","subtitulo":"Uñas esculpidas · Rafael Castillo","instagram":"nailsby.valenr","estilo":"claro",
+"colores":{"primario":"#D06A88","oscuro":"#9E4862","fondo":"#FFFAFB","fondo2":"#FBE6EC","texto":"#3A1F27"},"logo":"perfil.jpg",
+"descripcion":"Valen Rivero Nails: uñas esculpidas en acrílico, polygel y soft gel con diseños personalizados en Rafael Castillo.","nota_propuesta":"Con fotos de su Instagram · Precios y horarios se completan con vos",
+"hero":{"antetitulo":"Rafael Castillo · Barrio Central","titulo":"Uñas esculpidas, *a tu medida*","texto":"Acrílico, polygel y soft gel con diseños personalizados. Elegí el que te gusta y pedí tu turno en un minuto.","foto":"p13.jpg","foto_alt":"Uñas almendradas con francesa blanca","foto2":"p17.jpg","foto2_alt":"Uñas rosadas con detalles dorados","chips":["Acrílico","Polygel","Soft gel","Diseños personalizados"]},
+"servicios_titulo":"Elegí tu *servicio*","servicios_texto":"¿No sabés cuál te conviene? Escribime y lo vemos.",
+"servicios":[
+{"nombre":"Esculpidas en acrílico","texto":"Uñas construidas a medida, resistentes y con la forma y el largo que quieras.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Polygel","texto":"Extensiones livianas y naturales, con terminación prolija.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Soft gel","texto":"Tips de gel para sumar largo de forma rápida.","precio":"A consultar","precio_detalle":"Precio"},
+{"nombre":"Diseños personalizados","texto":"Francesas, animal print, apliques, dorados y lo que se te ocurra.","precio":"A consultar","precio_detalle":"Precio"}],
+"visita_titulo":"Hablemos de *tus uñas*",
+"datos_contacto":[["Zona","Rafael Castillo, Barrio Central"],["Instagram","@nailsby.valenr"]],
+"reserva_texto":"Completá estos datos: te armo el mensaje, me llega por WhatsApp y te confirmo el horario.",
+"reserva":"whatsapp","whatsapp":"5491139198247","saludo":"¡Hola Valen!","pie":"Rafael Castillo, Barrio Central · Instagram @nailsby.valenr",
+"mensaje":"¡Hola Vale! Te armé la muestra de tu página con las fotos de tu Instagram 💅 Mirala y decime qué te parece. Los precios y los horarios los completo cuando me los pases 💖"}
