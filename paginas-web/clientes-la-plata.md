@@ -248,3 +248,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: **A Vale LE ENCANTÓ la muestra y pidió info** (según Tamy). Mensaje con la lista de precios confirmada (150.000 / 190.000 con dominio .shop, 50% y 50%). Ojo: emprendimiento chico como Velvet Glow, que dijo que era caro.
 - 2026-12-05: Tamy le MANDÓ a Vale los precios (según Tamy). Esperando respuesta.
 - 2026-12-05: Vale respondió a los precios: 'voy a ver y en estos días te voy a mandar mensaje, muy bueno tu trabajo'. Interesada, lo piensa. Seguimiento si no escribe: 2026-12-09.
+- 2026-12-05: Tamy guardó @ro_gnails para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
