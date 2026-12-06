@@ -22,7 +22,8 @@ r('</style>', '''.wa{display:none}h1 em,h2 em{color:var(--primario)}.serv .info{
 .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:30px;list-style:none}.pasos li{border-top:2px solid var(--primario);padding-top:16px}.pasos i{font:italic 34px var(--display);color:var(--primario);display:block}.pasos b{font-size:19px}.pasos p{color:var(--suave)}
 @media(max-width:820px){.dis{grid-template-columns:1fr 1fr;gap:12px}.dis span{font-size:16px;padding:10px}.pasos{grid-template-columns:1fr}.servs{grid-template-columns:1fr!important}section{padding-block:44px}.hero .chips{display:none}.hero p{margin-bottom:20px}}
 </style>''')
-D = [('p13', 'Francesa almendrada', 'Francesas'), ('p17', 'Rosa con dorado', 'Con diseño'), ('p11', 'Animal print', 'Con diseño'),
+D = [('n01', 'Rosa con flor y animal print', 'Con diseño'), ('n02', 'Negro y leopardo', 'Con diseño'), ('n03', 'Ojo de gato violeta', 'Con diseño'),
+     ('p13', 'Francesa almendrada', 'Francesas'), ('p17', 'Rosa con dorado', 'Con diseño'), ('p11', 'Animal print', 'Con diseño'),
      ('p18', 'Francesa con brillo', 'Francesas'), ('p14', 'Nude con dorado', 'Con diseño'), ('p07', 'Estrellas y cebra', 'Con diseño'),
      ('p08', 'Francesa cuadrada', 'Francesas'), ('p15', 'Flores y cebra', 'Con diseño'), ('p16', 'Rojo glitter', 'Con diseño'),
      ('p09', 'Francesa con glitter', 'Francesas'), ('p12', 'Nude con flor', 'Con diseño')]
