@@ -251,3 +251,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy guardó @ro_gnails para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
 - 2026-12-05: Tamy pasó @pimponailss; guardada para ESCRIBIRLE EL LUNES 2026-12-07 junto con @ro_gnails (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
 - 2026-12-05: Tamy pasó @nailsconmeli_; guardada para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; uñas, zona sin confirmar). No está en DESCARTADO.
+- 2026-12-05: Tamy pasó @lindissima.estetic; guardada para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; estética, zona sin confirmar). No está en DESCARTADO.
