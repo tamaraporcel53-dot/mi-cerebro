@@ -290,3 +290,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · SEGUNDO MENSAJE armado para @osirislaplata_, @boomer.estudio y @keys.brows (escritas el 2026-12-01, sin respuesta de una persona) · SIN ENVIAR.
 - 2026-12-07 · SEGUNDO MENSAJE: MANDÓ a @boomer.estudio y @keys.brows (Tamy: 'ya le mande, a osiri no le mande'). @osirislaplata_ segundo mensaje SIN ENVIAR.
 - 2026-12-07 · @reginalaplata (perfil NO visto: Instagram pidió iniciar sesión; rubro, actividad y web sin confirmar) · SIN ENVIAR · mensaje general armado.
+- 2026-12-07 · @reginalaplata · MANDÓ (Tamy: 'listo', mensaje general). Seguimiento 2026-12-10.
