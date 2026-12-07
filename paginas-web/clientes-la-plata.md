@@ -280,3 +280,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @byaura.studio_ · MANDÓ (ídem). Seguimiento 2026-12-10.
 - 2026-12-07 · Nintai uñas (Messenger Facebook) · MANDÓ (ídem). Seguimiento 2026-12-10.
 - 2026-12-07 · @studio_vitoriiasilva (Lash Vitória, Itaquera, zona leste SÃO PAULO, BRASIL, 17 mil seguidores; cílios, sobrancelha, cursos; destacada 'Dezembro' = activa; bio sin web, solo wa.me/5511994068262) · SIN ENVIAR · mensaje en portugués. Precio Brasil SIN DEFINIR.
+- 2026-12-07 · @mfc_makeup.ok (Flor Celli, Makeup & Skincare, PALERMO CABA, 7.620 seguidores; maquillaje, skincare, clases de automaquillaje, cejas/pestañas, masajes; publicó el 2026-12-01; turnos por wa.me/5491140530793, sin web) · SIN ENVIAR · mensaje armado.
