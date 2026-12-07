@@ -258,3 +258,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07: Tamy MANDÓ (confirmado: 'ya le mande a las 4') a @ro_gnails, @pimponailss, @nailsconmeli_, @lindissima.estetic. Seguimiento si no contestan: 2026-12-10.
 - 2026-12-07: Tamy encontró @auroraprettynails_ (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
 - 2026-12-07: Tamy encontró @emillyy.naildesigner (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-07: Tamy MANDÓ a @auroraprettynails_ y @emillyy.naildesigner (respuesta 'listo ya mande' a la pregunta por las 2). Total hoy: 6 (+ Vale cuotas). Seguimiento: 2026-12-10.
