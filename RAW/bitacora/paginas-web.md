@@ -61,3 +61,4 @@
 - 2026-12-05 · Tinturas: una fila por tono en la página (las clientas eligen el tono), pero en el PDF se juntan en una línea por línea de color: 102 filas → 2.
 - 2026-12-05 · Libro versículos 2027 (pedido particular): BibleGateway RVR1960 se puede bajar con urllib + User-Agent y parsear div.passage-text (sacar sup.versenum, chapternum, crossreference, footnote, h3). Los Salmos traen el título como texto pegado al v.1: hay que sacarlo.
 - 2026-12-06 · Beauty Store: cobrados $25.000 (catálogo PDF), según Tamy. Pendiente 2.ª cuota $95.000.
+2026-12-07 · Reel '3 cuotas' (pedido de Tamy, SIN precios): 7 placas HTML 1080x1920 renderizadas con Edge + voz AR-Cande con timestamps (459 caracteres ElevenLabs, stability 0.62, style 0, speed 0.95, pausas 0.6 s) + música de tamy-belleza a 0,16, -14 LUFS, 24,6 s. Hecho con ffmpeg (zoompan), sin Remotion, 0 créditos Kie. Fotos reusadas de tamy-belleza (IA). En Descargas/posteos-tamy/LUNES 7-12 - SUBIR HOY. Sin publicar.
