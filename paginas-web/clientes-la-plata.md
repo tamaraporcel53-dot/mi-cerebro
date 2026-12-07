@@ -287,3 +287,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @camilamatiastudio (Camila Matías, lashista, VIÑA DEL MAR, CHILE, 1.020 seguidores, 15 publicaciones; pestañas, lifting, cejas; último posteo propio visto 2026-10-14, nada de nov/dic visible; sin web, solo wa.link) · SIN ENVIAR · mensaje armado (tú). Poca actividad + precio Chile SIN DEFINIR.
 - 2026-12-07 · @andreinaestrada_nails (salón de uñas con equipo, BARRANQUILLA, COLOMBIA, 17 mil seguidores; acrílico, polygel, rubber, soft gel, quiropedia; publicó el 2026-12-07; sin web visible en la bio) · SIN ENVIAR · mensaje armado (tú). Precio Colombia SIN DEFINIR.
 - 2026-12-07 · @andreinaestrada_nails · MANDÓ (Tamy: 'listo'). Seguimiento 2026-12-10.
+- 2026-12-07 · SEGUNDO MENSAJE armado para @osirislaplata_, @boomer.estudio y @keys.brows (escritas el 2026-12-01, sin respuesta de una persona) · SIN ENVIAR.
