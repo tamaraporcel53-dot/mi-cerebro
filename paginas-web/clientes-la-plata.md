@@ -279,3 +279,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @paulajara.bs · MANDÓ (Tamy confirmó "listo" + "sí" a las 3). Seguimiento 2026-12-10.
 - 2026-12-07 · @byaura.studio_ · MANDÓ (ídem). Seguimiento 2026-12-10.
 - 2026-12-07 · Nintai uñas (Messenger Facebook) · MANDÓ (ídem). Seguimiento 2026-12-10.
+- 2026-12-07 · @studio_vitoriiasilva (Lash Vitória, Itaquera, zona leste SÃO PAULO, BRASIL, 17 mil seguidores; cílios, sobrancelha, cursos; destacada 'Dezembro' = activa; bio sin web, solo wa.me/5511994068262) · SIN ENVIAR · mensaje en portugués. Precio Brasil SIN DEFINIR.
