@@ -293,3 +293,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @reginalaplata · MANDÓ (Tamy: 'listo', mensaje general). Seguimiento 2026-12-10.
 - 2026-12-07 · @23.ink (Mica, tatuadora fineline, Villa Ballester y Canning, 10 mil seguidores, activa 2026-11-19) · DESCARTADO: YA TIENE WEB propia funcionando (23ink.ar, con reserva de turno). No se le escribió.
 - 2026-12-07 · @vere.nails24 (Vere Nails, spa de uñas con equipo, PEREIRA-DOSQUEBRADAS, COLOMBIA, 3.278 seguidores; uñas, cejas, pestañas; publicó el 2026-12-03; sin web, solo wa.me/573224519638) · SIN ENVIAR · mensaje armado (ustedes). Precio Colombia SIN DEFINIR.
+- 2026-12-07 · @cande_cosmetologa (Cande, cosmetóloga/cosmiatra, 364 seguidores, zona sin confirmar, sin link en bio; último posteo propio 2026-09-14; colab 2026-11-19 con @almavitadermoestetica, parece que trabaja ahí, sin confirmar) · NO CONVIENE (poca actividad y cuenta chica). Mensaje opcional armado, SIN ENVIAR.
