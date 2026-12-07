@@ -28,3 +28,4 @@ Forma de pago: 50% al empezar, 50% al entregar.
 - Mismo precio para Brasil, Uruguay, Colombia, Chile y EE.UU.
 - Cobro desde afuera: SIN DEFINIR. Tamy tiene tarjeta argentina (sirve para pagar, no para recibir). Recomendado por Claude 2026-12-07: PAYONEER (pedido de pago con tarjeta + retiro a cuenta en USD de banco argentino; comisiones sin confirmar). PayPal como alternativa (retirar a Argentina es caro y complicado). Se abre cuando una clienta de afuera diga que sí; la abre Tamy.
 - Cuotas: solo en privado, igual que en Argentina (ver memoria cuotas-no-publicar).
+- 2026-12-07 Global66 (preguntado por Tamy): su link de pago cobra solo desde 5 países (Chile, México, Perú, Colombia, Argentina, según su web); NO Brasil, Uruguay ni EE.UU. Sirve como 2.ª opción para Colombia/Chile; Payoneer sigue como principal. Comisiones sin confirmar.
