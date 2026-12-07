@@ -14,4 +14,4 @@ Todo a las **20:00 h**. Imágenes en `Descargas/posteos-tamy`. Textos en `textos
 | Vie 2026-12-04 | Cómo trabajo | post-6.png | post-6.png como historia |
 
 Historias con encuesta o preguntas: no se pueden programar. Se suben en el momento desde el celular.
-| Dom 2026-12-07 | Tu página en 3 cuotas (armado, falta subir) | post-7.png | historia-8.png (muestra gratis, escribime MUESTRA). En Descargas/posteos-tamy/DOMINGO 7-12 - SUBIR HOY |
+| Lun 2026-12-07 | Tu página en 3 cuotas (armado, falta subir) | post-7.png | historia-8.png (muestra gratis, escribime MUESTRA). En Descargas/posteos-tamy/LUNES 7-12 - SUBIR HOY |
