@@ -273,3 +273,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @byaura.studio_ (By Aura Studio, LA PLATA, alisado / keratina / nutrición, 589 seguidores, publicó el 2026-12-06, turnos por mensaje, sin web) · SIN ENVIAR · mensaje armado.
 - 2026-12-07 · @cng.nails (Chloe Glover, ESCOCIA, Reino Unido, habla inglés, co-dueña de @oela.studio, ya tiene agenda oela-studio.book.app) · NO CONVIENE (otro idioma y otro país, ya tiene reservas online). No se le escribió.
 - 2026-12-07 · Nintai uñas (FACEBOOK, reel facebook.com/reel/1672737974531888, 'No dejes tus manos para lo último'; zona e Instagram sin confirmar, sin login no se ve la página) · SIN ENVIAR · mensaje armado para Messenger.
+- 2026-12-07 · Nintai uñas: DESCARTADO por Tamy ('ya fue, no le voy a mandar'). No escribirle.
