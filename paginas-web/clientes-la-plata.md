@@ -254,3 +254,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-05: Tamy pasó @lindissima.estetic; guardada para ESCRIBIRLE EL LUNES 2026-12-07 (perfil no visto; estética, zona sin confirmar). No está en DESCARTADO.
 - 2026-12-07: mensajes armados para @ro_gnails, @pimponailss, @nailsconmeli_ (uñas) y @lindissima.estetic (estética). SIN ENVIAR.
 - 2026-12-07: mensaje armado para Vale ofreciendo 3 cuotas (según decisión de Tamy). SIN ENVIAR.
+- 2026-12-07: Tamy le MANDÓ a Vale el mensaje de las 3 cuotas (según Tamy; sin recargo y frecuencia de pago todavía sin confirmar por Tamy). Esperando respuesta.
