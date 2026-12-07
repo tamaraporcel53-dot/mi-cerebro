@@ -17,3 +17,14 @@ Forma de pago: 50% al empezar, 50% al entregar.
 - **Renovación: queda en $15.000 (decisión de Tamy, 2026-12-01)**, sabiendo que a ese día el .shop renueva a USD 31,05 por año. No volver a preguntar. Primera renovación: Beauty Store, 2027-11-30.
 - **Cómo lo explica Tamy (2026-12-01):** la lista dice $15.000 y en la reunión o ante dudas aclara que la renovación depende del dólar; si hay que pagar más, avisa con anticipación. A Juli y Ro (Beauty Store) ya se lo dijo así.
 - 2026-12-07 · Decisión de Tamy: las páginas también se pueden pagar en 3 cuotas (con y sin dominio). Sin confirmar: si hay recargo y cada cuánto se paga cada cuota (se supuso sin recargo: 3 × $50.000 y 3 × $63.334).
+
+## Precio para clientas de OTROS PAÍSES — decidido por Tamy el 2026-12-07
+
+| Plan | Precio | Incluye |
+|---|---|---|
+| Simple | USD 120 pago único | Igual que el Simple de Argentina |
+| Con dominio | USD 150 pago único | Igual que Con dominio (.shop 1.er año) |
+
+- Mismo precio para Brasil, Uruguay, Colombia, Chile y EE.UU.
+- Cobro desde afuera: SIN DEFINIR. Tamy tiene tarjeta argentina (sirve para pagar, no para recibir). Opción propuesta para arrancar: PayPal (sin confirmar que Tamy la abra).
+- Cuotas: solo en privado, igual que en Argentina (ver memoria cuotas-no-publicar).
