@@ -288,3 +288,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @andreinaestrada_nails (salón de uñas con equipo, BARRANQUILLA, COLOMBIA, 17 mil seguidores; acrílico, polygel, rubber, soft gel, quiropedia; publicó el 2026-12-07; sin web visible en la bio) · SIN ENVIAR · mensaje armado (tú). Precio Colombia SIN DEFINIR.
 - 2026-12-07 · @andreinaestrada_nails · MANDÓ (Tamy: 'listo'). Seguimiento 2026-12-10.
 - 2026-12-07 · SEGUNDO MENSAJE armado para @osirislaplata_, @boomer.estudio y @keys.brows (escritas el 2026-12-01, sin respuesta de una persona) · SIN ENVIAR.
+- 2026-12-07 · SEGUNDO MENSAJE: MANDÓ a @boomer.estudio y @keys.brows (Tamy: 'ya le mande, a osiri no le mande'). @osirislaplata_ segundo mensaje SIN ENVIAR.
