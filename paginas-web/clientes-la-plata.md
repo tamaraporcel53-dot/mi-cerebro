@@ -268,3 +268,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07: Tamy le MANDÓ a Meli la muestra por WhatsApp (confirmado por Tamy). Esperando respuesta. Seguimiento si no contesta: 2026-12-09.
 - 2026-12-07: Tamy le MANDÓ a @elizanemartins_ el mensaje en portugués + capturas por Instagram (confirmado por Tamy). Seguimiento si no contesta: 2026-12-10.
 - 2026-12-07: Tamy le MANDÓ a @maranatha_beauty el mensaje + capturas por Instagram, pidiéndole su WhatsApp para pasarle la página completa (confirmado por Tamy). Seguimiento si no contesta: 2026-12-10.
+- 2026-12-07: Tamy MANDÓ a @ma.paulabarrios (español) y @saserafimbeauty (portugués) (confirmado: 'listo'). Seguimiento si no contestan: 2026-12-10.
