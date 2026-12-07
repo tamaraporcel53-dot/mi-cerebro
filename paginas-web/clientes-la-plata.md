@@ -310,3 +310,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @nails.yassmiin_ (Yasmin Coutinho, nail designer, TRÊS RIOS RJ centro, BRASIL, 1.620 seguidores, '+800 clientes'; gel na tips; publicó el 2026-11-30; sin web, solo teléfono 24998626942 en bio) · SIN ENVIAR · mensaje en portugués. Precio Brasil SIN DEFINIR.
 - 2026-12-07 · @nails.yassmiin_ · MANDÓ (Tamy: 'listo ya le mande', PT). Seguimiento 2026-12-10. Total nuevas del día: 27.
 - 2026-12-07 · @blondnailsarg (perfil NO visto: Instagram pidió iniciar sesión 2 veces; uñas, 'arg' = Argentina, zona/actividad/web sin confirmar) · SIN ENVIAR · mensaje general de uñas.
+- 2026-12-07 · SEGUNDO MENSAJE armado para 28 cuentas sin respuesta (1, 4 y 5 de dic): archivo Descargas/'SEGUNDO MENSAJE 7-12 - para mandar.txt' (25 con mensaje general + Belén, Estudio.RD y Perfumería Paris con mensaje propio). SIN ENVIAR.
