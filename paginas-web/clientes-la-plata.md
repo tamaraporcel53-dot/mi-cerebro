@@ -270,3 +270,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07: Tamy le MANDÓ a @maranatha_beauty el mensaje + capturas por Instagram, pidiéndole su WhatsApp para pasarle la página completa (confirmado por Tamy). Seguimiento si no contesta: 2026-12-10.
 - 2026-12-07: Tamy MANDÓ a @ma.paulabarrios (español) y @saserafimbeauty (portugués) (confirmado: 'listo'). Seguimiento si no contestan: 2026-12-10.
 - 2026-12-07 · @paulajara.bs (Paula Jara Beauty Salon, Don Torcuato, Buenos Aires, 8.131 seguidores; cejas, uñas, pestañas; publicó el 2026-12-06; bio sin web, solo wa.me/91155763302) · SIN ENVIAR · mensaje armado.
+- 2026-12-07 · @byaura.studio_ (By Aura Studio, LA PLATA, alisado / keratina / nutrición, 589 seguidores, publicó el 2026-12-06, turnos por mensaje, sin web) · SIN ENVIAR · mensaje armado.
+- 2026-12-07 · @cng.nails (Chloe Glover, ESCOCIA, Reino Unido, habla inglés, co-dueña de @oela.studio, ya tiene agenda oela-studio.book.app) · NO CONVIENE (otro idioma y otro país, ya tiene reservas online). No se le escribió.
