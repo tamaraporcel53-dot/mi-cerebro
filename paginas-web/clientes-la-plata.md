@@ -291,3 +291,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · SEGUNDO MENSAJE: MANDÓ a @boomer.estudio y @keys.brows (Tamy: 'ya le mande, a osiri no le mande'). @osirislaplata_ segundo mensaje SIN ENVIAR.
 - 2026-12-07 · @reginalaplata (perfil NO visto: Instagram pidió iniciar sesión; rubro, actividad y web sin confirmar) · SIN ENVIAR · mensaje general armado.
 - 2026-12-07 · @reginalaplata · MANDÓ (Tamy: 'listo', mensaje general). Seguimiento 2026-12-10.
+- 2026-12-07 · @23.ink (Mica, tatuadora fineline, Villa Ballester y Canning, 10 mil seguidores, activa 2026-11-19) · DESCARTADO: YA TIENE WEB propia funcionando (23ink.ar, con reserva de turno). No se le escribió.
