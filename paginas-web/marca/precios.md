@@ -26,5 +26,5 @@ Forma de pago: 50% al empezar, 50% al entregar.
 | Con dominio | USD 150 pago único | Igual que Con dominio (.shop 1.er año) |
 
 - Mismo precio para Brasil, Uruguay, Colombia, Chile y EE.UU.
-- Cobro desde afuera: SIN DEFINIR. Tamy tiene tarjeta argentina (sirve para pagar, no para recibir). Opción propuesta para arrancar: PayPal (sin confirmar que Tamy la abra).
+- Cobro desde afuera: SIN DEFINIR. Tamy tiene tarjeta argentina (sirve para pagar, no para recibir). Recomendado por Claude 2026-12-07: PAYONEER (pedido de pago con tarjeta + retiro a cuenta en USD de banco argentino; comisiones sin confirmar). PayPal como alternativa (retirar a Argentina es caro y complicado). Se abre cuando una clienta de afuera diga que sí; la abre Tamy.
 - Cuotas: solo en privado, igual que en Argentina (ver memoria cuotas-no-publicar).
