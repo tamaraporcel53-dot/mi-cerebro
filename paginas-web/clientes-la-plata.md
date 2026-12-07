@@ -297,3 +297,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @vere.nails24 · MANDÓ (Tamy: 'las dos'). Seguimiento 2026-12-10.
 - 2026-12-07 · @cande_cosmetologa · MANDÓ (ídem, mensaje opcional). Seguimiento 2026-12-10.
 - 2026-12-07 · @dramarinafollmann (Dra. Marina Follmann, medicina estética, Catamarca 337 RESISTENCIA CHACO, 9.950 seguidores; rellenos, depilación definitiva, protocolo capilar; destacada 'PROMOS DIC' = activa; sin web en bio, solo wa.link, turnos 3756612786) · SIN ENVIAR · mensaje armado.
+- 2026-12-07 · @dramarinafollmann · MANDÓ (Tamy: 'listo'). Seguimiento 2026-12-10.
