@@ -274,3 +274,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · @cng.nails (Chloe Glover, ESCOCIA, Reino Unido, habla inglés, co-dueña de @oela.studio, ya tiene agenda oela-studio.book.app) · NO CONVIENE (otro idioma y otro país, ya tiene reservas online). No se le escribió.
 - 2026-12-07 · Nintai uñas (FACEBOOK, reel facebook.com/reel/1672737974531888, 'No dejes tus manos para lo último'; zona e Instagram sin confirmar, sin login no se ve la página) · SIN ENVIAR · mensaje armado para Messenger.
 - 2026-12-07 · Nintai uñas: DESCARTADO por Tamy ('ya fue, no le voy a mandar'). No escribirle.
+- 2026-12-07 · Nintai uñas: Tamy cambió de idea, SÍ le escribe por Messenger. > Antes (2026-12-07): descartado. · SIN ENVIAR · mensaje armado (reel 'No dejes tus manos para lo último' + muestra gratis).
