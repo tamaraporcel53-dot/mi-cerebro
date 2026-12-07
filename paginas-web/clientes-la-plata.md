@@ -276,3 +276,6 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · Nintai uñas: DESCARTADO por Tamy ('ya fue, no le voy a mandar'). No escribirle.
 - 2026-12-07 · Nintai uñas: Tamy cambió de idea, SÍ le escribe por Messenger. > Antes (2026-12-07): descartado. · SIN ENVIAR · mensaje armado (reel 'No dejes tus manos para lo último' + muestra gratis).
 - 2026-12-07 · @josselynortega.nails (Jossie Nails, CHICAGO EE.UU., 198 mil seguidores, agenda CERRADA, vende clases online y asesorías, ya tiene linktr.ee con tienda y Amazon) · NO CONVIENE (no toma turnos, es influencer grande). No se le escribió.
+- 2026-12-07 · @paulajara.bs · MANDÓ (Tamy confirmó "listo" + "sí" a las 3). Seguimiento 2026-12-10.
+- 2026-12-07 · @byaura.studio_ · MANDÓ (ídem). Seguimiento 2026-12-10.
+- 2026-12-07 · Nintai uñas (Messenger Facebook) · MANDÓ (ídem). Seguimiento 2026-12-10.
