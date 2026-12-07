@@ -257,3 +257,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07: Tamy le MANDÓ a Vale el mensaje de las 3 cuotas (según Tamy; sin recargo y frecuencia de pago todavía sin confirmar por Tamy). Esperando respuesta.
 - 2026-12-07: Tamy MANDÓ (confirmado: 'ya le mande a las 4') a @ro_gnails, @pimponailss, @nailsconmeli_, @lindissima.estetic. Seguimiento si no contestan: 2026-12-10.
 - 2026-12-07: Tamy encontró @auroraprettynails_ (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
+- 2026-12-07: Tamy encontró @emillyy.naildesigner (perfil no visto; uñas, zona sin confirmar). Mensaje armado, SIN ENVIAR.
