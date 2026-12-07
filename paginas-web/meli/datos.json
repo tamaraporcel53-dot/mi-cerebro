@@ -1,0 +1,18 @@
+{"nombre": "Nails con Meli", "carpeta": "Nails con Meli", "subtitulo": "Uñas · Cursos online · UGC", "instagram": "nailsconmeli_", "estilo": "claro",
+ "colores": {"primario": "#D6478A", "oscuro": "#8C2357", "fondo": "#FFF9FC", "fondo2": "#FCE3EF", "texto": "#3A1A2B"},
+ "logo": "perfil.jpg",
+ "descripcion": "Nails con Meli: uñas con diseño en Entre Ríos y cursos online con técnicas reales en menos tiempo. Más de 2000 alumnas.",
+ "nota_propuesta": "Propuesta con las fotos y los datos de tu Instagram",
+ "hero": {"antetitulo": "Entre Ríos · Argentina", "titulo": "Técnicas reales *en menos tiempo*", "texto": "Uñas con diseño, cursos online con más de 2000 alumnas y contenido para marcas. Todo en un solo lugar.", "foto": "v08.jpg", "foto_alt": "Uña con rayas bordó y estrellas doradas", "foto2": "v07.jpg", "foto2_alt": "Meli mostrando un esmalte", "chips": ["Uñas", "Cursos online", "+2000 alumnas", "UGC"]},
+ "servicios_titulo": "¿Qué estás *buscando?*",
+ "servicios_texto": "Elegí lo que necesitás y escribime: te respondo por WhatsApp.",
+ "servicios": [
+  {"nombre": "Turno de uñas", "texto": "Uñas con diseño hechas con técnicas reales y en menos tiempo. Elegí el diseño que te gusta y pedí tu turno.", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Cursos online", "texto": "Aprendé desde tu casa con las mismas técnicas que uso todos los días. Ya somos más de 2000 alumnas en todo el mundo.", "precio": "Consultá", "precio_detalle": "Cursos"},
+  {"nombre": "Trabajemos juntas", "texto": "Creo contenido y UGC para marcas del rubro. Si tenés una marca, hablemos de una colaboración.", "precio": "Escribime", "precio_detalle": "Marcas"}],
+ "visita_titulo": "Hablemos de *tus uñas*",
+ "datos_contacto": [["Zona", "Entre Ríos, Argentina"], ["Instagram", "@nailsconmeli_"]],
+ "reserva_texto": "Completá estos datos: te armo el mensaje, me llega por WhatsApp y te confirmo el turno.",
+ "reserva": "whatsapp", "whatsapp": "5493458451170", "saludo": "¡Hola Meli!",
+ "pie": "Entre Ríos, Argentina · Instagram @nailsconmeli_",
+ "mensaje": ""}
