@@ -533,6 +533,8 @@ footer p{font-size:14px}
   // PUNTOS: link CSV de la hoja de puntos (columnas: codigo, puntos). Sin nombres ni teléfonos: la hoja publicada se puede leer.
   // Vacío = se muestra la tarjeta de ejemplo, sin consulta.
   var PUNTOS="https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=1732329118&single=true&output=csv";
+  // HORARIOS: link CSV de la pestaña "Horarios" de la misma planilla. Vacío = queda el horario escrito abajo (HORARIO).
+  var HORARIOS="https://docs.google.com/spreadsheets/d/e/2PACX-1vRGg8bmN39pGvyrJHCLkhjqzQ4-h-vqvfJqHucUmrj2Jc4YmuyU2JkA3BnEEW1oj-hDZMouIFaUG45o/pub?gid=1761670890&single=true&output=csv";
   // Mayorista: desde cuántas unidades en total y cuánto % menos.
   var MAYOR_MIN=60, MAYOR_DESC=20;
   var HORARIO={0:null,1:[[9,14],[16,20]],2:[[9,14],[16,20]],3:[[9,14],[16,20]],4:[[9,14],[16,20]],5:[[9,14],[16,20]],6:[[9,14],[16,20]]};
@@ -557,17 +559,48 @@ footer p{font-size:14px}
   burger.addEventListener("click",function(){var ab=menu.classList.toggle("open");burger.classList.toggle("open",ab);burger.setAttribute("aria-expanded",ab)});
   $$("#menu a").forEach(function(a){a.addEventListener("click",cerrarMenu)});
 
-  /* Abierto ahora (hora de Argentina, con horario cortado) */
-  try{
-    var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Argentina/Buenos_Aires",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
-    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
-    var dia=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday"));
-    var m=(parseInt(g("hour"),10)%24)*60+parseInt(g("minute"),10), h=HORARIO[dia], txt=null, ab=false;
-    if(h){for(var i=0;i<h.length;i++){if(m>=h[i][0]*60&&m<h[i][1]*60){ab=true;txt="Abierto ahora · hasta las "+h[i][1]+":00"}else if(!txt&&m<h[i][0]*60){txt="Cerrado · abrimos a las "+h[i][0]+":00"}}}
-    if(!txt){var d=(dia+1)%7;while(!HORARIO[d])d=(d+1)%7;txt="Cerrado · abrimos el "+DIAS[d]+" a las "+HORARIO[d][0][0]+":00";if(d===(dia+1)%7)txt="Cerrado · mañana abrimos a las "+HORARIO[d][0][0]+":00"}
-    $("#estado-txt").textContent=txt;$("#estado").classList.toggle("abierto",ab);
-    $$("#horarios li").forEach(function(li){if(li.getAttribute("data-dias").split(",").indexOf(String(dia))>-1)li.classList.add("hoy")});
-  }catch(e){}
+  /* HORARIOS: se pueden cambiar desde la pestaña "Horarios" de la planilla (columnas: dia, abre, cierra, abre-tarde, cierra-tarde).
+     Si la pestaña no carga, queda el horario de abajo (HORARIO). Horas en minutos desde las 0 h. */
+  var hm=function(h){return h*60};
+  var HOR={};for(var k in HORARIO){HOR[k]=HORARIO[k]?HORARIO[k].map(function(r){return [hm(r[0]),hm(r[1])]}):null}
+  function horaTxt(m){var h=Math.floor(m/60),mi=m%60;return h+(mi?":"+(mi<10?"0":"")+mi:"")}
+  function horaTxtLarga(m){var h=Math.floor(m/60),mi=m%60;return h+":"+(mi<10?"0":"")+mi}
+  function pintarHorario(){
+    /* Lista de horarios: agrupa días seguidos con el mismo horario (lunes primero, domingo al final) */
+    var orden=[1,2,3,4,5,6,0],NOM=["Domingo","Lunes","Martes","Miércoles","Jueves","Viernes","Sábado"],grupos=[];
+    orden.forEach(function(d){var t=HOR[d]?HOR[d].map(function(r){return horaTxt(r[0])+" a "+horaTxt(r[1])}).join(" · ")+" h":"Cerrado";var u=grupos[grupos.length-1];if(u&&u.t===t)u.d.push(d);else grupos.push({t:t,d:[d]})});
+    var ul=$("#horarios");
+    if(ul){ul.innerHTML="";grupos.forEach(function(gr){var n=gr.d.length===1?NOM[gr.d[0]]:gr.d.length===2?NOM[gr.d[0]]+" y "+NOM[gr.d[1]].toLowerCase():NOM[gr.d[0]]+" a "+NOM[gr.d[gr.d.length-1]].toLowerCase();var li=document.createElement("li");li.setAttribute("data-dias",gr.d.join(","));var sp=document.createElement("span");sp.textContent=n;var b=document.createElement("b");b.textContent=gr.t;li.appendChild(sp);li.appendChild(b);ul.appendChild(li)})}
+    /* Abierto ahora (hora de Argentina, con horario cortado) */
+    try{
+      var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Argentina/Buenos_Aires",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());
+      var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+      var dia=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday"));
+      var m=(parseInt(g("hour"),10)%24)*60+parseInt(g("minute"),10), h=HOR[dia], txt=null, ab=false;
+      if(h){for(var i=0;i<h.length;i++){if(m>=h[i][0]&&m<h[i][1]){ab=true;txt="Abierto ahora · hasta las "+horaTxtLarga(h[i][1])}else if(!txt&&m<h[i][0]){txt="Cerrado · abrimos a las "+horaTxtLarga(h[i][0])}}}
+      if(!txt){var d=(dia+1)%7,vueltas=0;while(!HOR[d]&&vueltas<7){d=(d+1)%7;vueltas++}
+        if(HOR[d]){txt="Cerrado · abrimos el "+DIAS[d]+" a las "+horaTxtLarga(HOR[d][0][0]);if(d===(dia+1)%7)txt="Cerrado · mañana abrimos a las "+horaTxtLarga(HOR[d][0][0])}else txt="Cerrado"}
+      $("#estado-txt").textContent=txt;$("#estado").classList.toggle("abierto",ab);
+      $$("#horarios li").forEach(function(li){li.classList.toggle("hoy",li.getAttribute("data-dias").split(",").indexOf(String(dia))>-1)});
+    }catch(e){}
+  }
+  pintarHorario();
+  /* Lee "9", "9:30", "9.30" o "09:30 h" -> minutos. Vacío o "cerrado" -> null */
+  function leerHora(v){v=String(v||"").toLowerCase().trim();var x=v.match(/^(\d{1,2})(?:[:.,](\d{2}))?/);if(!x)return null;var h=+x[1],mi=x[2]?+x[2]:0;if(h>24||mi>59)return null;return h*60+mi}
+  function cargarHorarios(){
+    if(!HORARIOS||!window.fetch)return;
+    fetch(HORARIOS+(HORARIOS.indexOf("?")>-1?"&":"?")+"t="+Date.now()).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()}).then(function(t){
+      var f=csv(t);if(f.length<2)return;
+      var enc=f[0].map(slug),ix=function(n){return enc.indexOf(n)};
+      var cD=ix("dia"),cA=ix("abre"),cC=ix("cierra"),cA2=ix("abre-tarde"),cC2=ix("cierra-tarde");if(cD<0||cA<0||cC<0)return;
+      var DN={"domingo":0,"lunes":1,"martes":2,"miercoles":3,"jueves":4,"viernes":5,"sabado":6},nuevo={},vistos=0;
+      f.slice(1).forEach(function(fi){var d=DN[slug(fi[cD])];if(d==null)return;vistos++;var r=[],a=leerHora(fi[cA]),c=leerHora(fi[cC]);if(a!=null&&c!=null&&c>a)r.push([a,c]);
+        if(cA2>-1&&cC2>-1){var a2=leerHora(fi[cA2]),c2=leerHora(fi[cC2]);if(a2!=null&&c2!=null&&c2>a2)r.push([a2,c2])}
+        nuevo[d]=r.length?r:null});
+      if(vistos<7)return; /* si falta algún día, no se toca nada: queda el horario de siempre */
+      HOR=nuevo;pintarHorario();
+    }).catch(function(){});
+  }
 
   /* Portadas por MARCA (columna marca) y adentro, botones por TIPO (columna categoria). Si la categoria dice "Accesorios, Cepillos" va a la portada Accesorios (sin separar por marca), botón Cepillos. Salen solos de la planilla.
      Foto de la portada = la del primer producto. Para fijar otra: PORTADAS={"fidelite":"img/archivo.jpg"} */
@@ -863,6 +896,7 @@ footer p{font-size:14px}
     $("#resultado").hidden=false;
   });
   $("#r-add").addEventListener("click",function(){if(!actual)return;recomendados(actual).forEach(agregar);$$("#r-lista button").forEach(function(x){x.textContent="✓ Agregado"});this.textContent="✓ Agregados"});
+  cargarHorarios();
   cargarPlanilla();
 })();
 </script>
