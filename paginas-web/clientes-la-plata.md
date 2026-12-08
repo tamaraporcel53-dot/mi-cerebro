@@ -317,3 +317,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-08 · CONTESTÓ una 'peluquería y estética' (según Tamy; ¿@pelubella? sin confirmar): lo va a ver más adelante. Interés a futuro. Respuesta amable armada. Volver a escribir ~2027-01 (sin confirmar fecha).
 - 2026-12-08 · Meli (@nailsconmeli_) no contestó la muestra por WhatsApp (mandada 2026-12-07). Mensaje de seguimiento armado para WhatsApp, SIN ENVIAR.
 - 2026-12-08 · Tamy MANDÓ ('listo ya mande los msj'): respuesta a @dermoestetica.citybell (cerrada, ya tiene web), respuesta a la peluquería y estética (a futuro) y seguimiento a Meli por WhatsApp (próximo: 2026-12-14 si no contesta).
+- 2026-12-08 · Meli CONTESTÓ (según Tamy): 'mañana lo pruebo'. Esperar; si no vuelve a escribir, preguntarle el 2026-12-10 qué le pareció.
