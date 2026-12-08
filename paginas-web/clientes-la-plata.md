@@ -323,3 +323,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-08 · @nb_beautystudiomoreno y @petro_belleza · MANDÓ (Tamy: 'ya les mande a las que vas mandando los msj'). Seguimiento 2026-12-11.
 - 2026-12-08 · @brunellstudiodebelleza (Brunell, peluquería y barbería, dirección 'Cra 6ta entre cll 30 y 31' = formato COLOMBIA, ciudad sin confirmar; 1.708 seguidores; keratina, balayage, rubios, peinados, cortes niños; publicó el 2026-12-07; bio con TikTok + 2 links más NO vistos, 'Servicios, Precios, Reservas' (puede tener agenda/web, sin confirmar)) · SIN ENVIAR · mensaje armado (ustedes). Precio Colombia USD 120/150.
 - 2026-12-08 · @petro_belleza CONTESTÓ (según Tamy): ya tienen un equipo trabajando (en la web). NO. Cerrado, no hacer seguimiento.
+- 2026-12-08 · Tamy MANDÓ ('listo ya le pase', regla de Tamy: vale para todo lo pasado): respuesta de cierre a @petro_belleza y mensaje a @brunellstudiodebelleza. Seguimiento Brunell 2026-12-11.
