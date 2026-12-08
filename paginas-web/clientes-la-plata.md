@@ -327,3 +327,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-08 · @bernardabeauty_ (Bernarda Beauty, cosmetóloga, LA PLATA, 4.372 seguidores; laminado, perfilado, lifting de pestañas, venta de productos, gift cards, 'Combo Miradas'; publicó el 2026-12-07; sin link en la bio) · SIN ENVIAR · mensaje armado.
 - 2026-12-08 · @a.beautystudio.ar (Agustina, lashes & beauty, LA PLATA zona 15 y 46, 1.188 seguidores; wispy, lash lifting, cejas; publicó el 2026-12-06; cumplió 1 año el 2026-11-01; turnos por tuturno.io, sin web propia) · SIN ENVIAR · mensaje armado.
 - 2026-12-08 · @bernardabeauty_ y @a.beautystudio.ar · MANDÓ (Tamy confirmó). Seguimiento: 2026-12-11 si no contestan.
+- 2026-12-08 · @skinbyorne (Skin By Orne, Orne Cavagliato, estudio facial, VILLA ELISA, ~692-759 seguidores; limpieza profunda, hidratación, Hydra Lips; publicó el 2026-11-20; turnos por WhatsApp, sin link ni web) · SIN ENVIAR · mensaje armado.
