@@ -1,0 +1,119 @@
+{
+ "nombre": "Dulce Flor",
+ "carpeta": "Dulce Flor - Yesica",
+ "subtitulo": "Pastelería · Cotillón",
+ "instagram": "dulcefloryesica",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#D61F6E",
+  "oscuro": "#8A1048",
+  "fondo": "#FFF8FB",
+  "fondo2": "#FDE3EE",
+  "texto": "#3A1027"
+ },
+ "logo": "perfil.jpg",
+ "descripcion": "Pastelería Dulce Flor de Yesica Iporo: tortas personalizadas, tortas de pisos, desayunos sorpresa, granizados, cotillón e insumos de pastelería. La Plata y Florencio Varela.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Pastelería Dulce Flor · Yesica Iporo",
+  "titulo": "Tortas que hacen *única* tu fiesta",
+  "texto": "Tortas personalizadas, de pisos y para cada celebración. Además, desayunos sorpresa, granizados, cotillón e insumos de pastelería.",
+  "foto": "v13.jpg",
+  "foto_alt": "Torta de casamiento de varios pisos de Dulce Flor",
+  "foto2": "v14.jpg",
+  "foto2_alt": "Torta lila con rosa de Dulce Flor",
+  "chips": [
+   "Tortas de pisos",
+   "15 años",
+   "Casamientos",
+   "Desayunos"
+  ]
+ },
+ "servicios_titulo": "¿Qué querés *encargar?*",
+ "servicios_texto": "Elegí lo que buscás y escribinos: te respondemos por WhatsApp.",
+ "servicios": [
+  {
+   "nombre": "Tortas de pisos y eventos",
+   "texto": "Para casamientos, 15 años y cumpleaños. Contanos la idea y la diseñamos para vos.",
+   "foto": "v13.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Tortas personalizadas",
+   "texto": "Con tus colores y tu diseño. Y tortas tres leches disponibles todos los días.",
+   "foto": "v14.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Granizados",
+   "texto": "Los mejores granizados para este verano, en varios sabores.",
+   "foto": "v12.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Desayunos sorpresa y ramos",
+   "texto": "Desayunos para regalar y ramos especiales para cumpleaños y fechas importantes.",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Cotillón e insumos",
+   "texto": "Todo para tu fiesta y los insumos para pastelería, en el cotillón de La Capilla, Florencio Varela.",
+   "foto": "v08.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Cursos de pastelería",
+   "texto": "Aprendé con nosotras. Consultá las próximas fechas.",
+   "precio": "Consultá",
+   "precio_detalle": "Fechas"
+  }
+ ],
+ "galeria_titulo": "Nuestras *delicias*",
+ "galeria": [
+  "v13.jpg",
+  "v14.jpg",
+  "v12.jpg",
+  "v06.jpg",
+  "v10.jpg",
+  "v08.jpg"
+ ],
+ "sobre": {
+  "menu": "Nosotras",
+  "titulo": "Hola, soy *Yesica*",
+  "textos": [
+   "Dulce Flor es mi pastelería y mi sueño hecho realidad. Hacemos cada torta pensando en la celebración de cada familia.",
+   "Gracias a todas las personas que nos apoyan y a nuestro gran equipo de trabajo, hoy también tenemos el Cotillón Dulce Flor en La Capilla, Florencio Varela."
+  ],
+  "foto": "v07.jpg"
+ },
+ "visita_titulo": "Hablemos de *tu pedido*",
+ "datos_contacto": [
+  [
+   "Cotillón",
+   "La Capilla, calle 1636, Florencio Varela"
+  ],
+  [
+   "WhatsApp",
+   "221 591-4751"
+  ],
+  [
+   "Instagram",
+   "@dulcefloryesica"
+  ]
+ ],
+ "mapa": "Calle 1636 y 1463, La Capilla, Florencio Varela",
+ "foto_local": "v10.jpg",
+ "reserva": "whatsapp",
+ "whatsapp": "5492215914751",
+ "saludo": "¡Hola Dulce Flor!",
+ "texto_reservar": "Encargar",
+ "reserva_titulo": "Encargá tu *torta*",
+ "reserva_texto": "Completá estos datos y el pedido te llega armado por WhatsApp. Te confirmamos enseguida.",
+ "pie": "Pastelería y Cotillón Dulce Flor · La Plata y Florencio Varela · WhatsApp 221 591-4751",
+ "mensaje": ""
+}
