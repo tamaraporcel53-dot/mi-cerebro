@@ -68,3 +68,4 @@
 - 2026-12-07 · Tamy decidió NO subir el reel de 3 cuotas ('el video tampoco lo voy a subir'). Motivo no dicho.
 - 2026-12-07 · Motivo: Tamy NO quiere anunciar las 3 cuotas en redes (solo en privado). Se rehicieron historia (historia-9) y publicación (post-8 'Tu página web, a tu medida') sin cuotas; lo de cuotas quedó en 'NO SUBIR - version 3 cuotas'.
 - 2026-12-08 · paginas-web · Beauty Store: el horario ahora sale de la pestaña 'Horarios' de su planilla. Publicar en la Web: la planilla publica solo hojas elegidas (Hoja 1, Puntos), una pestaña nueva NO queda publicada sola: hubo que tildarla. El CSV publicado tarda ~1 min en reflejar cambios.
+- 2026-12-08 · historia-10 (foto f3 de Kie, nunca publicada; 'Tus clientas te buscan a cualquier hora' + 'Respondé con un 💅 y te armo una muestra gratis'; sin cuotas ni precios) en Descargas/posteos-tamy/MARTES 8-12 - SUBIR HOY. Objetivo: que respondan la historia (lo que trajo a Velvet Glow).
