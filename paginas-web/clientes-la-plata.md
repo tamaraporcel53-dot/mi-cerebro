@@ -314,3 +314,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-07 · SEGUNDO MENSAJE MANDADO (Tamy: '1 al 6') a @yazrimini.estudio, @byestudioa, @dermoestetica.citybell, @sincera.citybell, @pelubella, @ag_centrodeestetica. + 2 de los 3 especiales (Belén / Estudio.RD / Perfumería Paris): cuáles SIN CONFIRMAR.
 - 2026-12-07 · SEGUNDO MENSAJE MANDADO a @belumanicuria (Belén) y Estudio.RD (Tamy: 'perfumeria paris no le mande'). @perfumeriaparis__ y lista general 7 a 25 SIN ENVIAR.
 - 2026-12-08 · @dermoestetica.citybell CONTESTÓ (según Tamy): ya tienen página web, pero NO está en su perfil de Instagram. Respuesta armada (disculpa + sugerir poner el link en la bio + quedar a disposición). Cerrar si no muestran interés.
+- 2026-12-08 · CONTESTÓ una 'peluquería y estética' (según Tamy; ¿@pelubella? sin confirmar): lo va a ver más adelante. Interés a futuro. Respuesta amable armada. Volver a escribir ~2027-01 (sin confirmar fecha).
