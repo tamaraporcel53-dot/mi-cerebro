@@ -219,7 +219,7 @@ def captura(destino, slug, modo, sec=None, y=0):
     tam = "520,880" if modo == "tel" else "1366,860"
     url = f"http://127.0.0.1:{PUERTO}/captura.html?pag={slug}&modo={modo}" + (f"&sec={sec}" if sec else "") + (f"&y={y}" if y else "")
     perfil = Path(os.environ.get("TEMP", ".")) / "fabrica-edge"
-    subprocess.run([EDGE, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
+    subprocess.run([EDGE, "--headless", "--disable-gpu", "--hide-scrollbars", "--no-first-run",
                     f"--user-data-dir={perfil}", "--virtual-time-budget=6000", "--force-device-scale-factor=2",
                     f"--window-size={tam}", f"--screenshot={destino}", url],
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=90)

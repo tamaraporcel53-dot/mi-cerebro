@@ -1,0 +1,58 @@
+{
+ "nombre": "Bernarda Beauty",
+ "carpeta": "Bernarda Beauty - Monica",
+ "subtitulo": "Cosmetología · Miradas",
+ "instagram": "bernardabeauty_",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#A0785A",
+  "oscuro": "#5E4535",
+  "fondo": "#FFFDFB",
+  "fondo2": "#F4ECE4",
+  "texto": "#3B2C22"
+ },
+ "logo": "v14.jpg",
+ "descripcion": "Bernarda Beauty, cosmetóloga en La Plata: laminado y perfilado de cejas, lifting de pestañas, asesoramiento y venta de productos para el cuidado de la piel, y gift cards para regalar.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Cosmetóloga · La Plata",
+  "titulo": "Tu mirada, *natural* y cuidada",
+  "texto": "Laminado y perfilado de cejas, lifting de pestañas y asesoramiento personalizado para el cuidado de tu piel.",
+  "foto": "v06.jpg",
+  "foto_alt": "La cosmetóloga de Bernarda Beauty en su gabinete",
+  "foto2": "v13.jpg",
+  "foto2_alt": "Resultado de laminado de cejas",
+  "chips": ["Laminado", "Perfilado", "Lifting", "Skincare"]
+ },
+ "servicios_titulo": "Menú de *sesiones*",
+ "servicios_texto": "Elegí tu tratamiento y pedí tu turno. Te respondo por mensaje.",
+ "servicios": [
+  {"nombre": "Laminado de cejas", "texto": "Cejas peinadas, prolijas y con más volumen, con un acabado natural que dura semanas.", "foto": "v13.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Perfilado de cejas", "texto": "Diseño según la forma de tu rostro, para que tu mirada quede armónica.", "foto": "v09.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Lifting de pestañas", "texto": "Tus pestañas naturales, curvadas y más largas, sin extensiones ni rímel.", "foto": "v08.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Combo Miradas", "texto": "Cejas y pestañas en una misma sesión, para una mirada completa.", "foto": "v07.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Asesoramiento y productos", "texto": "Te recomiendo la rutina y los productos ideales para tu tipo de piel. Consultá el stock disponible.", "foto": "v16.jpg", "precio": "Consultá", "precio_detalle": "Stock"},
+  {"nombre": "Gift Card", "texto": "El regalo perfecto: elegís el monto o el tratamiento y se lo regalás a quien quieras.", "foto": "p17.jpg", "precio": "Consultá", "precio_detalle": "Montos"}
+ ],
+ "galeria_titulo": "Mis *trabajos*",
+ "galeria": ["v13.jpg", "v07.jpg", "v08.jpg", "v09.jpg", "v15.jpg", "v06.jpg"],
+ "sobre": {
+  "menu": "Sobre mí",
+  "eyebrow": "Sobre mí",
+  "titulo": "Bienvenida a *mi espacio*",
+  "textos": [
+   "Soy cosmetóloga y la dueña de este emprendimiento. Cada sesión la pienso para que salgas sintiéndote cómoda y linda, con un resultado natural.",
+   "Además de los tratamientos, te asesoro para que cuides tu piel en casa con los productos adecuados."
+  ],
+  "foto": "v10.jpg"
+ },
+ "visita_titulo": "Te espero en *La Plata*",
+ "datos_contacto": [["Zona", "La Plata, Buenos Aires"], ["Instagram", "@bernardabeauty_"]],
+ "foto_local": "v12.jpg",
+ "reserva": "dm",
+ "saludo": "¡Hola!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Completá estos datos: se arma el mensaje, me lo mandás por Instagram y te confirmo el horario.",
+ "pie": "Bernarda Beauty · Cosmetóloga · La Plata, Buenos Aires · @bernardabeauty_",
+ "mensaje": ""
+}

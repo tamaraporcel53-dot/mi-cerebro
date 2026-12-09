@@ -77,3 +77,6 @@
 - 2026-12-09 · Tamy SUBIÓ post-10 (según Tamy); historia-11 la sube a las 13:30.
 - 2026-12-09 · historia-12 (encuesta '¿Cómo te piden turno tus clientas?', foto f4) e historia-13 (caja de preguntas '¿Qué te gustaría que tenga la página de tu salón?', foto f0), con lugar en el medio para el sticker de Instagram que pone Tamy. Las fotos f0-f5 eran del reel con '3 cuotas' que no se publicó: siguen sin usar f1, f2 y f5. Objetivo: que interactúen y conseguir interesadas; a las que respondan, mensaje y muestra.
 - 2026-12-09 · Tamy confirmó que subió las historias del día (historia-11 y las de encuesta y preguntas, 12 y 13), según Tamy.
+- 2026-12-09 · Edge 158 dejó de sacar capturas con `--headless=new` (sale sin error y sin archivo). Con `--headless` funciona. Cambiado en fabrica/generar.py.
+- 2026-12-09 · Muestra de Bernarda Beauty armada sin WhatsApp público: con `"reserva":"dm"` la plantilla igual muestra el botón flotante de WhatsApp (clase .wa); hay que ocultarlo a mano (bernarda/armar.py).
+- 2026-12-09 · Las respuestas de clientas llegan con el nombre de la persona ("Mónica") y no el @; el registro anota cuentas por @. Pedirle a Tamy el @ antes de armar, o armar con el mejor match y marcarlo sin confirmar.
