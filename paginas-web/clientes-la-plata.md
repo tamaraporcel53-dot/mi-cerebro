@@ -358,3 +358,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-09 · @theskinatelier.ml: Tamy le mandó 'estoy armando tu muestra y te la paso'. La muestra YA está hecha; falta mandársela (Tamy, a la vuelta o mañana).
 
 - 2026-12-09 · @theskinatelier.ml (Mónica): recibió la muestra, le encantó (audio). Se le aclaró que todo se puede cambiar y que la foto de "soy Mónica" es provisoria. Está armando su menú de sesiones con precios (los sacó de destacadas porque cambió precios); queda en pasarlo hoy o mañana con fotos (antes/después, gabinete, una suya). Si no escribe, seguimiento 2026-12-10 a la mañana.
+
+- 2026-12-09 · @acuario.nails16 (acuario♒): press on personalizadas, listas y kids · Corrientes capital · WhatsApp público 3794399258 · 1.115 seguidores. DM de apertura armado (gancho: vi una historia con sus press on). SIN ENVIAR hasta que Tamy confirme.
