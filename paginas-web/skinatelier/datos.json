@@ -22,19 +22,61 @@
   "foto_alt": "Masaje facial en The Skin Atelier",
   "foto2": "v11.jpg",
   "foto2_alt": "Sesión de dermapen",
-  "chips": ["Limpieza profunda", "Masaje japonés", "Dermapen", "Spa"]
+  "chips": [
+   "Limpieza profunda",
+   "Masaje japonés",
+   "Dermapen",
+   "Spa"
+  ]
  },
  "servicios_titulo": "Menú de *sesiones*",
  "servicios_texto": "Elegí tu tratamiento y pedí tu turno por WhatsApp.",
  "servicios": [
-  {"nombre": "Limpieza facial profunda", "texto": "La base de todo: una piel higienizada, afinada e hidratada para que los activos penetren de verdad.", "foto": "p10.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Facial pre evento", "texto": "Tu piel lista y luminosa para ese día especial.", "foto": "v05.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Masaje facial japonés", "texto": "Una técnica que relaja, tonifica y le devuelve vida a tu rostro.", "foto": "v03.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Dermapen", "texto": "Estimula la renovación de la piel para mejorar textura, marcas y luminosidad.", "foto": "v11.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Spa corporal", "texto": "Técnicas de spa para el cuerpo, como los baños de pies de medicina tradicional china.", "foto": "p12.jpg", "precio": "Consultá", "precio_detalle": "Precio"}
+  {
+   "nombre": "Limpieza facial profunda",
+   "texto": "La base de todo: una piel higienizada, afinada e hidratada para que los activos penetren de verdad.",
+   "foto": "p04.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Facial pre evento",
+   "texto": "Tu piel lista y luminosa para ese día especial.",
+   "foto": "v05.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Masaje facial japonés",
+   "texto": "Una técnica que relaja, tonifica y le devuelve vida a tu rostro.",
+   "foto": "v03.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Dermapen",
+   "texto": "Estimula la renovación de la piel para mejorar textura, marcas y luminosidad.",
+   "foto": "v11.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Spa corporal",
+   "texto": "Técnicas de spa para el cuerpo, como los baños de pies de medicina tradicional china.",
+   "foto": "p12.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
  ],
  "galeria_titulo": "Mi *atelier*",
- "galeria": ["v03.jpg", "v05.jpg", "v11.jpg", "p04.jpg", "v14.jpg", "v06.jpg"],
+ "galeria": [
+  "v03.jpg",
+  "v05.jpg",
+  "v11.jpg",
+  "p10.jpg",
+  "v14.jpg",
+  "v06.jpg"
+ ],
  "sobre": {
   "menu": "Sobre mí",
   "eyebrow": "Sobre mí",
@@ -46,7 +88,20 @@
   "foto": "v14.jpg"
  },
  "visita_titulo": "Te espero en *Pilar*",
- "datos_contacto": [["Zona", "Pilar, Buenos Aires (home studio)"], ["WhatsApp", "11 6115-2701"], ["Instagram", "@theskinatelier.ml"]],
+ "datos_contacto": [
+  [
+   "Zona",
+   "Pilar, Buenos Aires (home studio)"
+  ],
+  [
+   "WhatsApp",
+   "11 6115-2701"
+  ],
+  [
+   "Instagram",
+   "@theskinatelier.ml"
+  ]
+ ],
  "foto_local": "v14.jpg",
  "reserva": "whatsapp",
  "whatsapp": "5491161152701",
