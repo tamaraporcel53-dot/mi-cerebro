@@ -366,3 +366,6 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-09 · @byminasol_ (Sol, cuenta personal @solpguis): "Principiante | Home studio" · Ezeiza · 108 seguidores, 19 posteos · rubro no dicho en la bio (sin confirmar). Avisado a Tamy: recién empieza, chance baja de pagar. DM armado. SIN ENVIAR.
 
 - 2026-12-09 · @nisunails (NisuNails): manicura, esculpidas, capping, semipermanente · home studio Mar del Plata · bio: "DICIEMBRE: últimos turnos" · 874 seguidores, 17 posteos · sin WhatsApp en bio. DM armado (gancho: agenda llena de diciembre). SIN ENVIAR.
+
+- 2026-12-09 · @nebulaanails (Nebula Nail studio, cuenta personal @belualli__): nail artist · esculpidas, soft gel, kapping, semi, press on · Acassuso, Zona Norte · 699 seguidores, 297 posteos · sin WhatsApp en bio. DM armado. SIN ENVIAR.
+- 2026-12-09 · Meli: Tamy preguntó si escribirle; recomendado esperar a 2026-12-10 a la mañana (ella dijo el 12-08 "mañana lo pruebo"). Mensaje de seguimiento armado, SIN ENVIAR.
