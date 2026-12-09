@@ -364,3 +364,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-09 · @ab.nailssalon (AB Nails Salon): manicuría, capping, soft gel, nail art, pies · "manicura consciente" · Saladillo · turnos solo con anticipación · 4.064 seguidores, 1.520 posteos · sin WhatsApp en bio. DM de apertura armado. SIN ENVIAR hasta que Tamy confirme.
 
 - 2026-12-09 · @byminasol_ (Sol, cuenta personal @solpguis): "Principiante | Home studio" · Ezeiza · 108 seguidores, 19 posteos · rubro no dicho en la bio (sin confirmar). Avisado a Tamy: recién empieza, chance baja de pagar. DM armado. SIN ENVIAR.
+
+- 2026-12-09 · @nisunails (NisuNails): manicura, esculpidas, capping, semipermanente · home studio Mar del Plata · bio: "DICIEMBRE: últimos turnos" · 874 seguidores, 17 posteos · sin WhatsApp en bio. DM armado (gancho: agenda llena de diciembre). SIN ENVIAR.
