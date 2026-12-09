@@ -27,7 +27,7 @@ r('y quiero pedir turno:', 'y quiero encargar:')
 r('data-consulta="un turno"', 'data-consulta="un pedido"')
 if 'Pedí tu turno' in s:
     r('Pedí tu turno', 'Encargos por WhatsApp', todos=True)
-r('</style>', '.serv .info p{display:block!important}\n</style>')
+r('</style>', '.serv .info p{display:block!important}\n.sobre .foto{max-width:240px;width:100%;aspect-ratio:1;margin:0 auto;border-radius:50%;overflow:hidden;border:4px solid var(--primario)}.sobre .foto img{width:100%;height:100%;object-fit:cover}\n</style>')
 
 (B / 'dulceflor/index.html').write_text(s, encoding='utf-8')
 out = g.DESCARGAS / d['carpeta']
@@ -36,7 +36,7 @@ out = g.DESCARGAS / d['carpeta']
 sv = g.servidor()
 try:
     for f, m, sec in (('1-inicio', 'tel', None), ('2-productos', 'tel', 'servicios'), ('3-delicias', 'tel', 'trabajos'),
-                      ('4-encargar', 'tel', 'reservar'), ('compu (por si la piden)/compu', 'compu', None)):
+                      ('4-encargar', 'tel', 'reservar'), ('5-yesica', 'tel', 'nosotros'), ('compu (por si la piden)/compu', 'compu', None)):
         g.captura(str(out / (f + '.png')), 'dulceflor', m, sec)
 finally:
     sv.shutdown()
