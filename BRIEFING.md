@@ -9,6 +9,7 @@
 
 | Qué | Lo pide |
 |---|---|
+| **Videos orgánicos frenados (2026-12-09):** la cola de FB/IG está vacía desde el 2026-12-07. Para la tanda 7 con imágenes nuevas (como pediste) hacen falta 72 de los 78 créditos de Kie. Decidí si se gastan | Edición (lo anota Redes) |
 | **20 mensajes MANDADOS el 2026-12-04** (lista en paginas-web/clientes-la-plata.md). Tuyo: pasarle a Claude cualquier respuesta para armar la muestra | Páginas web |
 | **Campaña reels (2026-12-04 ~15:25):** campaña vieja 120250796378830298 ACTIVA, ahora SOLO Instagram (antes salía en Facebook con la página de mascotas: corregido). Bloqueo de seguridad #3858385 ya no aparece. Meta procesando el cambio; gasto todavía 0. Revisar en 1-2 h. Copias pausadas, sin gasto | Meta |
 | **Dominio .shop de las próximas clientas:** decidir si va a nombre de ella o de Tamy (la lista dice "Registro a tu nombre") | Páginas web |
