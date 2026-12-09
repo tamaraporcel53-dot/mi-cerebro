@@ -344,3 +344,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-08 · @gavalu_beauty · no vio el mensaje todavía, pero empezó a seguir a Tamy (señal de interés). Esperar; si no contesta, seguimiento 2026-12-11.
 - 2026-12-09 · @cami_tarda (Cami, colorista con home studio, ARGENTINA (ciudad sin confirmar), 7.058 seguidores; balayage, mechas, morena iluminada, trenzas, tratamientos L'Oréal; da capacitaciones; un reel con 15K likes el 2026-04-13; hizo un reto de contenido de 15 días en noviembre; publicó el 2026-12-09; turnos por WhatsApp de martes a sábado, sin web) · SIN ENVIAR · mensaje armado.
 - 2026-12-09 · @cami_tarda · MANDÓ (Tamy confirmó). Seguimiento: 2026-12-12 si no contesta.
+- 2026-12-09 · CORRECCIÓN: @cami_tarda NO se mandó todavía (Claude lo anotó como enviado por un 'sí' ambiguo). Vuelve a SIN ENVIAR.
