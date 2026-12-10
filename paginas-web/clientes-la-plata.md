@@ -414,3 +414,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · Mónica (@theskinatelier.ml): mensaje armado para decirle que puede pasar el material de a poco (pedido de Tamy). Sugerido mandarlo el 2026-12-11, porque hoy ya se le mandó un seguimiento. SIN ENVIAR.
 - 2026-12-10 · Mónica: Tamy MANDÓ hoy mismo el mensaje de 'pasame de a poco' (2.º mensaje del día). No escribirle más hasta que conteste; si no contesta, seguimiento recién el 2026-12-13.
 - 2026-12-10 · Mónica CONTESTÓ: está con cosas y trabajo, quiere que quede bien, va pasando el material a medida que lo haga. Respuesta corta armada. No insistir: esperar a que ella mande.
+- 2026-12-10 · Mónica: plan todavía sin elegir. Mensaje armado preguntando simple o con dominio, proponiendo theskinatelier.shop. Spaceship 2026-12-10: theskinatelier.shop LIBRE (USD 0,90 1.er año), skinatelier.shop OCUPADO, theskinatelierpilar.shop libre. NO comprado. SIN ENVIAR.
