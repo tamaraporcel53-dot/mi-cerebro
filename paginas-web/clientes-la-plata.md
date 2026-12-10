@@ -379,3 +379,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · @nail_art_daniela (Nail Art Daniela, Argentina; press on con envíos a todo el país + semi, esculpidas, soft gel, kapping, pies · 663 seguidores, 503 posteos · zona no dicha) CONTESTÓ: quiere info (según Tamy; cuál Daniela confirmado por Tamy). Mensaje con info + precios + oferta de muestra armado, SIN ENVIAR.
 - 2026-12-10 · @nail_art_daniela vive cerca de la casa de Tamy (según Tamy): se le ofrece mostrarle la muestra en persona.
 - 2026-12-10 · @mavy_uy (Uruguay, confirmado por Tamy) CONTESTÓ: no veía el mensaje en IG, preguntó en qué puede ayudar. Respuesta armada (repite propuesta + muestra gratis). Precio si pregunta: USD 120 / 150.
+- 2026-12-10 · Tamy MANDÓ las respuestas a @nail_art_daniela (info + precios + oferta de mostrar en persona) y @mavy_uy (propuesta + muestra gratis). Esperando respuesta.
