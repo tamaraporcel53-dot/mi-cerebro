@@ -373,3 +373,5 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · Meli: Tamy ya le MANDÓ el seguimiento; todavía no contestó.
 - 2026-12-10 · @ro_gnails, @pimponailss, @lindissima.estetic (lote 2026-12-07, no contestaron): Tamy DECIDIÓ no mandarles segundo mensaje. Cerradas.
 - 2026-12-10 · Mónica (@theskinatelier.ml): no pasó el menú todavía; mensaje de seguimiento armado.
+
+- 2026-12-10 · Tamy MANDÓ (confirmado: "los perfiles que te mandé ayer ya les mandé msj") los DMs a @acuario.nails16, @ab.nailssalon, @byminasol_, @nisunails, @nebulaanails. Seguimiento si no contestan: 2026-12-12.
