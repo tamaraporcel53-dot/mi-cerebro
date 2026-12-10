@@ -389,3 +389,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · @ammmasajes (Mica Martinez): perfil pasado por Tamy, visto sin sesión. 205 seguidores, 9 publicaciones. Limpieza facial, electrodos, descontracturante, drenaje linfático, masajes reductores, maderoterapia, anticelulítico. Zona no figura. Cuenta chica, recién arrancando. DM armado. SIN ENVIAR.
 - 2026-12-10 · @ammmasajes: según Tamy, Mica ya la conoce; hay que seguirla para poder escribirle. DM reescrito en tono de conocidas. SIN ENVIAR.
 - 2026-12-10 · @nails_thefy (Sthefanny Mendoza, @sthefannymendoza): perfil pasado por Tamy, visto sin sesión. 2.025 seguidores, 216 publicaciones. Spa de manos y pies: semi, capping, soft gel, press on. CABA, Boedo. Turnos por WhatsApp (número no visible sin sesión). DM armado. SIN ENVIAR.
+- 2026-12-10 · @nails_thefy: Tamy MANDÓ el DM (según Tamy). Seguimiento: 2026-12-13. Desde hoy los mensajes a clientas van sin emojis (pedido de Tamy).
