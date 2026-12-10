@@ -1,0 +1,78 @@
+{
+ "nombre": "Nirá Lash Studio",
+ "carpeta": "Nira Lash Studio - Berazategui",
+ "subtitulo": "Lifting & laminado",
+ "instagram": "niralashstudio",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#A8705A",
+  "oscuro": "#3A2A25",
+  "fondo": "#FFFFFF",
+  "fondo2": "#F8EFEA",
+  "texto": "#2E2320"
+ },
+ "logo": "perfil.jpg",
+ "descripcion": "Nirá Lash Studio en Berazategui, Buenos Aires: lifting de pestañas y laminado de cejas. Turnos por mensaje privado.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Lifting & laminado · Berazategui",
+  "titulo": "Realzamos tu *belleza natural*",
+  "texto": "Lifting de pestañas y laminado de cejas en Berazategui, Buenos Aires. Pedí tu turno en un minuto.",
+  "foto": "v06a.jpg",
+  "foto_alt": "Pestañas y cejas trabajadas en Nirá Lash Studio",
+  "foto2": "v08.jpg",
+  "foto2_alt": "Laminado de cejas",
+  "chips": [
+   "Lifting de pestañas",
+   "Laminado de cejas"
+  ]
+ },
+ "servicios_titulo": "Elegí tu *servicio*",
+ "servicios_texto": "Tocá el que quieras y pedí tu turno.",
+ "servicios": [
+  {
+   "nombre": "Lifting de pestañas",
+   "texto": "Tus pestañas naturales, levantadas y con curvatura, para una mirada más abierta.",
+   "foto": "v06a.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Laminado de cejas",
+   "texto": "Cejas peinadas, prolijas y con más volumen visual.",
+   "foto": "v08.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
+ ],
+ "galeria_titulo": "Nuestros *trabajos*",
+ "galeria": [
+  "v06a.jpg",
+  "v08.jpg",
+  "v07.jpg",
+  "v03.jpg",
+  "v05.jpg"
+ ],
+ "visita_titulo": "Te esperamos en *Berazategui*",
+ "datos_contacto": [
+  [
+   "Zona",
+   "Berazategui, Buenos Aires"
+  ],
+  [
+   "Turnos",
+   "Por mensaje privado"
+  ],
+  [
+   "Instagram",
+   "@niralashstudio"
+  ]
+ ],
+ "reserva": "dm",
+ "whatsapp": "",
+ "saludo": "¡Hola!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Completá estos datos y te armamos el mensaje para mandarnos. Te confirmamos el horario.",
+ "pie": "Nirá Lash Studio · Lifting de pestañas y laminado de cejas · Berazategui, Buenos Aires · @niralashstudio",
+ "mensaje": ""
+}
