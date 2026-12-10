@@ -369,3 +369,7 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 
 - 2026-12-09 · @nebulaanails (Nebula Nail studio, cuenta personal @belualli__): nail artist · esculpidas, soft gel, kapping, semi, press on · Acassuso, Zona Norte · 699 seguidores, 297 posteos · sin WhatsApp en bio. DM armado. SIN ENVIAR.
 - 2026-12-09 · Meli: Tamy preguntó si escribirle; recomendado esperar a 2026-12-10 a la mañana (ella dijo el 12-08 "mañana lo pruebo"). Mensaje de seguimiento armado, SIN ENVIAR.
+
+- 2026-12-10 · Meli: Tamy ya le MANDÓ el seguimiento; todavía no contestó.
+- 2026-12-10 · @ro_gnails, @pimponailss, @lindissima.estetic (lote 2026-12-07, no contestaron): Tamy DECIDIÓ no mandarles segundo mensaje. Cerradas.
+- 2026-12-10 · Mónica (@theskinatelier.ml): no pasó el menú todavía; mensaje de seguimiento armado.
