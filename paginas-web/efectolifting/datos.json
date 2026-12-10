@@ -1,0 +1,99 @@
+{
+ "nombre": "Efecto Lifting",
+ "carpeta": "Efecto Lifting - Parana",
+ "subtitulo": "Pestañas & cejas",
+ "instagram": "efectolifting.pna",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#7A2233",
+  "oscuro": "#4A1520",
+  "fondo": "#FFFFFF",
+  "fondo2": "#F8EFF0",
+  "texto": "#2E1A1E"
+ },
+ "logo": "perfil.jpg",
+ "descripcion": "Efecto Lifting, pestañas y cejas en Paraná, Entre Ríos: lifting de pestañas, laminado y perfilado de cejas. Turnos por WhatsApp.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Pestañas & cejas · Paraná",
+  "titulo": "Cada mirada merece *un diseño único*",
+  "texto": "Lifting de pestañas, laminado y perfilado de cejas en Paraná, Entre Ríos. Pedí tu turno por WhatsApp.",
+  "foto": "v19.jpg",
+  "foto_alt": "Lifting de pestañas terminado",
+  "foto2": "v17.jpg",
+  "foto2_alt": "Mirada con pestañas y cejas trabajadas",
+  "chips": [
+   "Lifting",
+   "Laminado",
+   "Perfilado"
+  ],
+  "dato": ["Desde 2023", "en Paraná"]
+ },
+ "servicios_titulo": "Elegí tu *servicio*",
+ "servicios_texto": "Tocá el que quieras y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {
+   "nombre": "Lifting de pestañas",
+   "texto": "Tus pestañas naturales, levantadas y con curvatura, para una mirada más abierta.",
+   "foto": "v19.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Laminado de cejas",
+   "texto": "Cejas peinadas, prolijas y con más volumen visual.",
+   "foto": "v17.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Perfilado de cejas",
+   "texto": "Un diseño pensado para tu rostro, para que tus cejas acompañen tu mirada.",
+   "foto": "v14.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
+ ],
+ "galeria_titulo": "Mis *trabajos*",
+ "galeria": [
+  "v19.jpg",
+  "v17.jpg",
+  "v14.jpg",
+  "v13.jpg",
+  "v18.jpg",
+  "p10.jpg"
+ ],
+ "sobre": {
+  "menu": "Sobre mí",
+  "eyebrow": "Desde 2023",
+  "titulo": "Detrás de *Efecto Lifting*",
+  "textos": [
+   "Desde 2023 trabajo pestañas y cejas en Paraná, Entre Ríos.",
+   "Para mí, cada mirada merece un diseño único."
+  ],
+  "foto": "v08.jpg"
+ },
+ "visita_titulo": "Te espero en *Paraná*",
+ "datos_contacto": [
+  [
+   "Zona",
+   "Paraná, Entre Ríos"
+  ],
+  [
+   "WhatsApp",
+   "343 519-5926"
+  ],
+  [
+   "Instagram",
+   "@efectolifting.pna"
+  ]
+ ],
+ "foto_local": "v18.jpg",
+ "reserva": "whatsapp",
+ "whatsapp": "5493435195926",
+ "saludo": "¡Hola!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Completá estos datos y el pedido te llega armado por WhatsApp. Te confirmo el horario.",
+ "pie": "Efecto Lifting · Pestañas y cejas · Paraná, Entre Ríos · WhatsApp 343 519-5926",
+ "mensaje": ""
+}
