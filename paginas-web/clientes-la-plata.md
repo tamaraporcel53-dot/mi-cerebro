@@ -375,3 +375,6 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · Mónica (@theskinatelier.ml): no pasó el menú todavía; mensaje de seguimiento armado.
 
 - 2026-12-10 · Tamy MANDÓ (confirmado: "los perfiles que te mandé ayer ya les mandé msj") los DMs a @acuario.nails16, @ab.nailssalon, @byminasol_, @nisunails, @nebulaanails. Seguimiento si no contestan: 2026-12-12.
+
+- 2026-12-10 · @nail_art_daniela (Nail Art Daniela, Argentina; press on con envíos a todo el país + semi, esculpidas, soft gel, kapping, pies · 663 seguidores, 503 posteos · zona no dicha) CONTESTÓ: quiere info (según Tamy; cuál Daniela confirmado por Tamy). Mensaje con info + precios + oferta de muestra armado, SIN ENVIAR.
+- 2026-12-10 · @nail_art_daniela vive cerca de la casa de Tamy (según Tamy): se le ofrece mostrarle la muestra en persona.
