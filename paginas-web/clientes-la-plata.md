@@ -381,3 +381,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-10 · @mavy_uy (Uruguay, confirmado por Tamy) CONTESTÓ: no veía el mensaje en IG, preguntó en qué puede ayudar. Respuesta armada (repite propuesta + muestra gratis). Precio si pregunta: USD 120 / 150.
 - 2026-12-10 · Tamy MANDÓ las respuestas a @nail_art_daniela (info + precios + oferta de mostrar en persona) y @mavy_uy (propuesta + muestra gratis). Esperando respuesta.
 - 2026-12-10 · Tamy MANDÓ el seguimiento a Mónica (@theskinatelier.ml) preguntando por el menú. Esperando respuesta.
+- 2026-12-10 · @dayamaya.academia (Day Amaya, educadora de uñas: cursos para manicuristas desde el inicio al próximo nivel) · San Miguel, Zona Oeste · 2.939 seguidores, 1.777 posteos · bio: "Info de cursos" por DM. DM armado (enfoque cursos/inscripciones). SIN ENVIAR.
