@@ -1,0 +1,106 @@
+{
+ "nombre": "Ponte Wapa Studio",
+ "carpeta": "Ponte Wapa Studio - Moreno",
+ "subtitulo": "Belleza & cuidado",
+ "instagram": "pontewapa.studio",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#B9628A",
+  "oscuro": "#6B3352",
+  "fondo": "#FFFFFF",
+  "fondo2": "#FBEFF4",
+  "texto": "#3A2431"
+ },
+ "logo": "perfil.jpg",
+ "descripcion": "Ponte Wapa Studio, espacio integral de belleza y cuidado personal en Moreno centro: alisados profesionales, depilación láser, tratamientos faciales y corporales. Turnos por WhatsApp.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Moreno centro",
+  "titulo": "Tu espacio de *belleza y cuidado*",
+  "texto": "Alisados profesionales, depilación láser y tratamientos para vos, en Moreno centro. Pedí tu turno por WhatsApp.",
+  "foto": "v11.jpg",
+  "foto_alt": "El espacio de Ponte Wapa Studio",
+  "foto2": "v10.jpg",
+  "foto2_alt": "Depilación láser",
+  "chips": [
+   "Alisados",
+   "Depilación láser",
+   "Faciales",
+   "Corporales"
+  ]
+ },
+ "servicios_titulo": "Nuestros *servicios*",
+ "servicios_texto": "Tocá el que quieras y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {
+   "nombre": "Depilación láser",
+   "texto": "Sesiones de depilación láser por zona o cuerpo completo.",
+   "foto": "v05.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Alisados profesionales",
+   "texto": "Alisado sin formol: pelo más liso, suave y con brillo.",
+   "foto": "v07.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Nutrición capilar y limpieza facial",
+   "texto": "Un momento para tu pelo y tu piel.",
+   "foto": "v09.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Tratamientos corporales",
+   "texto": "Tratamientos para cuidar y modelar tu cuerpo.",
+   "foto": "v13.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
+ ],
+ "galeria_titulo": "Nuestro *espacio*",
+ "galeria": [
+  "v11.jpg",
+  "v12.jpg",
+  "v06.jpg",
+  "v13.jpg",
+  "v14.jpg",
+  "v10.jpg"
+ ],
+ "sobre": {
+  "menu": "Nosotras",
+  "eyebrow": "Ponte Wapa",
+  "titulo": "Hola, soy *Noelia*",
+  "textos": [
+   "Ponte Wapa Studio es un espacio integral de belleza y cuidado personal en Moreno centro.",
+   "Alisados profesionales, depilación láser y tratamientos pensados para que te sientas bien."
+  ],
+  "foto": "v12.jpg"
+ },
+ "visita_titulo": "Te esperamos en *Moreno*",
+ "datos_contacto": [
+  [
+   "Zona",
+   "Moreno centro, Buenos Aires"
+  ],
+  [
+   "WhatsApp",
+   "11 6827-1122"
+  ],
+  [
+   "Instagram",
+   "@pontewapa.studio"
+  ]
+ ],
+ "foto_local": "v11.jpg",
+ "reserva": "whatsapp",
+ "whatsapp": "5491168271122",
+ "saludo": "¡Hola Noelia!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Completá estos datos y el pedido te llega armado por WhatsApp. Te confirmamos el horario.",
+ "pie": "Ponte Wapa Studio · Noelia Udovin · Moreno centro · WhatsApp 11 6827-1122",
+ "mensaje": ""
+}
