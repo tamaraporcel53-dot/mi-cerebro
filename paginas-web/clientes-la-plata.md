@@ -427,3 +427,9 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - Uñas (capping, soft gel, esculpidas), cejas, pestañas, alisados, botox, keratina. Turnos por WhatsApp (link wa.me/message).
 - Destacadas: Precios, Capping, Soft gel, Esculpidas, Clientas.
 - Gancho: muchos servicios distintos, una página los ordena con precios y botón de turno.
+
+### @lulanaiils (2026-12-11) — SIN ENVIAR
+- Nails Lu (dueña @ludmiila.niicole). Boulevard Ballester 7254, José León Suárez. Tel. 11 2542-1948.
+- Semi, kapping, esculpidas, gel, soft gel, polygel. 343 seguidores, 1.440 publicaciones (muy activa).
+- Destacadas: Servicios, Precios, Políticas, Nail art, Clientas.
+- Gancho: ya tiene servicios/precios/políticas en destacadas; la página los junta en un link.
