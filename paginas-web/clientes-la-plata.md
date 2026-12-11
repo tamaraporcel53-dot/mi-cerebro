@@ -421,3 +421,9 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 ### @niluu_nails__ (2026-12-11) — NO CONTACTAR
 - Niluu, manicura en **Uzbekistán** (tel. +998, bio en uzbeko y ruso, link a Telegram). 1.076 seguidores, 92 publicaciones.
 - Descartada: otro idioma, país fuera de la lista de precios y sin forma de cobro definida.
+
+### @studio.lara__ (2026-12-11) — SIN ENVIAR
+- Lara Percara, Estética. Berazategui (calle 131 e/ 13a y 14). 1.082 seguidores, 394 publicaciones.
+- Uñas (capping, soft gel, esculpidas), cejas, pestañas, alisados, botox, keratina. Turnos por WhatsApp (link wa.me/message).
+- Destacadas: Precios, Capping, Soft gel, Esculpidas, Clientas.
+- Gancho: muchos servicios distintos, una página los ordena con precios y botón de turno.
