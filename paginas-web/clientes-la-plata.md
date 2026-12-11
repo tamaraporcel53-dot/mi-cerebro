@@ -445,3 +445,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-11 · @stylishh_nails__ (Abby): según Tamy, le ENCANTÓ la muestra. Mensaje armado con los 2 planos (simple $150.000 / con dominio $190.000), formas de pago (50/50 o 3 cuotas, en privado) y dominio sugerido stylishhnails.shop (Spaceship 2026-12-11: LIBRE; también stylishnails.shop libre). NO comprado. SIN ENVIAR.
 - 2026-12-11 · @stylishh_nails__ (Abby): Tamy MANDÓ el mensaje con precios y formas de pago. Esperando que elija plan. Seguimiento si no contesta: 2026-12-13.
 - 2026-12-11 · Mónica (@theskinatelier.ml): Tamy le manda aviso de que trabaja de lunes a sábado (puede pasar el material esos días, sin apuro). Después NO se le escribe más hasta que ella escriba (decisión de Tamy).
+- 2026-12-11 · @stylishh_nails__ (Abby): Tamy le mandó aviso de que trabaja de lunes a sábado. No escribir más hasta que conteste; seguimiento 2026-12-13 si no contesta.
