@@ -446,3 +446,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-11 · @stylishh_nails__ (Abby): Tamy MANDÓ el mensaje con precios y formas de pago. Esperando que elija plan. Seguimiento si no contesta: 2026-12-13.
 - 2026-12-11 · Mónica (@theskinatelier.ml): Tamy le manda aviso de que trabaja de lunes a sábado (puede pasar el material esos días, sin apuro). Después NO se le escribe más hasta que ella escriba (decisión de Tamy).
 - 2026-12-11 · @stylishh_nails__ (Abby): Tamy le mandó aviso de que trabaja de lunes a sábado. No escribir más hasta que conteste; seguimiento 2026-12-13 si no contesta.
+- 2026-12-11 · @cuterainc (Cutera): perfil pasado por Tamy. Es una EMPRESA grande de EE.UU. que fabrica equipos láser estéticos (106 mil seguidores, en inglés, ya tiene web). NO CONTACTAR: no es clienta posible.
