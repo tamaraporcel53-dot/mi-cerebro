@@ -1,0 +1,106 @@
+{
+ "nombre": "Stylishh Nails",
+ "carpeta": "Stylishh Nails - Lobos",
+ "subtitulo": "Nail studio",
+ "instagram": "stylishh_nails__",
+ "estilo": "claro",
+ "colores": {
+  "primario": "#C24F8E",
+  "oscuro": "#5C2347",
+  "fondo": "#FFFFFF",
+  "fondo2": "#FBEEF5",
+  "texto": "#3A2233"
+ },
+ "logo": "perfil.jpg",
+ "descripcion": "Stylishh Nails, manicura en Lobos: semipermanente, kapping, soft gel y press on nails con diseños personalizados. Turnos por WhatsApp.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Lobos, Buenos Aires",
+  "titulo": "Uñas con *estilo propio*",
+  "texto": "Semipermanente, kapping, soft gel y press on con diseños a tu medida. Reservá tu turno por WhatsApp.",
+  "foto": "p10.jpg",
+  "foto_alt": "Uñas con diseño de Stylishh Nails",
+  "foto2": "p09.jpg",
+  "foto2_alt": "Uñas verdes con diseño",
+  "chips": [
+   "Semi",
+   "Kapping",
+   "Soft gel",
+   "Press on"
+  ]
+ },
+ "servicios_titulo": "Mis *servicios*",
+ "servicios_texto": "Tocá el que quieras y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {
+   "nombre": "Semipermanente",
+   "texto": "Color y brillo que duran, sobre tu uña natural.",
+   "foto": "p08.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Kapping",
+   "texto": "Una capa que fortalece tu uña y la ayuda a crecer.",
+   "foto": "p09.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Soft gel",
+   "texto": "Largo y forma al instante, con el diseño que quieras.",
+   "foto": "p15.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Press on nails",
+   "texto": "Uñas listas para poner en casa, con diseños personalizados.",
+   "foto": "v14.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
+ ],
+ "galeria_titulo": "Mis *trabajos*",
+ "galeria": [
+  "p10.jpg",
+  "p15.jpg",
+  "p08.jpg",
+  "v14.jpg",
+  "p09.jpg",
+  "p11.jpg"
+ ],
+ "sobre": {
+  "menu": "Sobre mí",
+  "eyebrow": "Stylishh Nails",
+  "titulo": "Hola, soy *Abby*",
+  "textos": [
+   "Soy manicura en Lobos y cada set lo hago a tu medida: forma, largo y diseño.",
+   "Semipermanente, kapping, soft gel y press on nails para que tus manos se vean como te gustan."
+  ],
+  "foto": "v07a.jpg"
+ },
+ "visita_titulo": "Te espero en *Lobos*",
+ "datos_contacto": [
+  [
+   "Zona",
+   "Lobos, Buenos Aires"
+  ],
+  [
+   "WhatsApp",
+   "2227 52-8098"
+  ],
+  [
+   "Instagram",
+   "@stylishh_nails__"
+  ]
+ ],
+ "foto_local": "p15.jpg",
+ "reserva": "whatsapp",
+ "whatsapp": "5492227528098",
+ "saludo": "¡Hola Abby!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Completá estos datos y el pedido te llega armado por WhatsApp. Te confirmo el horario.",
+ "pie": "Stylishh Nails · Abby · Lobos, Buenos Aires · WhatsApp 2227 52-8098",
+ "mensaje": ""
+}
