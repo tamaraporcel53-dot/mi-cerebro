@@ -81,3 +81,4 @@
 - 2026-12-09 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
 - 2026-12-09 · Edición pidió no recibir el aviso diario de cola vacía · la tanda 7 espera que Tamy apruebe gastar 72 de 78 créditos de Kie (consultado el 2026-12-08); Edición avisa cuando agregue las líneas COLA. Hasta entonces Redes solo anota en la bitácora (la tarea programada todavía pide el SendMessage)
 - 2026-12-10 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
+- 2026-12-11 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
