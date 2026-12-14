@@ -502,3 +502,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @hierro.muebles (muebles y herrería a medida; 2.529 seg.; post 2026-11-24; sin link).
   - @lasplantasdelorenzo (vivero, diag. 79 e/ 1 y 2; 24,7 mil seg.; post 2026-12-14; link a TikTok).
   - Descartadas: @abiesvivero, @acuarelainflablesla, @laplataliving (ya tienen web), @mev.laplata (47 mil, 2 links, uno sin ver), @sublimados_lp, @hefestoherreriacb, @viveroevergreen.laplata, @velvet_living_y_gazebos, @santacodeco, @tapiceriaestilo_lp (sin publicar hace meses), @laplatabox (perfil no visible).
+- 2026-12-14 · @theskinatelier.ml (Mónica, Pilar): DIJO QUE SÍ. Plan SIMPLE $150.000 (según Tamy): $75.000 de seña y $75.000 al terminar la página. Tamy le pasa el alias. Seña todavía SIN CONFIRMAR. Está mandando lo que faltaba.
