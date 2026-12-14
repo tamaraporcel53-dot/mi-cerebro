@@ -1,0 +1,41 @@
+{
+ "nombre": "Remeras Personalizadas",
+ "carpeta": "Remeras Personalizadas LP - Agustin",
+ "subtitulo": "La Plata",
+ "instagram": "remeraspersonalizadas.laplata",
+ "estilo": "moderno",
+ "colores": {"primario": "#1F4E5F", "oscuro": "#12323E", "fondo": "#FFFFFF", "fondo2": "#EEF2F3", "texto": "#1B2A30"},
+ "logo": "perfil.jpg",
+ "descripcion": "Remeras personalizadas en La Plata con tu imagen, frase o logo. Pedidos por WhatsApp.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Remeras personalizadas · La Plata",
+  "titulo": "Mandanos tu idea y la hacemos *remera*",
+  "texto": "Estampamos la imagen, la frase o el logo que quieras: para recibidos, para regalar o para tu emprendimiento.",
+  "foto": "p09.jpg", "foto_alt": "Remera con estampa de la UNLP",
+  "foto2": "p16.jpg", "foto2_alt": "Remera Decime licenciada amor",
+  "chips": ["Recibidos", "Regalos", "UNLP", "Emprendimientos"]
+ },
+ "servicios_titulo": "¿Qué remera *buscás?*",
+ "servicios_texto": "Elegí una opción y armá tu pedido: te respondemos por WhatsApp.",
+ "servicios": [
+  {"nombre": "Para recibidos", "texto": "Con tu carrera y la frase que quieras para el gran día.", "foto": "mercibi.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Para la familia", "texto": "La mamá, el papá, la hermana: una para cada uno.", "foto": "p12.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "De tu profesión", "texto": "Diseños con tu profesión y tu frase.", "foto": "p11.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "UNLP", "texto": "Remeras y buzos para estudiantes de la UNLP.", "foto": "p09.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Con tu frase o foto", "texto": "La imagen o la frase que se te ocurra.", "foto": "p14.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Con tu logo", "texto": "Logo adelante y atrás, con las redes de tu emprendimiento.", "foto": "logo-tu.jpg", "precio": "Consultá", "precio_detalle": "Precio"}
+ ],
+ "galeria_titulo": "Remeras que *ya hicimos*",
+ "galeria": ["p11.jpg", "p16.jpg", "mercibi.jpg", "p12.jpg", "p14.jpg", "p09.jpg"],
+ "visita_titulo": "Hablemos de *tu remera*",
+ "datos_contacto": [["WhatsApp", "221 576-7530"], ["Instagram", "@remeraspersonalizadas.laplata"], ["Zona", "La Plata"], ["Pagos", "Efectivo, Cuenta DNI, Mercado Pago o transferencia"]],
+ "reserva": "whatsapp",
+ "whatsapp": "5492215767530",
+ "saludo": "¡Hola!",
+ "texto_reservar": "Hacer mi pedido",
+ "reserva_titulo": "Armá tu *pedido*",
+ "reserva_texto": "Completá estos datos y el pedido llega armado por WhatsApp. La imagen la mandás en el mismo chat.",
+ "pie": "Remeras Personalizadas · La Plata · WhatsApp 221 576-7530",
+ "mensaje": ""
+}

@@ -11,6 +11,7 @@ body{display:flex;align-items:center;justify-content:center}
 <body>
 <script>
 var q=new URLSearchParams(location.search), modo=q.get("modo")||"tel", sec=q.get("sec");
+if(q.get("fondo")){document.documentElement.style.background=document.body.style.background="#"+q.get("fondo")}
 var caja=document.createElement("div");caja.className=modo;
 var f=document.createElement("iframe");f.src=(q.get("pag")||"beautyco")+"/index.html";caja.appendChild(f);document.body.appendChild(caja);
 f.addEventListener("load",function(){
