@@ -509,3 +509,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-14 · @remeraspersonalizadas.laplata (Agustín) CONTESTÓ (según Tamy): gracias, lo mira tranquilo y "quizás para el año próximo lo hacemos". INTERÉS FUTURO. Respuesta de cierre armada, SIN CONFIRMAR ENVÍO. No insistir; la muestra queda guardada.
 - 2026-12-14 · Agustín (@remeraspersonalizadas.laplata): respuesta de cierre MANDADA (Tamy confirmó). Retomar recién a fines de enero/febrero 2027 si Tamy quiere.
 - 2026-12-14 · Mónica (@theskinatelier.ml): mensaje con la lista de lo que falta (otros tratamientos, WhatsApp 11 6115-2701 a confirmar, dirección, horarios, fotos) armado, SIN CONFIRMAR ENVÍO.
+- 2026-12-14 · Mónica (@theskinatelier.ml): CONFIRMÓ el WhatsApp de turnos: 11 6115-2701 (ya estaba en la página).
