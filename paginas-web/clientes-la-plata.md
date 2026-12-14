@@ -511,3 +511,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-14 · Mónica (@theskinatelier.ml): mensaje con la lista de lo que falta (otros tratamientos, WhatsApp 11 6115-2701 a confirmar, dirección, horarios, fotos) armado, SIN CONFIRMAR ENVÍO.
 - 2026-12-14 · Mónica (@theskinatelier.ml): CONFIRMÓ el WhatsApp de turnos: 11 6115-2701 (ya estaba en la página).
 - 2026-12-14 · Mónica (@theskinatelier.ml): PAGÓ LA SEÑA, $75.000 de $150.000 (según Tamy). Resta $75.000 al entregar. Las 48 h corren desde que mande todo el material. Agradecimiento armado, SIN CONFIRMAR ENVÍO.
+- 2026-12-14 · Mónica (@theskinatelier.ml): Tamy le avisó por audio que cuanto antes pase el material, antes se entrega. Meta de entrega: jueves 2026-12-17 si completa el martes. La foto de ella llega entre 2026-12-14 y 2026-12-15 (quiere hacerse una; Tamy le sugirió la de perfil).
