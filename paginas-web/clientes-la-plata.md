@@ -485,3 +485,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-14 · @almacen.de.picadas, @lasalumeria_tiendadepicadas, @lavianderiasaludable, @adosfuegos_lp y @latoscana.pastas · MANDÓ las 5 (Tamy confirmó).
 - 2026-12-14 · @almacen.de.picadas CONTESTÓ: "por el momento te agradezco, pero quiero saber el precio". Respuesta armada con los dos planes ($150.000 / $190.000), 50/50 y oferta de muestra gratis; según Tamy ("ya mande a todos"), enviada. Esperando respuesta; si acepta, armar la muestra.
 - 2026-12-14 · @chicadelasgalletas CONTESTÓ: "por el momento no, te voy a tener en cuenta igualmente para más adelante". INTERÉS FUTURO, no escribirle más. Respuesta corta de cierre armada, SIN ENVIAR.
+- 2026-12-14 (tarde) · OTROS RUBROS La Plata (pedido de Tamy: más clientes). Vistos hoy, sin web propia a la vista. Las 5 SIN ENVIAR, DM armados:
+  - @sg.decohogar (Silvia, Los Hornos; velas, difusores, souvenirs, box; 2.155 seg.; post 2026-12-13; sin link).
+  - @remeraspersonalizadas.laplata (remeras personalizadas; 5.839 seg.; post 2026-12-14; solo WhatsApp).
+  - @amadea.showroom (ropa mujer, local 9 e/ 58 y 59; 74,6 mil seg.; post 2026-12-13; link a TikTok).
+  - @laflorestalaplata (florería, 38 esq. 9; 14 mil seg.; último post visto 2026-11-24; solo WhatsApp).
+  - @laplatadesign (muebles a medida; 8.243 seg.; post 2026-12-07; WhatsApp + 1 link que no se ve sin sesión, sin confirmar si es web).
+  - Descartadas: @monocarpintero, @kimaralaplata, @mateando.lp, @bazaryco.lp y @animalesbarberialp (ya tienen web o turnero), @arteplantas_ (teléfono de Misiones), @venus.velas y @perroalagua_ (sin publicar desde 2021). Reserva: @floresdelplata (último post 2026-10-11).
