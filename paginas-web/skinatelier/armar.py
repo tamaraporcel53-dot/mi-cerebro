@@ -71,7 +71,7 @@ out.mkdir(parents=True, exist_ok=True)
 (out / 'pagina-TheSkinAtelier.html').write_text(g.archivo_unico(s, B / 'skinatelier/img'), encoding='utf-8')
 sv = g.servidor()
 try:
-    for f, m, sec, y in (('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 0), ('3-higienes-mas', 'tel', 'servicios', 640), ('compu-higienes', 'compu', 'servicios', 0)):
+    for f, m, sec, y in (('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 0), ('3-higienes-mas', 'tel', 'servicios', 640), ('4-mi-atelier', 'tel', 'trabajos', 0), ('5-otros', 'tel', 'trabajos', -700), ('6-contacto', 'tel', 'visitanos', 330), ('compu-atelier', 'compu', 'trabajos', 0), ('compu-higienes', 'compu', 'servicios', 0)):
         g.captura(str(out / (f + '.png')), 'skinatelier&fondo=E9EDE3', m, sec, y)
 finally:
     sv.shutdown()

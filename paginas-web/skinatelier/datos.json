@@ -63,19 +63,20 @@
   {
    "nombre": "Spa corporal",
    "texto": "Técnicas de spa para el cuerpo, como los baños de pies de medicina tradicional china.",
-   "foto": "p12.jpg",
+   "foto": "pies.jpg",
    "precio": "Consultá",
-   "precio_detalle": "Precio"
+   "precio_detalle": "Precio",
+   "posicion": "50% 70%"
   }
  ],
  "galeria_titulo": "Mi *atelier*",
  "galeria": [
+  "gabinete.jpg",
   "v03.jpg",
-  "v05.jpg",
+  "pies.jpg",
+  "bandeja.jpg",
   "v11.jpg",
-  "p10.jpg",
-  "v14.jpg",
-  "v06.jpg"
+  "rodillo.jpg"
  ],
  "sobre": {
   "menu": "Sobre mí",
@@ -102,7 +103,7 @@
    "@theskinatelier.ml"
   ]
  ],
- "foto_local": "v14.jpg",
+ "foto_local": "gabinete.jpg",
  "reserva": "whatsapp",
  "whatsapp": "5491161152701",
  "saludo": "¡Hola Mónica!",
