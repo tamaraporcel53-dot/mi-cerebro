@@ -83,3 +83,4 @@
 - 2026-12-10 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
 - 2026-12-11 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
 - 2026-12-12 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró)
+- 2026-12-14 · Cola orgánica vacía · sin videos no se publica (FB: los 22 de la cola ya salieron, el último Y03 el 2026-12-07 10:38; IG: sigue el IG-BLOQUEO activo del 2026-11-22, no se entró). No se avisó a Edición por su pedido del 2026-12-09
