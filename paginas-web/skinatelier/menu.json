@@ -1,0 +1,19 @@
+[
+ {"nombre": "Higiene facial profunda",
+  "texto": "Afina, oxigena e hidrata la piel. Ideal si tenés los poros tapados, la piel opaca, puntos negros o quistes de milium.",
+  "incluye": ["Preparación de la piel", "Exfoliación enzimática", "Microdermoabrasión", "Extracción de puntos negros y quistes de milium", "Descongestión", "Máscara final", "Protector solar"],
+  "duracion": "1 h 30 min", "precio": 47000},
+ {"nombre": "Higiene profunda con peeling químico",
+  "texto": "Suma ácidos específicos. Para poros dilatados, manchas, marcas de acné, puntos negros, cicatrices y arrugas finas.",
+  "incluye": ["Higiene profunda completa", "Aplicación de ácidos", "Máscara descongestiva", "Protector solar"],
+  "duracion": "1 h 30 min", "precio": 52000},
+ {"nombre": "Higiene profunda con dermaplaning",
+  "texto": "Afina, elimina células muertas y vello, y deja la piel lista para absorber cualquier activo. Ideal para pieles apagadas, ásperas, con vello o pelusa.",
+  "incluye": ["Preparación de la piel", "Exfoliación enzimática", "Máscara queratolítica", "Dermaplaning", "Extracciones", "Máscara descongestiva", "Máscara final", "Producto final y protector solar"],
+  "duracion": "1 h 30 min", "precio": 50000},
+ {"nombre": "Higiene facial K-Beauty",
+  "texto": "Una sesión inspirada en los rituales de la cosmética coreana, con productos COSRX, Anua, SKIN1004 y Medicube, entre otros.",
+  "incluye": ["Doble limpieza con oshibori (toallas tibias)", "Masaje oriental para incorporar activos", "Exfoliación y extracciones", "Microdermoabrasión", "Sheet mask antioxidante y revitalizante", "Esencia, sérum y protector solar"],
+  "duracion": "1 h 30 min", "precio": 52000,
+  "extra": {"nombre": "K-Beauty con dermaplaning", "etiqueta": "Con dermaplaning", "precio": 55000}}
+]
