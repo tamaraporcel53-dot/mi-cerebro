@@ -466,3 +466,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-14 · Meli (@nailsconmeli_) CONTESTÓ: por ahora prefiere quedarse con lo que tiene. CERRADA, no escribirle más; la muestra queda hecha por si vuelve sola. Respuesta amable de cierre armada, SIN ENVIAR.
 - 2026-12-14 · @bloombyk.ar (Bloom by K, manicura, pedicura, nail art, depilación definitiva, faciales, cejas, pestañas, masajes y reflexología; ~290 seguidores, 39 posts, activa: post del 2026-12-13). Saca turnos por agendamas.app/bloombyk-app. Zona y nombre no figuran en la bio. DM armado enfocado en tener todos los servicios ordenados en un link, sin reemplazar la agenda. SIN ENVIAR.
 - 2026-12-14 · @bernardabeauty_: Tamy pidió volver a escribirle (no contestó el 2026-12-08). Sigue activa (video del 2026-12-13). Mensaje armado avisando que la muestra ya está hecha y preguntando si se la manda. SIN ENVIAR. Después no se insiste más.
+- 2026-12-14 · PASTELERÍAS La Plata (pedido de Tamy: 5 sin página). Datos vistos en el perfil hoy; ninguna muestra web propia en la bio. Las 5 SIN ENVIAR, DM armados:
+  - @dulcelolacb (Nadia, City Bell; tortas decoradas y mesas dulces; 8.876 seg.; último video 2026-12-12; sin ningún link, teléfono en la bio).
+  - @convidartepasteleria (Lucía, City Bell; tortas, box y mesas dulces; 3.336 seg.; post 2026-12-12; sin link, teléfono en la bio).
+  - @calisweet.lp (Abi, La Plata; pastelería a pedido; 7.963 seg.; video 2026-12-10; solo WhatsApp con catálogo).
+  - @chicadelasgalletas (nombre no figura; galletas, cupcakes y tortas temáticas; 8.059 seg.; video 2026-12-13; solo WhatsApp).
+  - @tiapatoo (Patricia Reigemborn; tortas, alfajores, postres; 2.803 seg.; video 2026-12-09; el link es a reseñas de Google).
+  - De reserva: @canela.tortas.laplata (Flor, link a YouTube), @postresdelagula (22 mil, tiene 3 links sin ver). Descartadas: @atpasteleria (tiene web, sin publicar desde 2022), @butterandflour_bakery (tiene blog). Ejemplo para mostrar el rubro: muestra Dulce Flor, NO mostrar sin permiso de Yesica.
