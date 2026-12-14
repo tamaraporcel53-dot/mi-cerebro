@@ -473,3 +473,12 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @chicadelasgalletas (nombre no figura; galletas, cupcakes y tortas temáticas; 8.059 seg.; video 2026-12-13; solo WhatsApp).
   - @tiapatoo (Patricia Reigemborn; tortas, alfajores, postres; 2.803 seg.; video 2026-12-09; el link es a reseñas de Google).
   - De reserva: @canela.tortas.laplata (Flor, link a YouTube), @postresdelagula (22 mil, tiene 3 links sin ver). Descartadas: @atpasteleria (tiene web, sin publicar desde 2022), @butterandflour_bakery (tiene blog). Ejemplo para mostrar el rubro: muestra Dulce Flor, NO mostrar sin permiso de Yesica.
+- 2026-12-14 · @dulcelolacb, @convidartepasteleria, @calisweet.lp, @chicadelasgalletas y @tiapatoo · MANDÓ las 5 (Tamy confirmó). Sin seguimiento: se espera a que escriban.
+- 2026-12-14 · GASTRONOMÍA La Plata (pedido de Tamy: 5 sin página). Vistos hoy, los links de bio llevan a WhatsApp, sin web propia a la vista. SIN ENVIAR, DM armados:
+  - @lavianderiasaludable (La Vianderia, viandas saludables, local 11 y 59; 6.300 seg.; post 2026-12-13).
+  - @almacen.de.picadas (Parque Castelli; picadas, envíos todos los días; 49,3 mil seg.; post 2026-12-14; destacada Fiestas).
+  - @lasalumeria_tiendadepicadas (Picadas Premium, La Plata; envíos 18 a 20; 17,8 mil seg.; post 2026-12-08).
+  - @adosfuegos_lp (A Dos Fuegos; ternera y bondiola braseada, sánguches, eventos; 7.761 seg.; post 2026-12-08).
+  - @okuisushi (Okui Sushi, 18 n.º 3012 esq. 502, Gonnet; 5.304 seg.; último post propio 2026-10-18, menos activo; Linktree con WhatsApp y redes, sin menú).
+  - Descartadas: @sleventos_ok (tiene web), Lo de Chicha, Vita y Bahía (sin publicar hace rato), Minuto Cocina (Bahía Blanca), Mingo y METAS (perfil no disponible).
+- 2026-12-14 · CAMBIO gastronomía: la 5.ª es @latoscana.pastas (La Toscana, fábrica de pastas, La Plata, desde 2012; envíos a toda la ciudad; 3.490 seg.; post 2026-12-13; solo WhatsApp). @okuisushi queda de RESERVA. Nota: almacendepicadas.com.ar existe pero es de otra ciudad (teléfono 297), no de @almacen.de.picadas. SIN ENVIAR.
