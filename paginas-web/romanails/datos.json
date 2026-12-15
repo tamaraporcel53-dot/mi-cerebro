@@ -1,0 +1,45 @@
+{
+ "nombre": "Roma Nails",
+ "carpeta": "Roma Nails - arte en uñas",
+ "subtitulo": "Arte en uñas",
+ "instagram": "romanails.dc",
+ "estilo": "retro",
+ "colores": {"primario": "#E6378A", "oscuro": "#2A1420", "fondo": "#FFF7FA", "fondo2": "#FFE0EE", "texto": "#2A1420"},
+ "logo": "p03.jpg",
+ "descripcion": "Roma Nails: arte en uñas en Santa Fe. Diseños pintados a mano, personajes, glitter y reflectivos. Cursos y talleres presenciales y virtuales.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Arte en uñas · Santa Fe",
+  "titulo": "Uñitas lindas, *chismecito y mate*",
+  "texto": "Diseños pintados a mano, tus personajes favoritos, glitter y reflectivos. Elegí tu estilo, pedí tu turno y vení a pasarla lindo.",
+  "foto": "p02.jpg", "foto_alt": "Uñas con personajes pintados a mano",
+  "foto2": "p01.jpg", "foto2_alt": "Nail art de calaveras",
+  "chips": ["Nail art a mano", "Personajes", "Glitter", "Cursos"]
+ },
+ "servicios_titulo": "Elegí tus *uñitas*",
+ "servicios_texto": "Tocá el que te guste y pedí tu turno en un toque.",
+ "servicios": [
+  {"nombre": "Nail art a mano alzada", "texto": "Diseños pintados a mano, uña por uña: flores, mariposas, lo que imagines.", "foto": "p03.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Personajes y temáticas", "texto": "Sirenitas, calaveras, Navidad: tus personajes favoritos en tus uñas.", "foto": "p02.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Glitter y reflectivos", "texto": "Brillo que se nota de lejos, con los nuevos reflectivos.", "foto": "v07.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Delicadas y francesitas", "texto": "Tonos suaves y detalles finitos, para llevar todos los días.", "foto": "p11.jpg", "precio": "Consultá", "precio_detalle": "Precio"}
+ ],
+ "galeria_titulo": "Mis *trabajos*",
+ "galeria": ["p01.jpg", "p02.jpg", "p03.jpg", "p10.jpg", "p11.jpg", "v07.jpg"],
+ "sobre": {
+  "menu": "Sobre mí", "eyebrow": "Sobre mí",
+  "titulo": "Hola nenitaaa, soy *Roma*",
+  "textos": ["Hago arte en uñas: diseños pintados a mano, personajes, glitter y todo lo que se te ocurra. En mi espacio te esperan uñitas lindas, chismecito y mate.",
+             "También doy cursos y talleres, presenciales y virtuales, para que aprendas a pintar las tuyas o a trabajar de esto."],
+  "foto": "p10.jpg"
+ },
+ "visita_titulo": "Te espero en *mi espacio*",
+ "datos_contacto": [["Dirección", "Av. San Martín 3082 (Santa Fe)"], ["Turnos online", "agendam.com.ar/RomaNails"], ["Instagram", "@romanails.dc"]],
+ "reserva": "whatsapp",
+ "whatsapp": "",
+ "saludo": "¡Hola Roma!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Elegí el diseño, el día y el horario. El pedido te llega armado por WhatsApp.",
+ "pie": "Roma Nails · Arte en uñas · Av. San Martín 3082 (Santa Fe) · @romanails.dc",
+ "mensaje": ""
+}
