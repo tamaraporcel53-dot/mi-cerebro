@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Títeres de dedo — Pinocho</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: "Comic Sans MS", "Segoe UI", sans-serif; margin: 0; color: #333; }
+  .hoja { width: 190mm; margin: 0 auto; }
+  h1 { font-size: 16pt; text-align: center; margin: 0 0 1mm; }
+  .sub { text-align: center; font-size: 9pt; margin: 0 0 5mm; color: #666; }
+  .grilla { display: grid; grid-template-columns: repeat(3, 40mm); gap: 8mm 14mm; justify-content: center; }
+  .titere { width: 40mm; height: 58mm; border: 0.5mm dashed #999; border-radius: 6mm; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 1.5mm; }
+  .titere svg { width: 36mm; height: 49mm; }
+  .nombre { font-size: 9pt; font-weight: bold; margin-top: -1mm; }
+  h2 { font-size: 11pt; text-align: center; margin: 8mm 0 1mm; }
+  .tiras { display: grid; grid-template-columns: repeat(3, 58mm); gap: 4mm 5mm; justify-content: center; }
+  .tira { width: 58mm; height: 14mm; border: 0.5mm dashed #999; border-radius: 1mm; display: flex; font-size: 7pt; color: #888; }
+  .tira div { display: flex; align-items: center; justify-content: center; text-align: center; }
+  .tira .pega { width: 12mm; background: #eee; border-right: 0.3mm dotted #aaa; }
+  .tira .cuerpo { flex: 1; }
+  .pasos { font-size: 8.5pt; margin: 6mm 6mm 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <h1>Títeres de dedo de Pinocho</h1>
+  <p class="sub">Recortá por la línea punteada de cada tarjeta</p>
+
+  <div class="grilla">
+
+    <!-- PINOCHO -->
+    <div class="titere" style="background:#FFF4D6">
+      <svg viewBox="0 0 100 140" stroke="#3a2a1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- piernas -->
+        <rect x="40" y="112" width="7" height="18" fill="#E3B27E"/>
+        <rect x="53" y="112" width="7" height="18" fill="#E3B27E"/>
+        <ellipse cx="41" cy="132" rx="8" ry="4" fill="#C0392B"/>
+        <ellipse cx="59" cy="132" rx="8" ry="4" fill="#C0392B"/>
+        <!-- pantalón -->
+        <path d="M36 98 H64 V114 H52 V108 H48 V114 H36 Z" fill="#C0392B"/>
+        <!-- brazos -->
+        <path d="M36 82 L25 102" stroke-width="6" stroke="#3a2a1a"/>
+        <path d="M36 82 L25 102" stroke-width="3.5" stroke="#E3B27E"/>
+        <path d="M64 82 L75 102" stroke-width="6" stroke="#3a2a1a"/>
+        <path d="M64 82 L75 102" stroke-width="3.5" stroke="#E3B27E"/>
+        <circle cx="24" cy="104" r="4" fill="#E3B27E"/>
+        <circle cx="76" cy="104" r="4" fill="#E3B27E"/>
+        <!-- camisa -->
+        <rect x="34" y="76" width="32" height="26" rx="6" fill="#4CAF50"/>
+        <circle cx="50" cy="86" r="1.6" fill="#fff"/>
+        <circle cx="50" cy="94" r="1.6" fill="#fff"/>
+        <!-- moño -->
+        <path d="M50 77 L42 72 L42 82 Z M50 77 L58 72 L58 82 Z" fill="#2E86DE"/>
+        <!-- cabeza -->
+        <circle cx="50" cy="50" r="24" fill="#E3B27E"/>
+        <!-- pelo -->
+        <path d="M27 48 Q24 40 30 38 M73 48 Q76 40 70 38" fill="none" stroke-width="3"/>
+        <!-- nariz larga -->
+        <path d="M66 52 L93 49 Q96 51 93 54 L66 58 Z" fill="#E3B27E"/>
+        <!-- ojos -->
+        <ellipse cx="42" cy="47" rx="5" ry="6" fill="#fff"/>
+        <ellipse cx="58" cy="47" rx="5" ry="6" fill="#fff"/>
+        <circle cx="43" cy="48" r="2.6" fill="#3a2a1a" stroke="none"/>
+        <circle cx="59" cy="48" r="2.6" fill="#3a2a1a" stroke="none"/>
+        <path d="M37 39 Q42 36 46 39 M54 39 Q58 36 63 39" fill="none"/>
+        <!-- cachetes y boca -->
+        <circle cx="35" cy="57" r="4" fill="#F28B82" stroke="none" opacity="0.8"/>
+        <circle cx="64" cy="60" r="3.5" fill="#F28B82" stroke="none" opacity="0.8"/>
+        <path d="M42 62 Q49 69 56 63" fill="none"/>
+        <!-- gorro cónico -->
+        <path d="M25 37 Q50 26 75 37 L58 4 Q55 1 52 4 Z" fill="#E74C3C"/>
+        <path d="M25 37 Q50 26 75 37" fill="none" stroke-width="4" stroke="#F1C40F"/>
+        <circle cx="55" cy="4" r="3.5" fill="#F1C40F"/>
+      </svg>
+      <div class="nombre">Pinocho</div>
+    </div>
+
+    <!-- GEPPETTO -->
+    <div class="titere" style="background:#E8F1FB">
+      <svg viewBox="0 0 100 140" stroke="#3a2a1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- piernas -->
+        <rect x="38" y="112" width="10" height="18" fill="#5D6D7E"/>
+        <rect x="52" y="112" width="10" height="18" fill="#5D6D7E"/>
+        <ellipse cx="41" cy="132" rx="9" ry="4" fill="#6E4B2A"/>
+        <ellipse cx="59" cy="132" rx="9" ry="4" fill="#6E4B2A"/>
+        <!-- brazos -->
+        <rect x="23" y="80" width="10" height="24" rx="5" fill="#AED6F1"/>
+        <rect x="67" y="80" width="10" height="24" rx="5" fill="#AED6F1"/>
+        <circle cx="28" cy="106" r="5" fill="#F5CBA7"/>
+        <circle cx="72" cy="106" r="5" fill="#F5CBA7"/>
+        <!-- cuerpo: camisa + delantal -->
+        <rect x="32" y="74" width="36" height="42" rx="8" fill="#AED6F1"/>
+        <path d="M38 84 H62 V116 H38 Z" fill="#A0522D"/>
+        <rect x="44" y="96" width="12" height="9" rx="1" fill="#8B4513"/>
+        <path d="M38 84 L34 76 M62 84 L66 76" fill="none" stroke="#A0522D" stroke-width="3"/>
+        <!-- cabeza -->
+        <circle cx="50" cy="50" r="23" fill="#F5CBA7"/>
+        <!-- pelo blanco a los costados -->
+        <path d="M27 54 Q20 44 28 34 Q32 44 32 52 Z" fill="#fff"/>
+        <path d="M73 54 Q80 44 72 34 Q68 44 68 52 Z" fill="#fff"/>
+        <!-- gorrito -->
+        <path d="M30 34 Q50 14 70 34 Z" fill="#C0392B"/>
+        <rect x="28" y="31" width="44" height="6" rx="3" fill="#922B21"/>
+        <!-- anteojos -->
+        <circle cx="42" cy="49" r="6" fill="#fff"/>
+        <circle cx="58" cy="49" r="6" fill="#fff"/>
+        <path d="M48 49 H52" fill="none"/>
+        <circle cx="42" cy="50" r="2.3" fill="#3a2a1a" stroke="none"/>
+        <circle cx="58" cy="50" r="2.3" fill="#3a2a1a" stroke="none"/>
+        <!-- cejas -->
+        <path d="M36 41 Q42 38 47 41 M53 41 Q58 38 64 41" fill="none" stroke="#999" stroke-width="3"/>
+        <!-- nariz -->
+        <ellipse cx="50" cy="57" rx="4.5" ry="4" fill="#F0A882"/>
+        <!-- bigote -->
+        <path d="M50 61 Q40 58 33 66 Q41 69 50 64 Q59 69 67 66 Q60 58 50 61 Z" fill="#fff"/>
+        <!-- sonrisa -->
+        <path d="M45 68 Q50 72 55 68" fill="none"/>
+        <circle cx="34" cy="58" r="3" fill="#F28B82" stroke="none" opacity="0.7"/>
+        <circle cx="66" cy="58" r="3" fill="#F28B82" stroke="none" opacity="0.7"/>
+      </svg>
+      <div class="nombre">Geppetto</div>
+    </div>
+
+    <!-- GRILLO -->
+    <div class="titere" style="background:#EAF7E1">
+      <svg viewBox="0 0 100 140" stroke="#2b3a1a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- patas de salto -->
+        <path d="M36 104 L18 92 L22 132" fill="none" stroke-width="5" stroke="#2b3a1a"/>
+        <path d="M36 104 L18 92 L22 132" fill="none" stroke-width="2.5" stroke="#7DCE5A"/>
+        <path d="M64 104 L82 92 L78 132" fill="none" stroke-width="5" stroke="#2b3a1a"/>
+        <path d="M64 104 L82 92 L78 132" fill="none" stroke-width="2.5" stroke="#7DCE5A"/>
+        <ellipse cx="20" cy="133" rx="6" ry="3" fill="#4E8A2E"/>
+        <ellipse cx="80" cy="133" rx="6" ry="3" fill="#4E8A2E"/>
+        <!-- cuerpo -->
+        <ellipse cx="50" cy="102" rx="17" ry="24" fill="#7DCE5A"/>
+        <ellipse cx="50" cy="106" rx="9" ry="15" fill="#C8F0A8"/>
+        <path d="M43 100 H57 M42 108 H58 M44 116 H56" fill="none" stroke="#7DCE5A"/>
+        <!-- bracitos -->
+        <path d="M34 92 Q24 98 28 108" fill="none" stroke-width="4"/>
+        <path d="M66 92 Q76 98 72 108" fill="none" stroke-width="4"/>
+        <!-- antenas -->
+        <path d="M43 36 Q36 16 22 10" fill="none"/>
+        <path d="M57 36 Q64 16 78 10" fill="none"/>
+        <circle cx="22" cy="10" r="3" fill="#7DCE5A"/>
+        <circle cx="78" cy="10" r="3" fill="#7DCE5A"/>
+        <!-- cabeza -->
+        <circle cx="50" cy="56" r="22" fill="#7DCE5A"/>
+        <!-- galerita -->
+        <rect x="38" y="22" width="24" height="16" rx="2" fill="#333"/>
+        <rect x="32" y="36" width="36" height="5" rx="2.5" fill="#333"/>
+        <rect x="38" y="31" width="24" height="4" fill="#E74C3C" stroke="none"/>
+        <!-- ojos grandes -->
+        <ellipse cx="41" cy="54" rx="7" ry="8" fill="#fff"/>
+        <ellipse cx="59" cy="54" rx="7" ry="8" fill="#fff"/>
+        <circle cx="42" cy="55" r="3.5" fill="#2b3a1a" stroke="none"/>
+        <circle cx="58" cy="55" r="3.5" fill="#2b3a1a" stroke="none"/>
+        <circle cx="43" cy="53.5" r="1.2" fill="#fff" stroke="none"/>
+        <circle cx="59" cy="53.5" r="1.2" fill="#fff" stroke="none"/>
+        <!-- boca -->
+        <path d="M42 66 Q50 73 58 66" fill="none"/>
+        <circle cx="33" cy="64" r="3" fill="#F28B82" stroke="none" opacity="0.7"/>
+        <circle cx="67" cy="64" r="3" fill="#F28B82" stroke="none" opacity="0.7"/>
+      </svg>
+      <div class="nombre">Grillo Parlante</div>
+    </div>
+
+    <!-- HADA AZUL -->
+    <div class="titere" style="background:#E6F4FA">
+      <svg viewBox="0 0 100 140" stroke="#2a2a3a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- pelo largo atrás -->
+        <path d="M26 50 Q22 84 30 96 L70 96 Q78 84 74 50 Z" fill="#3EC6C6"/>
+        <!-- vestido -->
+        <path d="M40 74 L60 74 L76 130 Q50 136 24 130 Z" fill="#5DADE2"/>
+        <path d="M30 122 Q50 128 70 122" fill="none" stroke="#fff" stroke-width="2"/>
+        <circle cx="42" cy="104" r="1.5" fill="#fff" stroke="none"/>
+        <circle cx="56" cy="112" r="1.5" fill="#fff" stroke="none"/>
+        <circle cx="48" cy="92" r="1.5" fill="#fff" stroke="none"/>
+        <circle cx="60" cy="98" r="1.2" fill="#fff" stroke="none"/>
+        <!-- brazos -->
+        <path d="M41 80 Q30 92 32 102" fill="none" stroke-width="5"/>
+        <path d="M41 80 Q30 92 32 102" fill="none" stroke-width="3" stroke="#FAD7C0"/>
+        <path d="M59 80 Q70 88 74 82" fill="none" stroke-width="5"/>
+        <path d="M59 80 Q70 88 74 82" fill="none" stroke-width="3" stroke="#FAD7C0"/>
+        <!-- varita -->
+        <path d="M74 82 L86 58" fill="none" stroke="#B9770E" stroke-width="2.5"/>
+        <path transform="translate(87,54)" d="M0 -9 L2.6 -3.6 L8.6 -2.8 L4.3 1.4 L5.3 7.3 L0 4.5 L-5.3 7.3 L-4.3 1.4 L-8.6 -2.8 L-2.6 -3.6 Z" fill="#F7DC6F"/>
+        <!-- cabeza -->
+        <circle cx="50" cy="52" r="20" fill="#FAD7C0"/>
+        <!-- flequillo -->
+        <path d="M30 50 Q30 28 50 28 Q70 28 70 50 Q62 38 54 42 Q50 34 44 40 Q36 38 30 50 Z" fill="#3EC6C6"/>
+        <!-- corona -->
+        <path d="M40 30 L42 21 L46 27 L50 18 L54 27 L58 21 L60 30 Z" fill="#F7DC6F"/>
+        <!-- ojos -->
+        <ellipse cx="43" cy="53" rx="3.5" ry="4.5" fill="#2a2a3a" stroke="none"/>
+        <ellipse cx="57" cy="53" rx="3.5" ry="4.5" fill="#2a2a3a" stroke="none"/>
+        <circle cx="44" cy="51.5" r="1.3" fill="#fff" stroke="none"/>
+        <circle cx="58" cy="51.5" r="1.3" fill="#fff" stroke="none"/>
+        <path d="M38 48 L36 46 M62 48 L64 46" fill="none" stroke-width="1.5"/>
+        <!-- boca y cachetes -->
+        <path d="M46 62 Q50 65 54 62" fill="none"/>
+        <circle cx="37" cy="60" r="3" fill="#F5A3B5" stroke="none" opacity="0.8"/>
+        <circle cx="63" cy="60" r="3" fill="#F5A3B5" stroke="none" opacity="0.8"/>
+      </svg>
+      <div class="nombre">Hada Azul</div>
+    </div>
+
+    <!-- ZORRO -->
+    <div class="titere" style="background:#FFEBDD">
+      <svg viewBox="0 0 100 140" stroke="#3a2214" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- cola -->
+        <path d="M66 112 Q92 106 90 80 Q84 94 66 100 Z" fill="#E67E22"/>
+        <path d="M90 80 Q88 90 82 94 Q86 84 86 78 Z" fill="#fff"/>
+        <!-- piernas -->
+        <rect x="39" y="112" width="8" height="18" fill="#E67E22"/>
+        <rect x="53" y="112" width="8" height="18" fill="#E67E22"/>
+        <ellipse cx="42" cy="132" rx="8" ry="4" fill="#3a2214"/>
+        <ellipse cx="58" cy="132" rx="8" ry="4" fill="#3a2214"/>
+        <!-- saco -->
+        <path d="M34 78 H66 L68 116 H32 Z" fill="#8E44AD"/>
+        <path d="M50 78 V116" fill="none"/>
+        <circle cx="46" cy="92" r="1.6" fill="#F7DC6F"/>
+        <circle cx="46" cy="102" r="1.6" fill="#F7DC6F"/>
+        <!-- brazos y bastón -->
+        <rect x="24" y="80" width="10" height="22" rx="5" fill="#8E44AD"/>
+        <rect x="66" y="80" width="10" height="22" rx="5" fill="#8E44AD"/>
+        <path d="M24 104 V132" fill="none" stroke="#6E4B2A" stroke-width="3"/>
+        <path d="M24 104 Q24 98 30 99" fill="none" stroke="#6E4B2A" stroke-width="3"/>
+        <circle cx="29" cy="104" r="4.5" fill="#E67E22"/>
+        <circle cx="71" cy="104" r="4.5" fill="#E67E22"/>
+        <!-- orejas -->
+        <path d="M30 44 L28 16 L48 32 Z" fill="#E67E22"/>
+        <path d="M70 44 L72 16 L52 32 Z" fill="#E67E22"/>
+        <path d="M32 36 L31 22 L42 31 Z M68 36 L69 22 L58 31 Z" fill="#3a2214" stroke="none"/>
+        <!-- cabeza -->
+        <path d="M26 46 Q26 28 50 28 Q74 28 74 46 Q74 62 50 74 Q26 62 26 46 Z" fill="#E67E22"/>
+        <!-- cachetes blancos -->
+        <path d="M30 52 Q40 56 50 74 Q36 68 30 52 Z M70 52 Q60 56 50 74 Q64 68 70 52 Z" fill="#fff"/>
+        <!-- ojos pícaros -->
+        <path d="M37 47 Q42 43 47 47 Q42 50 37 47 Z" fill="#fff"/>
+        <path d="M53 47 Q58 43 63 47 Q58 50 53 47 Z" fill="#fff"/>
+        <circle cx="43" cy="47" r="1.8" fill="#3a2214" stroke="none"/>
+        <circle cx="59" cy="47" r="1.8" fill="#3a2214" stroke="none"/>
+        <path d="M36 42 L46 44 M64 42 L54 44" fill="none"/>
+        <!-- nariz y sonrisa -->
+        <ellipse cx="50" cy="66" rx="4" ry="3" fill="#3a2214"/>
+        <path d="M44 60 Q50 63 56 60" fill="none"/>
+      </svg>
+      <div class="nombre">Zorro</div>
+    </div>
+
+    <!-- GATO -->
+    <div class="titere" style="background:#F0ECF7">
+      <svg viewBox="0 0 100 140" stroke="#2a2a2a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <!-- cola -->
+        <path d="M66 110 Q90 112 86 86" fill="none" stroke-width="8"/>
+        <path d="M66 110 Q90 112 86 86" fill="none" stroke-width="5" stroke="#95A5A6"/>
+        <!-- piernas -->
+        <rect x="39" y="112" width="8" height="18" fill="#95A5A6"/>
+        <rect x="53" y="112" width="8" height="18" fill="#95A5A6"/>
+        <ellipse cx="42" cy="132" rx="8" ry="4" fill="#2a2a2a"/>
+        <ellipse cx="58" cy="132" rx="8" ry="4" fill="#2a2a2a"/>
+        <!-- saco -->
+        <path d="M34 78 H66 L68 116 H32 Z" fill="#B9770E"/>
+        <path d="M50 78 V116" fill="none"/>
+        <circle cx="54" cy="92" r="1.6" fill="#333"/>
+        <circle cx="54" cy="102" r="1.6" fill="#333"/>
+        <!-- brazos y bastón -->
+        <rect x="24" y="80" width="10" height="22" rx="5" fill="#B9770E"/>
+        <rect x="66" y="80" width="10" height="22" rx="5" fill="#B9770E"/>
+        <path d="M76 104 V132" fill="none" stroke="#fff" stroke-width="3"/>
+        <path d="M76 104 V132" fill="none" stroke="#2a2a2a" stroke-width="1" stroke-dasharray="3 3"/>
+        <circle cx="29" cy="104" r="4.5" fill="#95A5A6"/>
+        <circle cx="71" cy="104" r="4.5" fill="#95A5A6"/>
+        <!-- orejas -->
+        <path d="M28 42 L30 18 L46 32 Z" fill="#95A5A6"/>
+        <path d="M72 42 L70 18 L54 32 Z" fill="#95A5A6"/>
+        <path d="M32 36 L33 24 L41 31 Z M68 36 L67 24 L59 31 Z" fill="#F5B7B1" stroke="none"/>
+        <!-- cabeza -->
+        <circle cx="50" cy="52" r="23" fill="#95A5A6"/>
+        <!-- anteojos oscuros -->
+        <circle cx="41" cy="49" r="7" fill="#222"/>
+        <circle cx="59" cy="49" r="7" fill="#222"/>
+        <path d="M48 49 H52" fill="none"/>
+        <path d="M38 46 L40 44" fill="none" stroke="#fff" stroke-width="1.5"/>
+        <path d="M56 46 L58 44" fill="none" stroke="#fff" stroke-width="1.5"/>
+        <!-- hocico -->
+        <ellipse cx="50" cy="63" rx="9" ry="6" fill="#fff"/>
+        <path d="M47 59 L53 59 L50 62 Z" fill="#F1948A"/>
+        <path d="M50 62 Q47 66 44 64 M50 62 Q53 66 56 64" fill="none" stroke-width="1.5"/>
+        <!-- bigotes -->
+        <path d="M40 62 L26 59 M40 65 L26 66 M60 62 L74 59 M60 65 L74 66" fill="none" stroke-width="1.2"/>
+      </svg>
+      <div class="nombre">Gato</div>
+    </div>
+
+  </div>
+
+  <h2>Tiras para el dedito</h2>
+  <p class="sub" style="margin-bottom:3mm">Recortá cada tira, cerrala en un anillo pegando la parte gris, y pegala atrás del títere</p>
+  <div class="tiras">
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Pinocho</div></div>
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Geppetto</div></div>
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Grillo Parlante</div></div>
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Hada Azul</div></div>
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Zorro</div></div>
+    <div class="tira"><div class="pega">pegar</div><div class="cuerpo">Gato</div></div>
+  </div>
+
+  <div class="pasos">
+    <b>Cómo armarlos:</b> imprimir en cartulina o papel grueso, al 100% (sin "ajustar a la página") ·
+    recortar cada tarjeta por la línea punteada · probar la tira en el dedito antes de pegar (si queda grande, se recorta un poco) ·
+    pegar el anillo atrás, en la mitad de abajo del títere.
+  </div>
+</div>
+</body>
+</html>
