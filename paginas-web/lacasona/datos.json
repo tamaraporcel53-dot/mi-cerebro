@@ -1,0 +1,46 @@
+{
+ "nombre": "La Casona",
+ "carpeta": "La Casona - lashes y cejas",
+ "subtitulo": "Lashes & Brows",
+ "instagram": "lacasonalashesbrows",
+ "estilo": "claro",
+ "colores": {"primario": "#C9768D", "oscuro": "#8E4A5E", "fondo": "#FFFFFF", "fondo2": "#FBEFF2", "texto": "#3A2A2F"},
+ "logo": "p08.jpg",
+ "descripcion": "La Casona, lashista certificada en City Bell: extensiones de pestañas, lifting y tinte, laminado y perfilado de cejas y capacitaciones.",
+ "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "hero": {
+  "antetitulo": "Lashista certificada · City Bell",
+  "titulo": "Pestañas y cejas *a tu medida*",
+  "texto": "Extensiones de pestañas, lifting y tinte, laminado y perfilado de cejas en mi studio de City Bell. Elegí tu servicio, mirá el precio y pedí tu turno.",
+  "foto": "p08.jpg", "foto_alt": "Pestañas hechas en La Casona",
+  "foto2": "v15.jpg", "foto2_alt": "Laminado de cejas",
+  "chips": ["Extensiones", "Lifting", "Laminado de cejas", "Capacitaciones"]
+ },
+ "servicios_titulo": "Servicios y *precios*",
+ "servicios_texto": "Elegí lo que te querés hacer y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {"nombre": "Extensiones de pestañas", "texto": "Pestaña por pestaña, con el volumen y el largo que van con tu mirada.", "foto": "p11.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Lifting y tinte de pestañas", "texto": "Tus pestañas naturales, curvadas y con color, sin extensiones.", "foto": "p18.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Laminado y perfilado de cejas", "texto": "Cejas prolijas, peinadas y con forma, que enmarcan tu cara.", "foto": "v15.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Capacitaciones", "texto": "Cursos avalados por lash trainer internacional, para que aprendas el oficio.", "foto": "v17.jpg", "precio": "Consultá fechas", "precio_detalle": "Próximas fechas"}
+ ],
+ "galeria_titulo": "Mis *trabajos*",
+ "galeria": ["p08.jpg", "p11.jpg", "p12.jpg", "p18.jpg", "v15.jpg", "v09.jpg"],
+ "sobre": {
+  "menu": "Sobre mí", "eyebrow": "Sobre mí",
+  "titulo": "Bienvenida a *La Casona*",
+  "textos": ["Soy lashista certificada y te atiendo en mi studio de City Bell, con tiempo y dedicación para cada clienta.",
+             "Además doy capacitaciones avaladas por lash trainer internacional. Y si querés sumar uñas, las encontrás en @lacasona.nails."],
+  "foto": "v13.jpg"
+ },
+ "visita_titulo": "Te espero en *City Bell*",
+ "datos_contacto": [["Zona", "City Bell, La Plata (studio)"], ["Instagram", "@lacasonalashesbrows"], ["Uñas", "@lacasona.nails"]],
+ "foto_local": "v17.jpg",
+ "reserva": "whatsapp",
+ "whatsapp": "",
+ "saludo": "¡Hola!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Elegí el servicio, el día y el horario. El pedido te llega armado por WhatsApp y te confirmo el turno.",
+ "pie": "La Casona · Lashes & Brows · City Bell · Uñas en @lacasona.nails",
+ "mensaje": ""
+}
