@@ -140,3 +140,10 @@ Valor : $45.000
 ## Aviso al principio (dicho por Tamy en la charla, 2026-12-16 ~21 h, de memoria: el papel se perdió)
 
 Mónica quiere que al principio diga que todos los tratamientos incluyen cara, cuello y escote, el armado de rutina, y que todos los tratamientos son personalizados. (Texto exacto sin confirmar.)
+
+## Sobre mí (pegado por Tamy, 2026-12-16 ~21 h, texto de Mónica)
+
+Soy Monica Ludueña 
+Me recibí de cosmetologa 2001 y cosmiatra  en el año 2003
+
+Tamy: Mónica dijo que lo que pusimos le gustó, que está perfecto; agregar solo eso. (El recuadro de Tratamientos queda como está.)
