@@ -561,3 +561,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-16 Mónica 3er envío: horarios (L-V 9/11/14/16/18 h, sáb 9/11/14/16 h), corrección 'peeling epidérmicos', microneedling dermapen SIN precio. Faltan: precio skin glow y microneedling, faciales/head spa, sobre mí, video espuma/foto brillo.
 - 2026-12-16 Mónica 4to envío: microneedling dermapen $55.000 1h; Exopeel $62.000 1h15; Peeling mitocondrial $70.000 1h15. Faltan: precio skin glow, faciales/head spa, sobre mí, video espuma/foto brillo.
 - 2026-12-16 Mónica mandó foto antes/después de sesión de microneedling → RAW/clientes/skinatelier-fotos/microneedling-antes-despues.webp (va en la tarjeta de microneedling).
+- 2026-12-16 Mónica mandó video de higiene de espalda → RAW/clientes/skinatelier-fotos/higiene-espalda-video.mp4 (va en la tarjeta de higiene de espalda).
