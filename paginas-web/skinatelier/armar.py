@@ -5,6 +5,7 @@ B = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(B / 'fabrica'))
 import generar as g
 PLANILLA = ''
+CAPTURAS = [('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 230), ('3-peelings', 'tel', 'servicios', 2880), ('4-microneedling', 'tel', 'servicios', 4090), ('5-corporales', 'tel', 'servicios', 5810), ('6-antes-despues', 'tel', 'antes-despues', 0), ('7-sobre-mi', 'tel', 'nosotros', 0), ('8-horarios', 'tel', 'visitanos', 470), ('9-turno', 'tel', 'reservar', 0), ('compu-inicio', 'compu', None, 0), ('compu-tratamientos', 'compu', 'servicios', 0)]
 d = json.loads((B / 'skinatelier/datos.json').read_text(encoding='utf-8'))
 menu = json.loads((B / 'skinatelier/menu.json').read_text(encoding='utf-8'))
 d['servicios'] = [x for x in d['servicios'] if x['nombre'] != 'Limpieza facial profunda']
@@ -18,40 +19,65 @@ def r(a, b, todos=False):
 
 
 pesos = lambda n: '$' + f'{n:,}'.replace(',', '.')
-cards, ops = [], []
-for m in menu:
-    li = ''.join(f'<li>{g.e(x)}</li>' for x in m['incluye'])
-    ex = m.get('extra')
-    fila2 = f'<div class="fila"><span>{g.e(ex["etiqueta"])}</span><b data-precio="{g.e(ex["nombre"])}">{pesos(ex["precio"])}</b></div>' if ex else ''
-    cards.append(f'<article class="ses"><div class="dur">{g.e(m["duracion"])}</div><h3>{g.e(m["nombre"])}</h3><p>{g.e(m["texto"])}</p>'
-                 f'<details><summary>¿Qué incluye?</summary><ul>{li}</ul></details>'
-                 f'<div class="pie"><div class="fila"><span>Valor de la sesión</span><b data-precio="{g.e(m["nombre"])}">{pesos(m["precio"])}</b></div>{fila2}'
-                 f'<a class="btn btn-sm" href="#reservar" data-servicio="{g.e(m["nombre"])}">Pedir turno</a></div></article>')
-    ops.append(f'<option>{g.e(m["nombre"])}</option>')
-    if ex:
-        ops.append(f'<option>{g.e(ex["nombre"])}</option>')
-r('<div class="servs">', '<div class="bloque"><h3>Higienes faciales</h3><p>La base de toda piel sana: el punto de partida de todo tratamiento.</p></div>'
-  f'<div class="sesiones">{"".join(cards)}</div><div class="bloque"><h3>Otros tratamientos</h3></div><div class="servs">')
+html, ops = [], []
+for gr in menu:
+    cards = []
+    for m in gr['items']:
+        li = ''.join(f'<li>{g.e(x)}</li>' for x in m['incluye'])
+        ex = m.get('extra')
+        fila2 = f'<div class="fila"><span>{g.e(ex["etiqueta"])}</span><b data-precio="{g.e(ex["nombre"])}">{pesos(ex["precio"])}</b></div>' if ex else ''
+        if m.get('video'):
+            media = f'<div class="media"><video src="img/{m["video"]}" poster="img/{m["foto"]}" autoplay muted loop playsinline preload="metadata" aria-label="{g.e(m["nombre"])}"></video></div>'
+        elif m.get('foto'):
+            media = f'<div class="media"><img src="img/{m["foto"]}" alt="{g.e(m["nombre"])}" loading="lazy"></div>'
+        else:
+            media = ''
+        tags = (f'<span class="dur">{g.e(m["duracion"])}</span>' if m.get('duracion') else '') + (f'<span class="dur et">{g.e(m["etiqueta"])}</span>' if m.get('etiqueta') else '')
+        if m.get('precio'):
+            valor = f'<b data-precio="{g.e(m["nombre"])}">{pesos(m["precio"])}</b>'
+        else:
+            valor = f'<a class="consulta" href="#" data-consulta="el valor de {g.e(m["nombre"])}">Consultá</a>'
+        cards.append(f'<article class="ses">{media}<div class="cuerpo">' + (f'<div class="tags">{tags}</div>' if tags else '') + f'<h3>{g.e(m["nombre"])}</h3><p>{g.e(m["texto"])}</p>'
+                     f'<details><summary>¿Qué incluye?</summary><ul>{li}</ul></details>'
+                     f'<div class="pie"><div class="fila"><span>Valor de la sesión</span>{valor}</div>{fila2}'
+                     f'<a class="btn btn-sm" href="#reservar" data-servicio="{g.e(m["nombre"])}">Pedir turno</a></div></div></article>')
+        ops.append(f'<option>{g.e(m["nombre"])}</option>')
+        if ex:
+            ops.append(f'<option>{g.e(ex["nombre"])}</option>')
+    html.append(f'<div class="bloque"><h3>{g.e(gr["titulo"])}</h3><p>{g.e(gr["texto"])}</p></div><div class="sesiones">{"".join(cards)}</div>')
+r('<div class="servs">', ''.join(html) + '<div class="bloque"><h3>Más tratamientos</h3><p>Consultame por estos tratamientos y te paso el detalle.</p></div><div class="servs">')
 r('<select id="r-serv">', '<select id="r-serv">' + ''.join(ops))
-r('¿Qué te querés hacer?', '¿Qué sesión querés?')
-r('<span class="eyebrow">Servicios</span>', '<span class="eyebrow">Sesiones</span>')
-r('Ver servicios</a>', 'Ver sesiones</a>')
-r('<a href="#servicios">Servicios</a>', '<a href="#servicios">Sesiones</a>', todos=True)
+r('¿Qué te querés hacer?', '¿Qué tratamiento querés?')
+r('<span class="eyebrow">Servicios</span>', '<span class="eyebrow">Tratamientos</span>')
+r('Ver servicios</a>', 'Ver tratamientos</a>')
+r('<a href="#servicios">Servicios</a>', '<a href="#servicios">Tratamientos</a>', todos=True)
+r('Así llegaron y así se fueron.', 'Resultados de mis sesiones de higiene facial, dermaplaning y microneedling. Deslizá para ver cada uno.')
+# turnos con los horarios fijos de Mónica
+r('<span class="label" id="lbl-f">¿En qué momento del día?</span>', '<span class="label" id="lbl-f">¿En qué horario?</span>')
+r('<button type="button" data-f="Mañana" aria-pressed="false">Mañana</button><button type="button" data-f="Mediodía" aria-pressed="false">Mediodía</button><button type="button" data-f="Tarde" aria-pressed="false">Tarde</button>',
+  ''.join(f'<button type="button" data-f="{h} h" aria-pressed="false">{h} h</button>' for h in (9, 11, 14, 16, 18)))
+r('err.textContent="Elegí mañana, mediodía o tarde."', 'err.textContent="Elegí el horario."')
+r('if(nom.length<2)', 'if(d.getDay()===0){e.preventDefault();err.textContent="Los domingos no atiendo. Elegí otro día.";return}\n    if(d.getDay()===6&&franja==="18 h"){e.preventDefault();err.textContent="Los sábados el último turno es a las 16 h.";return}\n    if(nom.length<2)')
+r('", "+({"Mañana":"a la mañana","Mediodía":"al mediodía","Tarde":"a la tarde"})[franja]+(no?', '", a las "+franja+(no?')
 # versión final: sin carteles de propuesta
 s = re.sub(r'<div class="propuesta">.*?</div>\s*', '', s, flags=re.S)
 s = re.sub(r'<p[^>]*>Propuesta de diseño</p>\s*', '', s)
 s = s.replace(' · Propuesta de diseño', '')
 assert 'ropuesta de dise' not in s
-r('</style>', '''.bloque{margin:34px 0 18px}.bloque h3{font-size:30px}.bloque p{color:var(--suave);margin-top:4px}
+r('</style>', '''.bloque{margin:40px 0 18px}.bloque h3{font-size:32px}.bloque p{color:var(--suave);margin-top:6px;max-width:640px}
 .sesiones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
-.ses{background:var(--fondo2);border-radius:var(--radio);padding:26px;display:flex;flex-direction:column}
-.ses .dur{align-self:flex-start;font-size:13px;background:var(--fondo);border-radius:999px;padding:4px 12px;color:var(--oscuro);margin-bottom:12px}
+.ses{background:var(--fondo2);border-radius:var(--radio);overflow:hidden;display:flex;flex-direction:column}
+.ses .media{aspect-ratio:4/3;overflow:hidden;background:var(--linea)}.ses .media img,.ses .media video{width:100%;height:100%;object-fit:cover;display:block}
+.ses .cuerpo{padding:26px;display:flex;flex-direction:column}
+.ses .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.ses .dur{font-size:13px;background:var(--fondo);border-radius:999px;padding:4px 12px;color:var(--oscuro)}.ses .dur.et{background:var(--primario);color:#fff}
 .ses h3{font-size:27px;line-height:1.15;margin-bottom:8px}.ses p{font-size:16px;color:var(--suave);margin-bottom:14px}
 .ses details{border-top:1px solid var(--linea);padding:12px 0}.ses summary{cursor:pointer;font-weight:500;color:var(--oscuro);min-height:28px}
 .ses ul{margin:8px 0 0;padding-left:20px;font-size:15.5px;line-height:1.7}
 .ses .fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--linea);padding:12px 0;font-size:15px;color:var(--suave)}
-.ses .fila b{font:500 25px var(--display);font-variant-numeric:lining-nums;color:var(--texto)}.ses .btn{margin-top:6px;width:100%}
-@media (max-width:760px){.sesiones{grid-template-columns:1fr}.ses{padding:22px}}
+.ses .fila b{font:500 25px var(--display);font-variant-numeric:lining-nums;color:var(--texto)}.ses .fila .consulta{font:500 21px var(--display);color:var(--oscuro);text-decoration:underline;text-underline-offset:4px}.ses .btn{margin-top:6px;width:100%}
+#franjas{flex-wrap:wrap}
+@media (max-width:760px){.sesiones{grid-template-columns:1fr}.ses .cuerpo{padding:22px}}
 </style>''')
 r('</body>', '<script>\n' + 'var PLANILLA=' + json.dumps(PLANILLA) + r''';
 (function(){
@@ -66,12 +92,18 @@ r('</body>', '<script>\n' + 'var PLANILLA=' + json.dumps(PLANILLA) + r''';
 </script>
 </body>''')
 (B / 'skinatelier/index.html').write_text(s, encoding='utf-8')
-out = g.DESCARGAS / 'The Skin Atelier - PAGINA FINAL (en armado)'
+out = g.DESCARGAS / 'The Skin Atelier - Monica' / 'PAGINA FINAL'
 out.mkdir(parents=True, exist_ok=True)
-(out / 'pagina-TheSkinAtelier.html').write_text(g.archivo_unico(s, B / 'skinatelier/img'), encoding='utf-8')
+unico = g.archivo_unico(s, B / 'skinatelier/img')
+import base64
+for v in ('espalda.mp4', 'dermaplaning.mp4'):
+    unico = unico.replace(f'img/{v}', 'data:video/mp4;base64,' + base64.b64encode((B / 'skinatelier/img' / v).read_bytes()).decode())
+(out / 'PAGINA FINAL - The Skin Atelier.html').write_text(unico, encoding='utf-8')
+if len(sys.argv) > 1 and sys.argv[1] == 'sin-capturas':
+    sys.exit()
 sv = g.servidor()
 try:
-    for f, m, sec, y in (('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 0), ('3-higienes-mas', 'tel', 'servicios', 640), ('4-mi-atelier', 'tel', 'trabajos', 0), ('5-otros', 'tel', 'trabajos', -700), ('6-contacto', 'tel', 'visitanos', 330), ('compu-atelier', 'compu', 'trabajos', 0), ('compu-higienes', 'compu', 'servicios', 0)):
+    for f, m, sec, y in CAPTURAS:
         g.captura(str(out / (f + '.png')), 'skinatelier&fondo=E9EDE3', m, sec, y)
 finally:
     sv.shutdown()
