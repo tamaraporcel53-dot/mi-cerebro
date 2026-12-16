@@ -568,3 +568,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-16 20:40 Skin Atelier: video del masaje facial de autor puesto en su tarjeta, tal cual lo mandó Mónica (sin recomprimir, sin audio). Tamy pidió NO subir a Netlify hasta que Mónica diga que está todo.
 - 2026-12-16 20:50 Skin Atelier: video del pediluvio (tal cual, sin audio) en Ritual Alivio Volcánico; foto de la bandeja de rituales en Ritual Cuarzo Rosa. Sin subir a Netlify.
 - 2026-12-16 20:55 Skin Atelier: Mónica confirmó que el video de espuma (2026-12-14-video-3) es de higiene facial; puesto tal cual en 'Higiene facial profunda' (cuadrado, sin audio). Sin subir a Netlify.
+- 2026-12-16 21:05 Skin Atelier: agregado recuadro al principio de Tratamientos (personalizados, rostro/cuello/escote en los faciales, rutina para casa). Lo de 'todos incluyen cara, cuello y escote' lo dejé solo para faciales hasta que Mónica confirme.

@@ -5,7 +5,7 @@ B = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(B / 'fabrica'))
 import generar as g
 PLANILLA = ''
-CAPTURAS = [('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 230), ('2b-higiene-espuma', 'tel', 'servicios', 380), ('3-peelings', 'tel', 'servicios', 3165), ('4-microneedling', 'tel', 'servicios', 4375), ('5-corporales', 'tel', 'servicios', 6095), ('5b-espalda-video', 'tel', 'servicios', 6685), ('5c-rituales', 'tel', 'servicios', 7855), ('5d-rituales-2', 'tel', 'servicios', 8735), ('5e-masaje-facial', 'tel', 'servicios', 9615), ('6-antes-despues', 'tel', 'antes-despues', 0), ('7-sobre-mi', 'tel', 'nosotros', 0), ('8-horarios', 'tel', 'visitanos', 470), ('9-turno', 'tel', 'reservar', 0), ('compu-inicio', 'compu', None, 0), ('compu-tratamientos', 'compu', 'servicios', 0)]
+CAPTURAS = [('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 0), ('2b-higiene-espuma', 'tel', 'servicios', 680), ('3-peelings', 'tel', 'servicios', 3465), ('4-microneedling', 'tel', 'servicios', 4675), ('5-corporales', 'tel', 'servicios', 6395), ('5b-espalda-video', 'tel', 'servicios', 6985), ('5c-rituales', 'tel', 'servicios', 8155), ('5d-rituales-2', 'tel', 'servicios', 9035), ('5e-masaje-facial', 'tel', 'servicios', 9915), ('6-antes-despues', 'tel', 'antes-despues', 0), ('7-sobre-mi', 'tel', 'nosotros', 0), ('8-horarios', 'tel', 'visitanos', 470), ('9-turno', 'tel', 'reservar', 0), ('compu-inicio', 'compu', None, 0), ('compu-tratamientos', 'compu', 'servicios', 0)]
 d = json.loads((B / 'skinatelier/datos.json').read_text(encoding='utf-8'))
 menu = json.loads((B / 'skinatelier/menu.json').read_text(encoding='utf-8'))
 d['servicios'] = [x for x in d['servicios'] if x['nombre'] != 'Limpieza facial profunda']
@@ -45,7 +45,7 @@ for gr in menu:
         if ex:
             ops.append(f'<option>{g.e(ex["nombre"])}</option>')
     html.append(f'<div class="bloque"><h3>{g.e(gr["titulo"])}</h3><p>{g.e(gr["texto"])}</p></div><div class="sesiones">{"".join(cards)}</div>')
-r('<div class="servs">', ''.join(html) + '<div class="bloque"><h3>Más tratamientos</h3><p>Consultame por estos tratamientos y te paso el detalle.</p></div><div class="servs">')
+r('<div class="servs">', '<div class="aviso"><p class="av-t">En todos mis tratamientos</p><ul><li><b>Personalizados:</b> cada sesión se adapta a tu piel y a lo que necesitás.</li><li><b>Rostro, cuello y escote:</b> en los faciales trabajo las tres zonas.</li><li><b>Tu rutina para casa:</b> te armo la rutina de cuidado para que sigas los resultados.</li></ul></div>' + ''.join(html) + '<div class="bloque"><h3>Más tratamientos</h3><p>Consultame por estos tratamientos y te paso el detalle.</p></div><div class="servs">')
 r('<select id="r-serv">', '<select id="r-serv">' + ''.join(ops))
 r('¿Qué te querés hacer?', '¿Qué tratamiento querés?')
 r('<span class="eyebrow">Servicios</span>', '<span class="eyebrow">Tratamientos</span>')
@@ -77,6 +77,7 @@ r('</style>', '''.bloque{margin:40px 0 18px}.bloque h3{font-size:32px}.bloque p{
 .ses .fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--linea);padding:12px 0;font-size:15px;color:var(--suave)}
 .ses .fila b{font:500 25px var(--display);font-variant-numeric:lining-nums;color:var(--texto)}.ses .fila .consulta{font:500 21px var(--display);color:var(--oscuro);text-decoration:underline;text-underline-offset:4px}.ses .btn{margin-top:6px;width:100%}
 #franjas{flex-wrap:wrap}
+.aviso{background:#fff;border:1px solid var(--linea);border-left:4px solid var(--oscuro);border-radius:18px;padding:22px 24px;margin:8px 0 34px}.aviso .av-t{font:500 24px var(--display);color:var(--texto);margin:0 0 10px}.aviso ul{list-style:none;margin:0;padding:0}.aviso li{position:relative;padding:7px 0 7px 26px;font-size:15.5px;line-height:1.55;color:var(--suave)}.aviso li:before{content:'';position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--oscuro);border-bottom:2px solid var(--oscuro);transform:rotate(-45deg)}.aviso b{color:var(--texto);font-weight:500}
 @media (max-width:760px){.sesiones{grid-template-columns:1fr}.ses .cuerpo{padding:22px}}
 </style>''')
 r('</body>', '<script>\n' + 'var PLANILLA=' + json.dumps(PLANILLA) + r''';

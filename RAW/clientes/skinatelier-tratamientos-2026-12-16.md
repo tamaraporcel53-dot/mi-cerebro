@@ -136,3 +136,7 @@ Combina técnica de masaje japonés y miofacial.Trabaja mas profundamente para r
 Incluye higiene suave,Exfoliación enzimatica  y mascara personalizada.
 Duración: 1 hora 
 Valor : $45.000
+
+## Aviso al principio (dicho por Tamy en la charla, 2026-12-16 ~21 h, de memoria: el papel se perdió)
+
+Mónica quiere que al principio diga que todos los tratamientos incluyen cara, cuello y escote, el armado de rutina, y que todos los tratamientos son personalizados. (Texto exacto sin confirmar.)
