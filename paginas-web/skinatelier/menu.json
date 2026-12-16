@@ -239,6 +239,35 @@
     ],
     "duracion": "1 h",
     "precio": 50000
+   },
+   {
+    "nombre": "Ritual Alivio Volcánico",
+    "etiqueta": "Piedras calientes",
+    "texto": "Masaje con aceite tibio y piedras calientes en cuello, escote y espalda para soltar la tensión acumulada.",
+    "incluye": [
+     "Ritual de inicio con pediluvio herbal",
+     "Elección de aceites esenciales",
+     "Maniobras rítmicas con aceite tibio en cuello, escote y espalda",
+     "Amasamiento de trapecio y estiramientos en zona cervical",
+     "Masaje con piedras calientes",
+     "Cierre con oshibori tibio, brumas e hidrolatos botánicos",
+     "Máscara hidratante final"
+    ],
+    "duracion": "1 h aprox.",
+    "precio": 50000
+   },
+   {
+    "nombre": "Masaje facial de autor",
+    "texto": "Tratamiento holístico donde el protagonista es el masaje facial, con aromaterapia. Combina técnica de masaje japonés y miofascial para relajar los músculos del rostro y aliviar las tensiones del bruxismo.",
+    "incluye": [
+     "Higiene suave",
+     "Exfoliación enzimática",
+     "Masaje facial japonés y miofascial",
+     "Aromaterapia",
+     "Máscara personalizada"
+    ],
+    "duracion": "1 h",
+    "precio": 45000
    }
   ]
  }

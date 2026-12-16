@@ -117,3 +117,22 @@ Masaje con vela de calendula o Neroli.
 Puntos de la medicina china en manos,brazos,cervical rostro y cabeza.
 Duración: 1 hora 
 Valor : $50.000
+
+## Rituales holísticos, parte 2 (pegado por Tamy, 2026-12-16, texto de Mónica tal cual)
+
+Ritual alivio volcanico(piedras calientes)
+
+Ritual de inicio con un pediluvio herbal 
+Elección de aceites esenciales.
+Maniobras rítmicas con aceite tibio en cuello,escote y espalda.
+Amasamiento de trapecio,estiramientos en zona cervical.Masaje con piedras calientes.
+Cierre con oshibori tibio,brumas,hidrolatos botánicos y mascara hidratante final
+Duración: 1 hora aprox
+Valor: $ 50.000
+
+Masaje facial de autor
+Tratamiento Holistico de donde el protagonista es el masaje facial,complementado con Aromaterapia. 
+Combina técnica de masaje japonés y miofacial.Trabaja mas profundamente para relajar los músculos del rostro,aliviando tensiones acumuladas por bruxismo. 
+Incluye higiene suave,Exfoliación enzimatica  y mascara personalizada.
+Duración: 1 hora 
+Valor : $45.000

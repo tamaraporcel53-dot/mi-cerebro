@@ -40,13 +40,6 @@
    "precio_detalle": "Precio"
   },
   {
-   "nombre": "Masaje facial japonés",
-   "texto": "Una técnica que relaja, tonifica y le devuelve vida a tu rostro.",
-   "foto": "v03.jpg",
-   "precio": "Consultá",
-   "precio_detalle": "Precio"
-  },
-  {
    "nombre": "Spa corporal",
    "texto": "Técnicas de spa para el cuerpo, como los baños de pies de medicina tradicional china.",
    "foto": "pies.jpg",
