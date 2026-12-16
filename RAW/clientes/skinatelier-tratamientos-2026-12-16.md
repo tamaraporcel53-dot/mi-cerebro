@@ -47,3 +47,27 @@ Ideal si tenes acné y manchas. Extracción de impurezas mas topicación de áci
 Que incluye: Preparación, Exfoliación, mascara queratolitica, Microdermoabrasión, extracciones, descongestión, producto final.
 Duración: 1 hora y media aprox
 Valor: $60.000
+
+---
+# 3er envío (2026-12-16), copiado tal cual por Tamy (los corporales vinieron repetidos, ya estaban arriba)
+
+## Corrección de Mónica
+En Peeling: "realizo peeling cosmiatricos y epidermis" → es "epidérmicos".
+
+## Horarios (tal cual)
+Atiendo
+Lunes a sábados
+Por la mañana: 9 y 11hs
+Por la tarde: 14.00, 16.00, 18.00
+Sabados: 9.00, 11.00, 14.00, 16.000
+→ Lectura: lunes a viernes 9, 11, 14, 16 y 18 h · sábados 9, 11, 14 y 16 h ("16.000" = 16.00).
+
+## Microneedling
+Técnica de estimulación mecánica para regenerar la piel e incorporar los activos en profundidad.
+Mejora la textura de la piel.
+Minimiza las arrugas finas, líneas de expresión
+Cicatrices de acné,
+Mejora la flacidez facial
+Previene el envejecimiento cutáneo.
+Sesión de Microneedling (dermapen)
+→ Sin valor, sin "qué incluye" ni duración (el mensaje termina ahí, vino 2 veces igual).
