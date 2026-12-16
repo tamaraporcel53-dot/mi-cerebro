@@ -267,7 +267,9 @@
      "Máscara personalizada"
     ],
     "duracion": "1 h",
-    "precio": 45000
+    "precio": 45000,
+    "video": "masaje-autor.mp4",
+    "foto": "masaje-autor-poster.jpg"
    }
   ]
  }
