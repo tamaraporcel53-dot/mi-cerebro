@@ -96,3 +96,24 @@ Tratamiento pensado y enfocado en la longevidad celular
 Que incluye: Preparación, mascara a elección, Microdermoabrasión, topicación de ácidos, dermapen con activos de Nad y PDRN. Cabina Led, se finaliza con serum botox like, PDRN Y FPS.
 Duración 1 hora y 15'
 Valor: $70.000
+
+## Rituales holísticos (pegado por Tamy, 2026-12-16, texto de Mónica tal cual)
+
+Y ahora que es lo último los Rituales holisticos
+
+Qu3 son 3
+
+Rituales Neuro Reset
+
+Combinación de tecnicas ,aromas,temperaturas y puntos que se trabaja para aliviar la sobrecarga mental,el estres devolviendo el equilibrio al sistema
+Nervioso.
+
+RITUAL CUARZO ROSA
+Uso energético del cuarzo y vela de soja.sinergia de aceites esenciales que la paciente elige en el momento según lo q desee trabajar .
+Preparación de crema de manos.
+Aplicación de mascara facial personalizada.
+Spa de manos con Exfoliación.
+Masaje con vela de calendula o Neroli.
+Puntos de la medicina china en manos,brazos,cervical rostro y cabeza.
+Duración: 1 hora 
+Valor : $50.000

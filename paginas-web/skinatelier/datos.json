@@ -16,7 +16,7 @@
  "hero": {
   "antetitulo": "Cosmetóloga & cosmiatra · Pilar",
   "titulo": "Un momento para *tu piel*",
-  "texto": "Higienes faciales, peelings, microneedling y tratamientos corporales para que tu piel se vea sana y luminosa. Home studio en Pilar.",
+  "texto": "Higienes faciales, peelings, microneedling, tratamientos corporales y rituales holísticos para que tu piel se vea sana y luminosa. Home studio en Pilar.",
   "foto": "v03.jpg",
   "foto_alt": "Masaje facial en The Skin Atelier",
   "foto2": "dermaplaning.jpg",
@@ -25,7 +25,8 @@
    "Higienes faciales",
    "Peelings",
    "Microneedling",
-   "Corporales"
+   "Corporales",
+   "Rituales"
   ]
  },
  "servicios_titulo": "Menú de *sesiones*",
