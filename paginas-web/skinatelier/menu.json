@@ -238,7 +238,8 @@
      "Puntos de medicina china en manos, brazos, cervical, rostro y cabeza"
     ],
     "duracion": "1 h",
-    "precio": 50000
+    "precio": 50000,
+    "foto": "ritual-bandeja.jpg"
    },
    {
     "nombre": "Ritual Alivio Volcánico",
@@ -254,7 +255,9 @@
      "Máscara hidratante final"
     ],
     "duracion": "1 h aprox.",
-    "precio": 50000
+    "precio": 50000,
+    "video": "pediluvio.mp4",
+    "foto": "pediluvio-poster.jpg"
    },
    {
     "nombre": "Masaje facial de autor",
