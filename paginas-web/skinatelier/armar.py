@@ -5,7 +5,7 @@ B = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(B / 'fabrica'))
 import generar as g
 PLANILLA = ''
-CAPTURAS = [('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 230), ('3-peelings', 'tel', 'servicios', 3080), ('4-microneedling', 'tel', 'servicios', 4290), ('5-corporales', 'tel', 'servicios', 6010), ('5b-espalda-video', 'tel', 'servicios', 6600), ('5c-rituales', 'tel', 'servicios', 7770), ('5d-rituales-2', 'tel', 'servicios', 8650), ('5e-masaje-facial', 'tel', 'servicios', 9530), ('6-antes-despues', 'tel', 'antes-despues', 0), ('7-sobre-mi', 'tel', 'nosotros', 0), ('8-horarios', 'tel', 'visitanos', 470), ('9-turno', 'tel', 'reservar', 0), ('compu-inicio', 'compu', None, 0), ('compu-tratamientos', 'compu', 'servicios', 0)]
+CAPTURAS = [('1-inicio', 'tel', None, 0), ('2-higienes', 'tel', 'servicios', 230), ('2b-higiene-espuma', 'tel', 'servicios', 380), ('3-peelings', 'tel', 'servicios', 3165), ('4-microneedling', 'tel', 'servicios', 4375), ('5-corporales', 'tel', 'servicios', 6095), ('5b-espalda-video', 'tel', 'servicios', 6685), ('5c-rituales', 'tel', 'servicios', 7855), ('5d-rituales-2', 'tel', 'servicios', 8735), ('5e-masaje-facial', 'tel', 'servicios', 9615), ('6-antes-despues', 'tel', 'antes-despues', 0), ('7-sobre-mi', 'tel', 'nosotros', 0), ('8-horarios', 'tel', 'visitanos', 470), ('9-turno', 'tel', 'reservar', 0), ('compu-inicio', 'compu', None, 0), ('compu-tratamientos', 'compu', 'servicios', 0)]
 d = json.loads((B / 'skinatelier/datos.json').read_text(encoding='utf-8'))
 menu = json.loads((B / 'skinatelier/menu.json').read_text(encoding='utf-8'))
 d['servicios'] = [x for x in d['servicios'] if x['nombre'] != 'Limpieza facial profunda']
@@ -27,7 +27,7 @@ for gr in menu:
         ex = m.get('extra')
         fila2 = f'<div class="fila"><span>{g.e(ex["etiqueta"])}</span><b data-precio="{g.e(ex["nombre"])}">{pesos(ex["precio"])}</b></div>' if ex else ''
         if m.get('video'):
-            media = f'<div class="media vid"><video src="img/{m["video"]}" poster="img/{m["foto"]}" autoplay muted loop playsinline preload="auto" aria-label="{g.e(m["nombre"])}"></video></div>'
+            media = f'<div class="media vid{" cuad" if m.get("cuadrado") else ""}"><video src="img/{m["video"]}" poster="img/{m["foto"]}" autoplay muted loop playsinline preload="auto" aria-label="{g.e(m["nombre"])}"></video></div>'
         elif m.get('foto'):
             media = f'<div class="media"><img src="img/{m["foto"]}" alt="{g.e(m["nombre"])}" loading="lazy"></div>'
         else:
@@ -67,7 +67,7 @@ assert 'ropuesta de dise' not in s
 r('</style>', '''.bloque{margin:40px 0 18px}.bloque h3{font-size:32px}.bloque p{color:var(--suave);margin-top:6px;max-width:640px}
 .sesiones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
 .ses{background:var(--fondo2);border-radius:var(--radio);overflow:hidden;display:flex;flex-direction:column}
-.ses .media{aspect-ratio:4/3;overflow:hidden;background:var(--linea)}.ses .media.vid{aspect-ratio:3/4}.ses .media img,.ses .media video{width:100%;height:100%;object-fit:cover;display:block}
+.ses .media{aspect-ratio:4/3;overflow:hidden;background:var(--linea)}.ses .media.vid{aspect-ratio:3/4}.ses .media.vid.cuad{aspect-ratio:1/1}.ses .media img,.ses .media video{width:100%;height:100%;object-fit:cover;display:block}
 .ses .cuerpo{padding:26px;display:flex;flex-direction:column}
 .ses .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .ses .dur{font-size:13px;background:var(--fondo);border-radius:999px;padding:4px 12px;color:var(--oscuro)}.ses .dur.et{background:var(--primario);color:#fff}
@@ -104,7 +104,7 @@ out = g.DESCARGAS / 'The Skin Atelier - Monica' / 'PAGINA FINAL'
 out.mkdir(parents=True, exist_ok=True)
 unico = g.archivo_unico(s, B / 'skinatelier/img')
 import base64
-for v in ('espalda.mp4', 'dermaplaning.mp4', 'masaje-autor.mp4', 'pediluvio.mp4'):
+for v in ('espalda.mp4', 'dermaplaning.mp4', 'masaje-autor.mp4', 'pediluvio.mp4', 'espuma.mp4'):
     unico = unico.replace(f'img/{v}', 'data:video/mp4;base64,' + base64.b64encode((B / 'skinatelier/img' / v).read_bytes()).decode())
 (out / 'PAGINA FINAL - The Skin Atelier.html').write_text(unico, encoding='utf-8')
 if len(sys.argv) > 1 and sys.argv[1] == 'sin-capturas':

@@ -17,7 +17,9 @@
     ],
     "duracion": "1 h 30 min",
     "precio": 47000,
-    "foto": "higiene.jpg"
+    "foto": "espuma-poster.jpg",
+    "video": "espuma.mp4",
+    "cuadrado": true
    },
    {
     "nombre": "Higiene profunda con peeling químico",
