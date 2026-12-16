@@ -71,3 +71,28 @@ Mejora la flacidez facial
 Previene el envejecimiento cutáneo.
 Sesión de Microneedling (dermapen)
 → Sin valor, sin "qué incluye" ni duración (el mensaje termina ahí, vino 2 veces igual).
+
+---
+# 4to envío (2026-12-16), copiado tal cual por Tamy — sigue el microneedling
+
+### (Sesión de Microneedling dermapen, continuación)
+Para textura, cicatrices, atenuar manchas poros dilatados y falta de firmeza.
+Que incluye: Preparación de la piel, mascara enzimática, Microdermoabrasión, pasada del dermapen con los activos elegidos, descongestión, mascara hidroplastica, producto final y FPS.
+Duración: 1 hora
+Valor: $55.000
+
+## Microneedling + tratamientos weell aging (sic, = well aging)
+Se combinan Técnicas de peeling y dermapen con activos que tienen acción de estímulo a nivel celular.
+
+### EXOPEEL
+Tratamiento premium ideal para piel desvitalizada, cicatrices de acné, con falta de firmeza.
+Es un protocolo de alta gama con Exosomas importados.
+Que incluye: Preparación de la piel, peel mask, punta de diamante, peeling, sesion de microneedling con Exosomas, Fotobiomodulación, producto final con PDRN y Exosomas FPS.
+Duración: 1 hora 15'
+Valor: $62.000
+
+### Peeling Mitocondrial
+Tratamiento pensado y enfocado en la longevidad celular
+Que incluye: Preparación, mascara a elección, Microdermoabrasión, topicación de ácidos, dermapen con activos de Nad y PDRN. Cabina Led, se finaliza con serum botox like, PDRN Y FPS.
+Duración 1 hora y 15'
+Valor: $70.000
