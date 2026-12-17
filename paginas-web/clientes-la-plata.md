@@ -593,3 +593,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @elemental.yogaestudio (Elemental Yoga Estudio, diagonal 73 e/ 46 y 47).
   - Reserva: @caoz.estudio, @norte.odontologia, @aurifotografialp, @vetesanjorge, @yogavitallp.
 - 2026-12-17 · @_bynailszoe (manicura: semipermanente, soft gel y capping; Remedios de Escalada; 448 seg.; certificada; historia activa hoy). Destacadas: Cuidados, Mis clientas, IMPORTANTE, SERVICIOS, MEDIOS DE PAGO, Mi espacio. Sin link en la bio a la vista (bio cortada por 'más'). Nombre posible Zoe (por el usuario, sin confirmar). Perfil pasado por Tamy. DM armado, SIN ENVIAR.
+- 2026-12-17 · @_bynailszoe · MANDADO (Tamy confirmó). Sin seguimiento: se espera a que escriba.
