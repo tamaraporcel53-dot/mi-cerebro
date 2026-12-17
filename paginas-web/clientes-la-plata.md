@@ -585,3 +585,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @carofiore.pasteleria (Caro Fiore, pastelería take-away, Av. 38 esq. 15).
   - Reserva: @monos.barberia, @espaciopilateslp, @clinicadenutricionlp, @enredados2021 (zona sin confirmar), @elpostrelohagoyo.
 - 2026-12-17 · @barberiaalonso_, @activapilates.lp, @nutricionista_camilabazzaro, @latia.sole y @carofiore.pasteleria · MANDÓ las 5 (Tamy confirmó). Sin seguimiento: se espera a que escriban.
+- 2026-12-17 · 5 RUBROS NUEVOS más (2.ª tanda). Sacados de búsqueda web, perfil NO abierto (Tamy mira la bio antes de mandar). DM armados, SIN ENVIAR:
+  - @leviatantattoo (Leviatan Tattoo, calle 28 n.º 638 e/ 44 y 45; turnos por inbox; 8 a 20 h).
+  - @ar.odontologia_lp (AR Odontología Integral, calle 47 n.º 518 e/ 5 y 6).
+  - @simetriafoto (Simetría Fotografía, estudio en La Plata; bodas y 15 años; ~6.400 seg.).
+  - @veterinaria.fenix.lp (Clínica Veterinaria Fénix, 48 n.º 962 e/ 14 y 15; clínica + peluquería canina; consultas por WhatsApp).
+  - @elemental.yogaestudio (Elemental Yoga Estudio, diagonal 73 e/ 46 y 47).
+  - Reserva: @caoz.estudio, @norte.odontologia, @aurifotografialp, @vetesanjorge, @yogavitallp.
