@@ -77,6 +77,7 @@ r('</style>', '''.bloque{margin:40px 0 18px}.bloque h3{font-size:32px}.bloque p{
 .ses .fila{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--linea);padding:12px 0;font-size:15px;color:var(--suave)}
 .ses .fila b{font:500 25px var(--display);font-variant-numeric:lining-nums;color:var(--texto)}.ses .fila .consulta{font:500 21px var(--display);color:var(--oscuro);text-decoration:underline;text-underline-offset:4px}.ses .btn{margin-top:6px;width:100%}
 #franjas{flex-wrap:wrap}
+.wa{bottom:76px}
 .aviso{background:#fff;border:1px solid var(--linea);border-left:4px solid var(--oscuro);border-radius:18px;padding:22px 24px;margin:8px 0 34px}.aviso .av-t{font:500 24px var(--display);color:var(--texto);margin:0 0 10px}.aviso ul{list-style:none;margin:0;padding:0}.aviso li{position:relative;padding:7px 0 7px 26px;font-size:15.5px;line-height:1.55;color:var(--suave)}.aviso li:before{content:'';position:absolute;left:2px;top:15px;width:12px;height:7px;border-left:2px solid var(--oscuro);border-bottom:2px solid var(--oscuro);transform:rotate(-45deg)}.aviso b{color:var(--texto);font-weight:500}
 @media (max-width:760px){.sesiones{grid-template-columns:1fr}.ses .cuerpo{padding:22px}}
 </style>''')
