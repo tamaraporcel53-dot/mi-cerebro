@@ -147,3 +147,13 @@ Soy Monica Ludueña
 Me recibí de cosmetologa 2001 y cosmiatra  en el año 2003
 
 Tamy: Mónica dijo que lo que pusimos le gustó, que está perfecto; agregar solo eso. (El recuadro de Tratamientos queda como está.)
+
+## Sobre mí, parte 2 (pegado por Tamy, 2026-12-16 ~21 h, texto de Mónica tal cual)
+
+Cursé durante 1 año estetica corporal en el instituto forma y línea.
+Amo ver los cambios en la piel es por eso que me capacitación en varios cursos de peeling.
+Y en estos últimos años 
+Tome varias capacitaciones mas enfocada al bienestar 
+Masajes faciales 
+Tecnicas de spa  facial y corporal 
+La idea es brindarle a la  paciente un espacio de bienestar integral y sensorial que se lleve una experiencia que la haga sentir unica y especial.
