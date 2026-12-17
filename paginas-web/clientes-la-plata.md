@@ -577,3 +577,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-16 21:45 Skin Atelier: ENTREGADA. Tamy le pasó el link y el paso a paso para la bio. Mónica muy contenta; va a subir historia el 2026-12-17 y probablemente etiquete a Tamy. Tamy sube historia + video mostrando la página el 2026-12-17. Pendiente 17/12: foto nueva + arreglo botón WhatsApp (una subida).
 - 2026-12-17 Historia 'Otra página lista y online' (historia-19, The Skin Atelier, 2 celulares con la página real, fondo del gabinete de Mónica) en Descargas/posteos-tamy. Mónica dio permiso para mostrar el trabajo (2026-12-16).
 - 2026-12-17 Reel caso real The Skin Atelier (Remotion src/tamy/SkinAtelier.tsx, voz ElevenLabs misma voz que Beauty, 25 s, sin música: Tamy la agrega) en Descargas/posteos-tamy.
+- 2026-12-17 · 5 RUBROS NUEVOS La Plata (pedido de Tamy). Sacados de búsqueda web, perfil NO abierto (sin confirmar si tienen web ni si publican seguido: Tamy mira la bio antes de mandar). DM armados, SIN ENVIAR:
+  - @barberiaalonso_ (Barbería Alonso, calle 12 n.º 683; turnos por mensaje directo).
+  - @activapilates.lp (Activá Pilates, calle 3 e/ 42 y 43; profes de Educación Física UNLP; contacto por WhatsApp).
+  - @nutricionista_camilabazzaro (Camila Bazzaro, Lic. en Nutrición UBA; online y presencial en La Plata; turnos por teléfono; ~11 mil seg.).
+  - @latia.sole (Peluquería Canina La Tía Sole, Los Hornos; baño y corte, corte higiénico, uñas, oídos, antipulgas).
+  - @carofiore.pasteleria (Caro Fiore, pastelería take-away, Av. 38 esq. 15).
+  - Reserva: @monos.barberia, @espaciopilateslp, @clinicadenutricionlp, @enredados2021 (zona sin confirmar), @elpostrelohagoyo.
