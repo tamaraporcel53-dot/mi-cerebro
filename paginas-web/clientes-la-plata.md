@@ -584,3 +584,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @latia.sole (Peluquería Canina La Tía Sole, Los Hornos; baño y corte, corte higiénico, uñas, oídos, antipulgas).
   - @carofiore.pasteleria (Caro Fiore, pastelería take-away, Av. 38 esq. 15).
   - Reserva: @monos.barberia, @espaciopilateslp, @clinicadenutricionlp, @enredados2021 (zona sin confirmar), @elpostrelohagoyo.
+- 2026-12-17 · @barberiaalonso_, @activapilates.lp, @nutricionista_camilabazzaro, @latia.sole y @carofiore.pasteleria · MANDÓ las 5 (Tamy confirmó). Sin seguimiento: se espera a que escriban.
