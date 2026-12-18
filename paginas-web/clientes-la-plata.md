@@ -612,3 +612,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - Reserva: @lavadero.24.7, @spine.kinesiologia, @liuingles, @mardmakeup, @makita.mua.
 - 2026-12-18 · @estacion.57, @cireclaplata, @intoenglish.ie y @mycamakeup · MANDÓ las 4 (Tamy confirmó). @lacasadelosglobos60 NO recibe mensajes por Instagram (no enviado). Sin seguimiento.
 - 2026-12-18 · @lacasadelosglobos60 · MANDADO por WhatsApp (Tamy confirmó). Tanda completa: 5 de 5.
+- 2026-12-18 · 5 RUBROS NUEVOS La Plata (4.ª tanda). De búsqueda web, perfil NO abierto (Tamy mira la bio antes de mandar). DM armados, SIN ENVIAR:
+  - @losalamos.gym (Los Álamos Gimnasio, Av. 32 e/ 7 y 8; funcional, boxeo, personalizados).
+  - @bizcocha_taller_de_ceramica (Bizcocha, taller de cerámica desde 2016, 12 y 72; clases grupales).
+  - @psicologaflorenciabovier (Lic. Florencia Bovier, psicóloga cognitivo-conductual; presencial y virtual; turnos por link en la bio, sin ver).
+  - @sumartestudiolp (Sumart Estudio, música: canto, piano, guitarra; reservas por MD o WhatsApp).
+  - @lileespaciodebelleza (Lile, depilación láser Soprano y manos y pies, calle 3 n.º 632).
+  - Reserva: @tulukalaplata49, @morganacreaciones_, @psi.micaelaforgioni, @mlestetica.sincera61.
