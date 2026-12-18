@@ -620,3 +620,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @lileespaciodebelleza (Lile, depilación láser Soprano y manos y pies, calle 3 n.º 632).
   - Reserva: @tulukalaplata49, @morganacreaciones_, @psi.micaelaforgioni, @mlestetica.sincera61.
 - 2026-12-18 · Vale Rivero (@nailsby.valenr): Tamy pidió un mensaje para ella (último contacto 2026-12-07, cuotas, sin respuesta). Mensaje suave armado (número nuevo + la muestra sigue guardada, sin presión). SIN ENVIAR.
+- 2026-12-18 · @peluqueriaestilounico (Peluquería Estilo Único, colorista especialista en rubios y colorimetría; La Plata, 67 esq. 131; 13,9 mil seg.; historia activa hoy). Link de bio solo a WhatsApp (wa.link), sin web. Destacadas: Opiniones, Resultados, Servicios, Tratamientos. Perfil pasado por Tamy. DM armado, SIN ENVIAR.
