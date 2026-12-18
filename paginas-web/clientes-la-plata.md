@@ -601,3 +601,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-17 · Tamy subió a historia la captura de la respuesta de Mónica (testimonio).
 - 2026-12-17 Historia 'Otra página entregada · Beauty Store' (historia-20, 2 celulares: portada y 'Elegí tus productos', mismo estilo que historia-19) en Descargas/posteos-tamy.
 - 2026-12-18 · @peperina.studio (Peperina, estudio de uñas: manicuría, pedicuría, nail art; Béccar, zona norte; 3.750 seg.; capacitadora en @sofiacarelli.nailartist). YA TIENE turnos online: agora.red/peperinastudio (+1 link más sin ver). Sin web propia a la vista. Destacadas: ubicación, turnos. Perfil pasado por Tamy. DM armado (página que muestre todo y lleve a su agenda), SIN ENVIAR.
+- 2026-12-18 · Tamy tiene NÚMERO NUEVO de WhatsApp: 221 682-1745 (wa.me/5492216821745). El 221 682-1759 ya no se usa. Mensaje de aviso para clientas armado.
