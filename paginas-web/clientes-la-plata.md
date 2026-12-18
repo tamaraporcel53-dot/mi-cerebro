@@ -610,3 +610,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @intoenglish.ie (Into English, instituto de inglés, calle 55 n.º 495; niños, jóvenes, adultos, conversación).
   - @mycamakeup (maquilladora: novias, XV y social; ~4.500 seg.; ciudad sin confirmar).
   - Reserva: @lavadero.24.7, @spine.kinesiologia, @liuingles, @mardmakeup, @makita.mua.
+- 2026-12-18 · @estacion.57, @cireclaplata, @intoenglish.ie y @mycamakeup · MANDÓ las 4 (Tamy confirmó). @lacasadelosglobos60 NO recibe mensajes por Instagram (no enviado). Sin seguimiento.
