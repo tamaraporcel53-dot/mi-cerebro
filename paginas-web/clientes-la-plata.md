@@ -619,3 +619,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
   - @sumartestudiolp (Sumart Estudio, música: canto, piano, guitarra; reservas por MD o WhatsApp).
   - @lileespaciodebelleza (Lile, depilación láser Soprano y manos y pies, calle 3 n.º 632).
   - Reserva: @tulukalaplata49, @morganacreaciones_, @psi.micaelaforgioni, @mlestetica.sincera61.
+- 2026-12-18 · Vale Rivero (@nailsby.valenr): Tamy pidió un mensaje para ella (último contacto 2026-12-07, cuotas, sin respuesta). Mensaje suave armado (número nuevo + la muestra sigue guardada, sin presión). SIN ENVIAR.
