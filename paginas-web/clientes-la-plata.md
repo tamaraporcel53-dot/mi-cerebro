@@ -603,3 +603,10 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-18 · @peperina.studio (Peperina, estudio de uñas: manicuría, pedicuría, nail art; Béccar, zona norte; 3.750 seg.; capacitadora en @sofiacarelli.nailartist). YA TIENE turnos online: agora.red/peperinastudio (+1 link más sin ver). Sin web propia a la vista. Destacadas: ubicación, turnos. Perfil pasado por Tamy. DM armado (página que muestre todo y lleve a su agenda), SIN ENVIAR.
 - 2026-12-18 · Tamy tiene NÚMERO NUEVO de WhatsApp: 221 682-1745 (wa.me/5492216821745). El 221 682-1759 ya no se usa. Mensaje de aviso para clientas armado.
 - 2026-12-18 · Tamy mandó el aviso del número nuevo (221 682-1745) a clientas y familia.
+- 2026-12-18 · 5 RUBROS NUEVOS La Plata (3.ª tanda). De búsqueda web, perfil NO abierto (Tamy mira la bio antes de mandar). DM armados, SIN ENVIAR:
+  - @estacion.57 (lavadero y estacionamiento, calle 57 n.º 877 e/ 12 y 13; lun a sáb 8 a 18; turnos por WhatsApp).
+  - @lacasadelosglobos60 (Globos helio y decoración, calle 60 e/ 20 y 21; ~8 mil seg.; reservas en el local).
+  - @cireclaplata (Cirec, kinesiología y fisioterapia; turnos por teléfono 221).
+  - @intoenglish.ie (Into English, instituto de inglés, calle 55 n.º 495; niños, jóvenes, adultos, conversación).
+  - @mycamakeup (maquilladora: novias, XV y social; ~4.500 seg.; ciudad sin confirmar).
+  - Reserva: @lavadero.24.7, @spine.kinesiologia, @liuingles, @mardmakeup, @makita.mua.
