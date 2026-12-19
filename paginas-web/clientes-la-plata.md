@@ -631,3 +631,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-19 · @auraesteticaa (Aura Estética, Monte Castro, CABA; uñas, pestañas, cejas y piel; 8.049 seg.; publica a diario, último 2026-12-19; EQUIPO de 4: Valen, Abi, Yessi y Luz, cada una con su destacada; también destacadas Políticas y Belén). YA TIENE turnos online: tuturno.io/auraestetica. Sin web propia. Perfil pasado por Tamy. DM armado (página que presente al equipo y lleve a su agenda), SIN ENVIAR.
 - 2026-12-19 · Tamy subió la historia-21 '¿Y si mañana se te cae el Instagram?'.
 - 2026-12-19 · Tamy PUBLICÓ el carrusel '5 razones para tener tu página web' en el feed.
+- 2026-12-19 · Tamy confirmó que subió también la historia-22 'La solución' (además del carrusel).
