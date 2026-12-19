@@ -635,3 +635,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-19 · @latia.sole (Peluquería Canina La Tía Sole) contestó: 'por el momento no'. Cerrado, sin seguimiento.
 - 2026-12-19 · @sakurablossom_bienestar (SakuraBlossom, terapia de masajes: descontracturantes, relajantes, drenaje linfático, masaje exprés; 82 seguidores; sin link en la bio; activa, último post 2026-12-07). DM armado (pasado por Tamy), sin mandar.
 - 2026-12-19 · @nashskin (Nash skin, cosmetología/limpiezas faciales, Monte Castro CABA; 122 seguidores; link a WhatsApp; promo 15% OFF 1° limpieza; destacadas Resultados/Servicios/Turnos/Ubicación; activa, último post 2026-12-18). DM armado (pasado por Tamy), sin mandar.
+- 2026-12-19 · @themarinails.studio (Mari Meza, manicurista, Manta, ECUADOR según el título de la página; perfil restringido +15, no se pudo ver bio ni posts sin iniciar sesión). DM general armado en 'tú', sin mandar.
