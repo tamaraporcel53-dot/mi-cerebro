@@ -1,0 +1,35 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Jost;color:#171412;background:#EFE9E0;position:relative}
+.bg{position:absolute;inset:0;background:url(foto-carrusel-19.jpg) 50% 100%/cover}
+.v{position:absolute;inset:0;background:linear-gradient(180deg,rgba(247,243,237,.92) 0%,rgba(247,243,237,.7) 30%,rgba(247,243,237,0) 46%)}
+.eb{font-size:26px;letter-spacing:.28em}
+h1{font:500 104px/1.02 'Cormorant Garamond'}h2{font:500 84px/1.04 'Cormorant Garamond'}
+i{font-style:italic}
+p{font-size:36px;font-weight:400;line-height:1.38}
+.n{font:italic 500 130px/.8 'Cormorant Garamond';color:#9C8A74;margin-bottom:34px}
+.col{position:absolute;left:84px;top:170px;width:500px}.mid{top:50%;transform:translateY(-58%);width:430px}.mid p{font-size:34px}
+.tel{position:absolute;right:46px;top:180px;width:450px;filter:drop-shadow(0 30px 44px rgba(40,32,26,.3));transform:rotate(3deg)}
+.fi{position:absolute;left:84px;right:84px;bottom:56px;display:flex;justify-content:space-between;align-items:baseline;font-size:20px;letter-spacing:.3em}
+.fi b{font:italic 500 44px 'Cormorant Garamond';letter-spacing:0}
+.card{background:rgba(250,247,242,.96);border-radius:36px;box-shadow:0 16px 44px rgba(40,32,26,.16)}
+</style></head><body><script>
+var n=+(new URLSearchParams(location.search).get('n')||1),h='';
+var F='<div class="fi"><b>tamy</b><span>'+n+' / 7</span></div>';
+function paso(num,t,tx,img){return '<div class="col mid"><div class="n">'+num+'</div><h2>'+t+'</h2><p style="margin-top:34px">'+tx+'</p></div>'+(img?'<img class="tel" src="'+img+'">':'');}
+if(n==1){h='<div class="bg"></div><div class="v"></div><div style="position:absolute;left:84px;right:84px;top:96px"><div class="eb">5 RAZONES PARA TENER TU PÁGINA WEB</div><h1 style="margin-top:28px;font-size:90px">Tu negocio no puede<br>depender <i>solo<br>de Instagram</i></h1></div><div class="fi"><b>tamy</b><span>DESLIZÁ →</span></div>';F='';}
+if(n==2)h=paso('1','Si se cae tu cuenta, <i>tu página sigue</i>','Un bloqueo, un hackeo o una falla de Instagram no te deja sin clientes: te siguen encontrando en tu link.','tel-beauty-1.png');
+if(n==3)h=paso('2','Todo ordenado <i>en un solo lugar</i>','Servicios, precios, fotos y horarios. Sin que tengan que buscar entre cientos de publicaciones.','tel-skin-fac.png');
+if(n==4)h=paso('3','Turnos y pedidos <i>armados al WhatsApp</i>','Eligen el servicio, el día y el horario. A vos te llega el mensaje listo, sin ida y vuelta.','tel-skin-turno.png');
+if(n==5)h='<div class="col" style="width:912px"><div class="n">4</div><h2>Te pueden encontrar <i>en Google</i></h2><p style="margin-top:34px;width:820px">Mucha gente busca en Google antes de elegir dónde comprar o pedir turno. Con tu página, tu negocio puede aparecer cuando te buscan.</p></div>'+
+ '<div class="card" style="position:absolute;left:84px;right:84px;top:820px;padding:40px 46px"><div style="border:1.5px solid #d8cfc3;border-radius:60px;padding:22px 34px;font-size:32px;color:#6b6157">🔍&nbsp; tu negocio en tu ciudad</div>'+
+ '<div style="margin-top:34px;font-size:24px;color:#6b6157">tunegocio.com</div><div style="font:500 44px \'Cormorant Garamond\';margin-top:6px">Tu negocio · Servicios, precios y turnos</div><div style="font-size:26px;color:#6b6157;margin-top:8px">Mirá todo lo que hacemos y pedí tu turno por WhatsApp.</div></div>';
+if(n==6)h='<div class="col" style="width:912px"><div class="n">5</div><h2>Más confianza, <i>más clientes</i></h2><p style="margin-top:34px;width:820px">Una página propia muestra que tu negocio es serio y está para quedarse. Y el que confía, compra.</p></div>'+
+ '<div class="card" style="position:absolute;left:84px;right:84px;top:800px;padding:54px 60px"><div style="font:italic 500 50px/1.2 \'Cormorant Garamond\'">"Me encantó cómo quedó todo, ¡seguro vas a tener muchos clientes! Yo por supuesto te voy a recomendar."</div><div style="margin-top:30px;font-size:24px;letter-spacing:.24em;color:#6b6157">MÓNICA · THE SKIN ATELIER</div></div>';
+if(n==7)h='<div style="position:absolute;left:84px;right:84px;top:120px;text-align:center"><div class="eb">PARA TODO TIPO DE NEGOCIO</div><h1 style="margin-top:30px">¿Querés <i>la tuya?</i></h1></div>'+
+ '<img src="tel-skin-1.png" style="position:absolute;left:150px;top:400px;width:380px;transform:rotate(-4deg);filter:drop-shadow(0 30px 44px rgba(40,32,26,.3))"><img src="tel-beauty-1.png" style="position:absolute;left:570px;top:430px;width:380px;transform:rotate(4deg);filter:drop-shadow(0 30px 44px rgba(40,32,26,.3))">'+
+ '<div class="card" style="position:absolute;left:84px;right:84px;top:1040px;padding:38px 46px;text-align:center;font-size:38px;line-height:1.35">Escribime <b style="font-weight:500">PÁGINA</b> y te armo<br>una muestra gratis</div>';
+document.body.innerHTML=h+F;
+</script></body></html>
