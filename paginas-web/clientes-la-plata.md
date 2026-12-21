@@ -658,3 +658,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · Mónica (@theskinatelier.ml): mensaje armado (pedido de Tamy) para que deje solo theskinatelier.netlify.app en la bio, porque con varios links la página queda escondida.
 - 2026-12-21 · @fyvcalzados (FYV House, zapatería multimarca +20 años, Av. Julio A. Roca 30, Daireaux; 5.546 seguidores; envíos a todo el país; YA TIENE tienda online Tiendanube fyvcalzadoss.mitiendanube.com vía linktree; además ALQUILER DE VESTIDOS 'Rental Dress' solo por WhatsApp). DM con ángulo catálogo del alquiler de vestidos. MANDADO.
 - 2026-12-21 · @fyvcalzados: Tienda Nube revisada: 69 productos; algunos con foto y varios SIN foto (ej. 'Laurus' en blanco). Mensaje alternativo armado con ese ángulo.
+- 2026-12-21 · @fyvcalzados: MANDADO el mensaje del ángulo 'productos sin foto + catálogo' (y alquiler de vestidos).
