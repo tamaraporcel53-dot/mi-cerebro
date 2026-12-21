@@ -646,3 +646,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @studiombskin: Tamy pidió sumar que también hace catálogo; mensaje corto de agregado armado (MANDADO).
 - 2026-12-21 · @julietacugliari (Juli; vende joyería por mayor y menor; 70,8 mil seguidores; bio 'mandame Catálogo y te llega la info mayorista'; link solo WhatsApp; destacadas China, Dubai, REFERENCIAS, COMPRAR, Clientes; activa, posts 2026-12-20). DM con ángulo catálogo online mayorista/minorista. MANDADO.
 - 2026-12-21 · @julietacugliari respondió con mensaje automático que deriva a su WhatsApp. Mensaje adaptado para WhatsApp armado.
+- 2026-12-21 · @julietacugliari: mensaje MANDADO también por WhatsApp. Esperar respuesta, sin seguimiento.
