@@ -660,3 +660,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @fyvcalzados: Tienda Nube revisada: 69 productos; algunos con foto y varios SIN foto (ej. 'Laurus' en blanco). Mensaje alternativo armado con ese ángulo.
 - 2026-12-21 · @fyvcalzados: MANDADO el mensaje del ángulo 'productos sin foto + catálogo' (y alquiler de vestidos).
 - 2026-12-21 · @anelira.nails (Ane Lira; prothésiste ongulaire + boutique de ropa femenina; Barlin (62), FRANCIA, en francés; 9.243 seguidores; reservas por Booksy + 1 link más ('Visitez le site', no visto); último post 2026-12-14). DM en FRANCÉS (catálogo de la boutique + uñas con botón a Booksy). MANDADO. Precio exterior sin definir (EUR).
+- 2026-12-21 · @anelira.nails: Tamy decidió NO mandarle. > Antes (2026-12-21): anotado como MANDADO. Corrección: SIN MANDAR, descartado.
