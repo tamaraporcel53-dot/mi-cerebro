@@ -667,3 +667,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @julietacugliari (Juli, joyería) contestó por WhatsApp (+54 9 11 2796-4301): ya lo tienen armado; quien escribe 'catálogo' en Instagram recibe automático su página web; info mayorista en el perfil de WhatsApp. = Ya tiene web. Cerrado, sin seguimiento.
 - 2026-12-21 · @nat.headspa (Estilo Nat, Natalia Silva; Lic. en Nutrición, dermatocosmiatra facial y corporal, HEAD SPA; calle 12 N° 685 e/ 45 y 46, LA PLATA; 1.665 seguidores; bio dice 'Turnos 👇' pero NO tiene link; activa, último 2026-12-11). DM MANDADO.
 - 2026-12-21 · @toque_di_gio (Giovanna, peluquería): CONTESTÓ, quiere info (según Tamy). Respuesta armada: muestra gratis primero, se le pide WhatsApp, lista de servicios (precios o 'Consultá') y zona. Sin precio hasta ver la muestra (igual que La Casona).
+- 2026-12-21 · @arenaestudio.lp (La Plata): CONTESTÓ 'no gracias, recién estamos empezando'. CERRADO, no insistir.
