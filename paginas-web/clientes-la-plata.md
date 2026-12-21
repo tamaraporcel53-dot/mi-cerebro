@@ -645,3 +645,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @studiombskin (Mb Skin, Micaela Bernhardt, dermocosmiatra e instrumentadora quirúrgica; tratamientos faciales; Munro - Vicente López; 1.799 seguidores; link a WhatsApp; destacadas Before/after, Studio, Reseñas, Homie Care, Servicios MB; activa, último 2026-12-15). DM MANDADO.
 - 2026-12-21 · @studiombskin: Tamy pidió sumar que también hace catálogo; mensaje corto de agregado armado (MANDADO).
 - 2026-12-21 · @julietacugliari (Juli; vende joyería por mayor y menor; 70,8 mil seguidores; bio 'mandame Catálogo y te llega la info mayorista'; link solo WhatsApp; destacadas China, Dubai, REFERENCIAS, COMPRAR, Clientes; activa, posts 2026-12-20). DM con ángulo catálogo online mayorista/minorista. MANDADO.
+- 2026-12-21 · @julietacugliari respondió con mensaje automático que deriva a su WhatsApp. Mensaje adaptado para WhatsApp armado.
