@@ -652,3 +652,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @arenaestudio.lp (Arena Estudio; lifting, laminado, perfilado, semipermanente, soft gel; Calle 34 e/ 7 y 8, La Plata; 169 seguidores, cuenta nueva; link WhatsApp 'Reservá tu turno'; muy activa, último 2026-12-18). DM MANDADO.
 - 2026-12-21 · @fobsbi.nails (Belén Toro Segovia & staff; especialista nivelación y uñas sanas, +6 años; cursos; Adrogué zona centro; 23,6 mil seguidores; bio solo link a Threads, sin WhatsApp ni web; reels casi a diario, último 2026-12-20). DM (turnos + cursos + catálogo) MANDADO.
 - 2026-12-21 · @fobsbi.nails: Tamy ya le había escrito antes. El DM nuevo NO se manda. Sin seguimiento.
+- 2026-12-21 · Tamy confirmó que el REEL The Skin Atelier (caso real) YA ESTÁ PUBLICADO.
