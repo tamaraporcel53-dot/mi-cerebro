@@ -638,3 +638,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-19 · @themarinails.studio (Mari Meza, manicurista, Manta, ECUADOR según el título de la página; perfil restringido +15, no se pudo ver bio ni posts sin iniciar sesión). DM general armado en 'tú', sin mandar.
 - 2026-12-21 · Tamy confirmó MANDADOS todos los DMs de perfiles que pasó ella: @calmaestetica, @peperina.studio, @peluqueriaestilounico, @magneticaa.nails, @athina.beautystudio, @anazanotto.nail, @celularesvarela_, @jesicafarinanails, @toque_di_gio, @auraesteticaa, @sakurablossom_bienestar, @nashskin, @themarinails.studio (y Vale Rivero, sin confirmar si fue por WhatsApp).
 - 2026-12-21 · Vale Rivero: Tamy no tiene su número; se le pasa el mensaje para mandar por Instagram (@nailsby.valenr). Sin mandar.
+- 2026-12-21 · Vale Rivero (@nailsby.valenr): Tamy vio que YA le había mandado mensaje antes. No se manda el nuevo. Sin seguimiento hasta que conteste.
