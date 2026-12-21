@@ -648,3 +648,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @julietacugliari respondió con mensaje automático que deriva a su WhatsApp. Mensaje adaptado para WhatsApp armado.
 - 2026-12-21 · @julietacugliari: mensaje MANDADO también por WhatsApp. Esperar respuesta, sin seguimiento.
 - 2026-12-21 · @candeojeda_nails (Candela Ojeda; uñas, experta en uña natural; talleres presenciales y personalizados; La Unión, Ezeiza; 1.334 seguidores; turnos por MD + link WhatsApp; destacadas Clientas/Alumnas/IMPORTANTE; activa, último 2026-12-20). DM (turnos + talleres + 'también hago catálogo') MANDADO.
+- 2026-12-21 · @bytizianaa (By Tiziana, salón: manos, pies, pestañas, cejas, cosmetología; 3.098 seguidores; YA tiene agenda online agora.red/bytiziana + 1 link más; muy activa, último 2026-12-20). DM con ángulo 'vidriera que complementa la agenda' + catálogo. MANDADO.
