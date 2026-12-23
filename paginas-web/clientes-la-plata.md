@@ -674,3 +674,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-23 · Roma Nails y el resto: Tamy confirma que les mandó todo; ninguna contestó. La Casona: Tamy revisa si el presupuesto fue por WhatsApp o Instagram.
 - 2026-12-23 · @toque_di_gio: CORRECCIÓN. > Antes (2026-12-23): 'le mandó la muestra (capturas + mensaje)'. En realidad solo le había mandado la info; las capturas se las manda hoy (MANDADO) con mensaje pidiendo WhatsApp para pasarle la página completa.
 - 2026-12-23 · La Casona: Tamy no recuerda si la muestra salió por WhatsApp (número viejo) o por Instagram; le reenvía hoy las capturas por Instagram (MANDADO) pidiendo WhatsApp para pasarle la página completa. Presupuesto sigue sin mandar.
+- 2026-12-23 · La Casona: vio el mensaje con las capturas (visto en Instagram, según Tamy). Esperando respuesta / WhatsApp.
