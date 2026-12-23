@@ -669,3 +669,6 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-21 · @toque_di_gio (Giovanna, peluquería): CONTESTÓ, quiere info (según Tamy). Respuesta armada: muestra gratis primero, se le pide WhatsApp, lista de servicios (precios o 'Consultá') y zona. Sin precio hasta ver la muestra (igual que La Casona).
 - 2026-12-21 · @arenaestudio.lp (La Plata): CONTESTÓ 'no gracias, recién estamos empezando'. CERRADO, no insistir.
 - 2026-12-21 · @toque_di_gio (Giovanna): MUESTRA ARMADA sin que la pida (pedido de Tamy). paginas-web/giovanna (fábrica, estilo claro rosa; logo de su perfil; frase 'La belleza está en los detalles' sacada de su logo). Servicios de la bio y destacadas, todos 'Consultá'. Fotos de IG de baja calidad (casi todo son reels con texto); no se usó la de la nena (v17). Zona y WhatsApp vacíos. Descargas/Propuestas/Toque di Gio - Giovanna peluqueria. SIN ENVIAR.
+- 2026-12-23 · Beauty Store: 2.ª cuota $95.000 SIN PAGAR; fecha acordada 2026-12-28 (según Tamy; quizás 1 o 2 días antes). No se adelanta.
+- 2026-12-23 · @toque_di_gio: Tamy le MANDÓ la muestra (capturas + mensaje); sin respuesta. Tamy pidió un 2.º mensaje corto por Instagram (ella había pedido info).
+- 2026-12-23 · Roma Nails y el resto: Tamy confirma que les mandó todo; ninguna contestó. La Casona: Tamy revisa si el presupuesto fue por WhatsApp o Instagram.
