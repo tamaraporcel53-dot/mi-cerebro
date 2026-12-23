@@ -676,3 +676,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-23 · La Casona: Tamy no recuerda si la muestra salió por WhatsApp (número viejo) o por Instagram; le reenvía hoy las capturas por Instagram (MANDADO) pidiendo WhatsApp para pasarle la página completa. Presupuesto sigue sin mandar.
 - 2026-12-23 · La Casona: vio el mensaje con las capturas (visto en Instagram, según Tamy). Esperando respuesta / WhatsApp.
 - 2026-12-23 · La Casona: precio mandado por Instagram (MANDADO): $150.000 en 2 pagos de $75.000, entrega 48 h desde que pasa precios/material; se le pide WhatsApp para la página completa. Dominio y mantenimiento no mencionados.
+- 2026-12-23 · La Casona: > Antes (2026-12-23): precio mandado solo $150.000. Tamy pidió rehacerlo con las dos opciones: SIN dominio $150.000 (2 x $75.000) y CON dominio propio $190.000 (2 x $95.000), en 2 pagos sin apuro.
