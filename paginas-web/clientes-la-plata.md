@@ -684,3 +684,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-24 · La Casona: el PDF del presupuesto tenía el WhatsApp VIEJO (1759, se hizo antes del cambio de número). Corregido a 221 682-1745 y regenerado. No se había mandado.
 - 2026-12-24 · @toque_di_gio: Tamy confirmó que YA LE MANDÓ (página de muestra y presupuesto con y sin dominio). Esperando respuesta.
 - 2026-12-24 · @titasluxenails · Anita, uñas en Mickleham, Melbourne (Australia), 2.446 seguidores · turnos por DM, link a TikTok y 1 más (sin revisar) · DM en INGLÉS con página + catálogo · MANDADO (perfil pasado por Tamy).
+- 2026-12-24 · @titasluxenails: NO SE MANDÓ, Tamy decidió no escribirle. > Antes (2026-12-24): figuraba como MANDADO.
