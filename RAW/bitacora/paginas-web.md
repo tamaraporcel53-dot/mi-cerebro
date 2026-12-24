@@ -111,3 +111,4 @@
 - 2026-12-24 · Tarjeta 'Feliz Navidad' para clientes de Tamy, sin nombre (1080x1350, para WhatsApp): fondo Kie 4 créditos (ramas, moño y bolitas rojas sobre papel crema), marca tamy. Fuente marca/tarjeta-navidad.html; Descargas/posteos-tamy/TARJETA Feliz Navidad para clientes.png.
 - 2026-12-24 · Tamy avisó que YA SUBIÓ la tarjeta 'Feliz Navidad' (subida a redes, según ella; no dijo si a historia o al feed).
 - 2026-12-24 · historia-24 'El mejor regalo para tu negocio' (Navidad + 2027; sigue a la tarjeta de Navidad): caja de regalo abierta Kie 4 créditos, celular con AUREA rotulada PÁGINA DE MUESTRA, moño recortado por color y puesto encima del celular; responder con corazón por muestra gratis. Descargas/posteos-tamy. SIN SUBIR.
+- 2026-12-24 · historia-24 'El mejor regalo para tu negocio': Tamy dijo 'listo' después de recibirla; se toma como SUBIDA.
