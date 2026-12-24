@@ -13,15 +13,13 @@
  },
  "logo": "perfil.jpg",
  "descripcion": "Toque di Gio, peluquería y beauty en Mar del Plata: peinados para todo tipo de eventos, maquillaje social, color, corte, nutrición y tratamientos capilares.",
- "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
+ "nota_propuesta": "Muestra con fotos de ejemplo",
  "hero": {
   "antetitulo": "Peluquería & Beauty · Mar del Plata",
   "titulo": "La belleza está *en los detalles*",
-  "texto": "Peinados para todo tipo de eventos, maquillaje social, color, corte y tratamientos para tu pelo. Elegí tu servicio y pedí tu turno.",
-  "foto": "v19.jpg",
-  "foto_alt": "Peinado hecho por Giovanna",
-  "foto2": "v14.jpg",
-  "foto2_alt": "Pelo liso y brillante",
+  "texto": "Peinados, make up, color, corte y tratamientos. Elegí tu servicio y pedí tu turno.",
+  "foto": "g-hero.jpg",
+  "foto_alt": "Recogido con perlas para evento",
   "chips": [
    "Peinados",
    "Make up social",
@@ -34,29 +32,36 @@
  "servicios": [
   {
    "nombre": "Peinados para eventos",
-   "texto": "Peinados para todo tipo de eventos, pensados para vos y tu ocasión.",
-   "foto": "v19.jpg",
+   "texto": "Recogidos, trenzas y ondas pensados para vos, tu vestido y tu ocasión.",
+   "foto": "g-peinado.jpg",
    "precio": "Consultá",
    "precio_detalle": "Precio"
   },
   {
    "nombre": "Maquillaje social",
-   "texto": "Make up social para acompañar tu peinado en cumpleaños, fiestas y eventos.",
-   "foto": "v18.jpg",
+   "texto": "Make up para acompañar tu peinado en fiestas, cumpleaños y eventos.",
+   "foto": "g-makeup.jpg",
    "precio": "Consultá",
    "precio_detalle": "Precio"
   },
   {
-   "nombre": "Color, corte y nutrición",
-   "texto": "Color, corte de puntas y nutrición para que tu pelo quede sano y con brillo.",
-   "foto": "v14.jpg",
+   "nombre": "Color",
+   "texto": "Color para renovar tu look, con consejos para cuidarlo en casa.",
+   "foto": "g-color.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Corte",
+   "texto": "Corte y puntas para que tu pelo se vea prolijo y con movimiento.",
+   "foto": "g-corte.jpg",
    "precio": "Consultá",
    "precio_detalle": "Precio"
   },
   {
    "nombre": "Keratina y tratamientos",
-   "texto": "Keratina, máscaras y tratamientos capilares para un pelo liso, suave y fácil de peinar.",
-   "foto": "v12c.jpg",
+   "texto": "Keratina, nutrición y máscaras para un pelo suave y con brillo.",
+   "foto": "g-keratina.jpg",
    "precio": "Consultá",
    "precio_detalle": "Precio"
   }
@@ -64,8 +69,6 @@
  "galeria_titulo": "Mis *trabajos*",
  "galeria": [
   "v19.jpg",
-  "v18.jpg",
-  "v14.jpg",
   "v12c.jpg"
  ],
  "sobre": {
