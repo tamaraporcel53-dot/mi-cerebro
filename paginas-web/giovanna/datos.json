@@ -4,41 +4,99 @@
  "subtitulo": "Peluquería & Beauty",
  "instagram": "toque_di_gio",
  "estilo": "claro",
- "colores": {"primario": "#C27C8E", "oscuro": "#7E4A5A", "fondo": "#FFFFFF", "fondo2": "#FBEFF2", "texto": "#3A2A2F"},
+ "colores": {
+  "primario": "#C27C8E",
+  "oscuro": "#7E4A5A",
+  "fondo": "#FFFFFF",
+  "fondo2": "#FBEFF2",
+  "texto": "#3A2A2F"
+ },
  "logo": "perfil.jpg",
- "descripcion": "Toque di Gio, peluquería y beauty: peinados para todo tipo de eventos, maquillaje social, color, corte, nutrición y tratamientos capilares.",
+ "descripcion": "Toque di Gio, peluquería y beauty en Mar del Plata: peinados para todo tipo de eventos, maquillaje social, color, corte, nutrición y tratamientos capilares.",
  "nota_propuesta": "Muestra con las fotos y los datos de tu Instagram",
  "hero": {
-  "antetitulo": "Peluquería & Beauty",
+  "antetitulo": "Peluquería & Beauty · Mar del Plata",
   "titulo": "La belleza está *en los detalles*",
   "texto": "Peinados para todo tipo de eventos, maquillaje social, color, corte y tratamientos para tu pelo. Elegí tu servicio y pedí tu turno.",
-  "foto": "v19.jpg", "foto_alt": "Peinado hecho por Giovanna",
-  "foto2": "v14.jpg", "foto2_alt": "Pelo liso y brillante",
-  "chips": ["Peinados", "Make up social", "Color y corte", "Tratamientos"]
+  "foto": "v19.jpg",
+  "foto_alt": "Peinado hecho por Giovanna",
+  "foto2": "v14.jpg",
+  "foto2_alt": "Pelo liso y brillante",
+  "chips": [
+   "Peinados",
+   "Make up social",
+   "Color y corte",
+   "Tratamientos"
+  ]
  },
  "servicios_titulo": "Mis *servicios*",
  "servicios_texto": "Elegí lo que te querés hacer y pedí tu turno por WhatsApp.",
  "servicios": [
-  {"nombre": "Peinados para eventos", "texto": "Recogidos, semirecogidos y peinados para cumpleaños, casamientos, egresos y cualquier ocasión.", "foto": "v19.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Maquillaje social", "texto": "Un make up que acompaña tu peinado y te dura toda la noche.", "foto": "v18.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Color, corte y nutrición", "texto": "Color, corte de puntas y nutrición para que tu pelo quede sano y con brillo.", "foto": "v14.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
-  {"nombre": "Keratina y tratamientos", "texto": "Keratina, máscaras y tratamientos capilares para un pelo liso, suave y fácil de peinar.", "foto": "v12c.jpg", "precio": "Consultá", "precio_detalle": "Precio"}
+  {
+   "nombre": "Peinados para eventos",
+   "texto": "Peinados para todo tipo de eventos, pensados para vos y tu ocasión.",
+   "foto": "v19.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Maquillaje social",
+   "texto": "Make up social para acompañar tu peinado en cumpleaños, fiestas y eventos.",
+   "foto": "v18.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Color, corte y nutrición",
+   "texto": "Color, corte de puntas y nutrición para que tu pelo quede sano y con brillo.",
+   "foto": "v14.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Keratina y tratamientos",
+   "texto": "Keratina, máscaras y tratamientos capilares para un pelo liso, suave y fácil de peinar.",
+   "foto": "v12c.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
  ],
  "galeria_titulo": "Mis *trabajos*",
- "galeria": ["v19.jpg", "v18.jpg", "v14.jpg", "v12c.jpg"],
+ "galeria": [
+  "v19.jpg",
+  "v18.jpg",
+  "v14.jpg",
+  "v12c.jpg"
+ ],
  "sobre": {
-  "menu": "Sobre mí", "eyebrow": "Sobre mí",
+  "menu": "Sobre mí",
+  "eyebrow": "Sobre mí",
   "titulo": "Hola, soy *Giovanna*",
-  "textos": ["Hago peinados para todo tipo de eventos y maquillaje social, y también color, corte, nutrición y tratamientos capilares.",
-             "Para mí la belleza está en los detalles: por eso cada peinado lo pienso para vos y para tu ocasión."],
-  "foto": "v18.jpg"
+  "textos": [
+   "Hago peinados para todo tipo de eventos y maquillaje social, y también color, corte, nutrición y tratamientos capilares.",
+   "Para mí la belleza está en los detalles: por eso cada peinado lo pienso para vos y para tu ocasión."
+  ]
  },
- "datos_contacto": [["Instagram", "@toque_di_gio"], ["Turnos", "Por WhatsApp"]],
+ "datos_contacto": [
+  [
+   "Zona",
+   "Mar del Plata"
+  ],
+  [
+   "Instagram",
+   "@toque_di_gio"
+  ],
+  [
+   "Turnos",
+   "Por WhatsApp"
+  ]
+ ],
  "reserva": "whatsapp",
  "whatsapp": "",
  "saludo": "¡Hola Gio!",
  "reserva_titulo": "Pedí tu *turno*",
- "reserva_texto": "Elegí el servicio, el día y el horario. El pedido te llega armado por WhatsApp y te confirmo el turno.",
- "pie": "Toque di Gio · Peluquería & Beauty · @toque_di_gio",
- "mensaje": ""
+ "reserva_texto": "Elegí el servicio, el día y el horario. Me llega tu pedido por WhatsApp y te confirmo el turno.",
+ "pie": "Toque di Gio · Peluquería & Beauty · Mar del Plata · @toque_di_gio",
+ "mensaje": "",
+ "visita_titulo": "Te espero en *Mar del Plata*"
 }

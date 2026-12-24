@@ -141,8 +141,9 @@ def armar(d):
         ps = "".join(f"<p>{e(p)}</p>" for p in so.get("textos", []))
         datos = "".join(f"<div><b>{e(a)}</b><span>{e(b)}</span></div>" for a, b in so.get("datos", []))
         datos = f'<div class="datos">{datos}</div>' if datos else ""
-        sec_sobre = f"""<section class="sobre" id="nosotros"><div class="wrap sobre-grid">
-<div class="foto">{img_tag(so.get('foto'), nombre)}</div>
+        foto_sobre = f"<div class='foto'>{img_tag(so['foto'], nombre)}</div>" if so.get("foto") else ""
+        sec_sobre = f"""<section class="sobre" id="nosotros"><div class="wrap{" sobre-grid" if foto_sobre else ""}">
+{foto_sobre}
 <div><span class="eyebrow">{e(so.get('eyebrow', 'Nosotros'))}</span><h2 style="margin-bottom:18px">{con_em(so.get('titulo'))}</h2>{ps}{datos}</div>
 </div></section>"""
     secciones_menu.append(("visitanos", "Contacto"))
