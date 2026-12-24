@@ -685,3 +685,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-24 · @toque_di_gio: Tamy confirmó que YA LE MANDÓ (página de muestra y presupuesto con y sin dominio). Esperando respuesta.
 - 2026-12-24 · @titasluxenails · Anita, uñas en Mickleham, Melbourne (Australia), 2.446 seguidores · turnos por DM, link a TikTok y 1 más (sin revisar) · DM en INGLÉS con página + catálogo · MANDADO (perfil pasado por Tamy).
 - 2026-12-24 · @titasluxenails: NO SE MANDÓ, Tamy decidió no escribirle. > Antes (2026-12-24): figuraba como MANDADO.
+- 2026-12-24 · @biocore.tuc · Lic. Anna Maldonado, kinesióloga (suelo pélvico, estética, terapias holísticas), por el nombre sería Tucumán (sin confirmar), 78 seguidores, sin web ni WhatsApp en la bio · DM con página + catálogo de servicios · MANDADO (perfil pasado por Tamy).
