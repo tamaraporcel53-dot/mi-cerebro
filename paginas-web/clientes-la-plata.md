@@ -698,3 +698,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2026-12-24 · @aramfe.beauty: NO SE MANDÓ, Tamy decidió no escribirle (segunda del exterior que saltea hoy, después de @titasluxenails).
 - 2026-12-24 · @gaby_nailsart01 · Gaby, manicurista (base rubber, builder gel), 411 seguidores, sin link ni ciudad en la bio; usó el hashtag #manicuristacubana, así que puede no estar en Argentina (sin confirmar) · se le avisó a Tamy antes de armar el DM. SIN MANDAR.
 - 2026-12-24 · @gaby_nailsart01: Tamy decidió que SÍ le escribe. DM de tú (posible cubana, ciudad sin confirmar) con página + catálogo de servicios y diseños, y pregunta en qué ciudad atiende · MANDADO.
+- 2026-12-24 · @exelgreenline · Exel Green Line, marca de cosmética vegana (de Bio Exel), 34,6 mil seguidores · YA TIENE TIENDA ONLINE (exelgreenline.com, por linktr.ee) · se aconsejó a Tamy saltearla. SIN MANDAR.
