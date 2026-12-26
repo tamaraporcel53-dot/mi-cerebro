@@ -1,0 +1,26 @@
+{
+ "nombre": "Alejandra", "carpeta": "Alejandra - cosmetologia Moron", "subtitulo": "Cosmetóloga · Morón",
+ "instagram": "cosmetologia.alejandra", "estilo": "claro",
+ "colores": {"primario": "#5A6140", "oscuro": "#3C4229", "fondo": "#FCF9F6", "fondo2": "#F3E7E0", "texto": "#2F2D26"},
+ "descripcion": "Alejandra, cosmetóloga en Morón: dermaplaning, peeling vegetal, Baby Lips, ADN de salmón y más.",
+ "nota_propuesta": "Fotos de ejemplo, después van las tuyas",
+ "hero": {"antetitulo": "Cosmetología en Morón", "titulo": "Tu piel, *cuidada* de verdad",
+  "texto": "Tratamientos faciales explicados paso a paso y con productos aprobados por ANMAT. Contame qué necesita tu piel y pedí tu turno.",
+  "foto": "hero.jpg", "foto_alt": "Mujer con vincha blanca tocándose el rostro", "chips": ["Dermaplaning", "Microneedling", "Peelings vegetales", "Alta frecuencia"]},
+ "servicios_titulo": "Elegí tu *tratamiento*", "servicios_texto": "Tocá el que te interese y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {"nombre": "Dermaplaning", "texto": "Retira células superficiales y vello fino. La piel queda suave, luminosa y uniforme.", "foto": "derma.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Peeling vegetal", "texto": "Limpia los poros y retira impurezas y grasitud, para dejar la piel lista para recibir los activos.", "foto": "peeling.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Electroporación con ácido hialurónico", "texto": "Una técnica suave que ayuda a que el ácido hialurónico hidrate la piel donde más lo necesita.", "foto": "hialu.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Protocolo Baby Lips", "texto": "Nutrición profunda para labios resecos, con brillo a tu medida. No es un tatuaje ni un labial permanente.", "foto": "labios.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "ADN de salmón", "texto": "Para un rostro que necesita un descanso. Acompaña tu belleza natural, sin cambiar tu expresión.", "foto": "adn.jpg", "precio": "Consultá", "precio_detalle": "Precio"},
+  {"nombre": "Exosomas", "texto": "Un tratamiento de renovación en cuatro pasos, para la piel cansada, opaca o con falta de firmeza.", "foto": "exosomas.jpg", "precio": "Consultá", "precio_detalle": "Precio"}
+ ],
+ "sobre": {"menu": "Sobre mí", "eyebrow": "Sobre mí", "titulo": "Hola, soy *Alejandra*",
+  "textos": ["Soy cosmetóloga en Morón, especializada en microneedling, dermaplaning, alta frecuencia, electroporación y peelings vegetales.",
+   "Trabajo exclusivamente con productos aprobados por ANMAT, y te explico cada paso para que sepas qué le hacemos a tu piel y por qué."]},
+ "datos_contacto": [["Zona", "Morón, Buenos Aires"], ["WhatsApp", "11 3260-4952"], ["Instagram", "@cosmetologia.alejandra"], ["Atención", "Con turno previo"]],
+ "reserva": "whatsapp", "whatsapp": "5491132604952", "saludo": "¡Hola Alejandra!",
+ "reserva_titulo": "Pedí tu *turno*", "reserva_texto": "Elegí el tratamiento, el día y el momento. Me llega todo junto por WhatsApp y te confirmo el horario.",
+ "pie": "Alejandra, cosmetóloga · Morón · @cosmetologia.alejandra", "mensaje": "", "visita_titulo": "Te espero en *Morón*"
+}
