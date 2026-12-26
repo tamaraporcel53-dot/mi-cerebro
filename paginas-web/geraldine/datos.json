@@ -1,0 +1,101 @@
+{
+ "nombre": "Trenzas Gerii",
+ "carpeta": "Trenzas Gerii - Geraldine",
+ "subtitulo": "Trenzas & Peinados",
+ "instagram": "trenzas.gerii",
+ "estilo": "oscuro",
+ "colores": {
+  "primario": "#F472B6",
+  "oscuro": "#2C0D33",
+  "fondo": "#17081B",
+  "fondo2": "#220C29",
+  "texto": "#FBEFF7"
+ },
+ "logo": "logo.jpg",
+ "descripcion": "Trenzas Gerii, trenzas cocidas, peinados, alisados y cursos en San Francisco Solano.",
+ "nota_propuesta": "Muestra con fotos de tu Instagram",
+ "hero": {
+  "antetitulo": "San Francisco Solano",
+  "titulo": "Tu próximo look *empieza acá*",
+  "texto": "Trenzas cocidas, peinados y alisados. Elegí tu diseño y pedí tu turno en un minuto.",
+  "foto": "t-lado.jpg",
+  "foto_alt": "Trenzas cocidas de costado hechas por Geraldine",
+  "chips": [
+   "Trenzas cocidas",
+   "Peinados",
+   "Alisados",
+   "Cursos"
+  ]
+ },
+ "servicios_titulo": "Elegí lo que *te querés hacer*",
+ "servicios_texto": "Tocá el que te guste y pedí tu turno por WhatsApp.",
+ "servicios": [
+  {
+   "nombre": "Trenzas cocidas",
+   "texto": "Diseños pegados al cuero cabelludo, con la cantidad de trenzas que elijas.",
+   "foto": "t-flequillo.jpg",
+   "posicion": "50% 30%",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Peinados con trenzas",
+   "texto": "Medio cabello trenzado y el resto suelto, para una salida o una fiesta.",
+   "foto": "p11.jpg",
+   "posicion": "50% 30%",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  },
+  {
+   "nombre": "Alisados y nutrición",
+   "texto": "Menos frizz, más brillo y suavidad.",
+   "foto": "t-alisado.jpg",
+   "precio": "Consultá",
+   "precio_detalle": "Precio"
+  }
+ ],
+ "galeria_titulo": "Mis *diseños*",
+ "galeria": [
+  "t-cocidas.jpg",
+  "t-corazon.jpg",
+  "p09.jpg",
+  "t-flequillo.jpg",
+  "p11.jpg"
+ ],
+ "sobre": {
+  "menu": "Sobre mí",
+  "eyebrow": "Sobre mí",
+  "titulo": "Hola, soy *Geraldine*",
+  "textos": [
+   "Hago trenzas cocidas, peinados y alisados en San Francisco Solano, y también enseño a trenzar.",
+   "Trenzas Gerii lo construyo con amor, esfuerzo y dedicación, en cada peinado y en cada curso que doy."
+  ]
+ },
+ "datos_contacto": [
+  [
+   "Zona",
+   "San Francisco Solano"
+  ],
+  [
+   "Dirección",
+   "Av. 24 y Monteverde"
+  ],
+  [
+   "WhatsApp",
+   "11 3675-1022"
+  ],
+  [
+   "Instagram",
+   "@trenzas.gerii"
+  ]
+ ],
+ "mapa": "Av. 24 y Monteverde, San Francisco Solano, Buenos Aires",
+ "reserva": "whatsapp",
+ "whatsapp": "5491136751022",
+ "saludo": "¡Hola Geri!",
+ "reserva_titulo": "Pedí tu *turno*",
+ "reserva_texto": "Elegí el servicio, el día y el horario. Me llega todo junto por WhatsApp y te confirmo el turno.",
+ "pie": "Trenzas Gerii · San Francisco Solano · @trenzas.gerii",
+ "mensaje": "",
+ "visita_titulo": "Te espero en *Solano*"
+}

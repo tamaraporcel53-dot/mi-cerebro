@@ -118,3 +118,4 @@
 - 2026-12-26 · Tamy confirmó que SUBIÓ el reel 'Feliz Navidad' el 2026-12-24 a la noche. Al 2026-12-26 todavía no contestó nadie de los 11 DM del 24, ni avisó novedades de Giovanna o La Casona.
 - 2026-12-26 · historia-25 'Que tu negocio arranque el 2027 con su propia página' (Año Nuevo; dueña de local argentina, copas y detalles dorados, foto Kie 4 créditos; responder con corazón blanco). Descargas/posteos-tamy. SIN SUBIR.
 - 2026-12-26 · Beauty Store: cobrada la 2.ª cuota $95.000, según Tamy, 2 días antes de la fecha acordada. Cliente saldado.
+- 2026-12-26 · Muestra Trenzas Gerii: las fotos de un posteo abierto (/p/...) bajan en 3024x4032, mucho mejores que las de la grilla (640 px); usarlas para portadas. Con fotos reales la muestra se ve mejor que con ilustrativas. Con 4 capturas de Edge en paralelo a veces falta una foto o una captura: usar 2 y mirar siempre el resultado. Kie: 3 imágenes (12 créditos), se usó 1.
