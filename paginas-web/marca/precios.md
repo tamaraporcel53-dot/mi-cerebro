@@ -29,3 +29,13 @@ Forma de pago: 50% al empezar, 50% al entregar.
 - Cobro desde afuera: SIN DEFINIR. Tamy tiene tarjeta argentina (sirve para pagar, no para recibir). Recomendado por Claude 2026-12-07: PAYONEER (pedido de pago con tarjeta + retiro a cuenta en USD de banco argentino; comisiones sin confirmar). PayPal como alternativa (retirar a Argentina es caro y complicado). Se abre cuando una clienta de afuera diga que sí; la abre Tamy.
 - Cuotas: solo en privado, igual que en Argentina (ver memoria cuotas-no-publicar).
 - 2026-12-07 Global66 (preguntado por Tamy): su link de pago cobra solo desde 5 países (Chile, México, Perú, Colombia, Argentina, según su web); NO Brasil, Uruguay ni EE.UU. Sirve como 2.ª opción para Colombia/Chile; Payoneer sigue como principal. Comisiones sin confirmar.
+
+## Contenido mensual para Instagram (servicio nuevo, decidido por Tamy el 2026-12-28)
+
+| Pack mensual | Qué incluye | Precio |
+|---|---|---|
+| Esencial | 8 historias + 4 publicaciones con texto | $ 100.000 |
+| Completo | 12 historias + 6 publicaciones + 2 videos | $ 150.000 |
+| Premium | 16 historias + 8 publicaciones + 4 videos + cambios en su página o catálogo | $ 200.000 |
+
+Pago por adelantado, mes a mes. Calendario con qué subir cada día. Una ronda de cambios por mes. Lo sube la clienta (nunca pedir contraseñas). No se prometen seguidores ni ventas. Para negocios con local o mucho movimiento; a las que recién arrancan, catálogo o página. Precio solo en privado.
