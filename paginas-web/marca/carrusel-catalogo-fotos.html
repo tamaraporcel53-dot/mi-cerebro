@@ -1,0 +1,34 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@400;500&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Jost;color:#171412;background:#F1EAE0;position:relative}
+.eb{font-size:26px;letter-spacing:.26em}h1{font:500 104px/1 'Cormorant Garamond'}h2{font:500 84px/1.02 'Cormorant Garamond'}i{color:#8A6A3F}
+p{font-size:36px;line-height:1.38}
+.a{position:absolute}.tx{left:80px;width:425px}.tx p{margin-top:30px}
+.tel{position:absolute;width:440px;height:900px;border:13px solid #1d1a18;border-radius:62px;background:#FCF9F5;overflow:hidden;box-shadow:0 34px 60px rgba(40,32,26,.28)}
+.tel .it{height:437px;display:flex;flex-direction:column}.tel .it+.it{background:#F3E7DD}.tel .it img{width:100%;height:236px;object-fit:cover;display:block}.tel .b{padding:16px 24px;flex:1;display:flex;flex-direction:column}
+.tel h3{font:500 36px/1 'Cormorant Garamond'}.tel .b p{font-size:19px;line-height:1.32;margin:8px 0 0;color:#4b423a;flex:1}.pie{display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:500;color:#8A6A3F}.pie span{background:#171412;color:#fff;font-size:18px;font-weight:400;border-radius:40px;padding:10px 20px}
+.tapa{height:100%;padding:44px 26px;text-align:center;background:#F3E7DD}.tapa img{width:300px;height:400px;object-fit:cover;object-position:50% 20%;border-radius:150px 150px 18px 18px;margin:26px 0 30px}.tapa b{font:500 34px 'Cormorant Garamond'}.tapa h3{font-size:62px;line-height:.95}.tapa small{display:block;font-size:18px;margin-top:20px;color:#5b5148}
+.wa{height:100%;background:#EFE7DC;font-size:23px;line-height:1.35}.wa header{background:#1f6f5c;color:#fff;padding:34px 26px 20px;font-size:26px;font-weight:500}.m{margin:20px 20px 0 60px;background:#DDF3CE;border-radius:18px;padding:14px 18px}.m.o{background:#fff;margin:20px 60px 0 20px}.pdf{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.7);border-radius:12px;padding:12px}.pdf b{background:#c8453b;color:#fff;border-radius:8px;padding:12px 9px;font-size:17px}
+.card{background:#FBF8F3;border-radius:36px;box-shadow:0 16px 44px rgba(40,32,26,.16)}
+.mini{position:absolute;top:470px;width:290px;height:470px;border-radius:26px;overflow:hidden;background:#FBF8F3;box-shadow:0 18px 40px rgba(40,32,26,.2);text-align:center}.mini img{width:100%;height:335px;object-fit:cover;display:block}.mini b{display:block;font:500 44px/1 'Cormorant Garamond';margin-top:28px}.mini span{font-size:22px;color:#5b5148}
+.fi{position:absolute;left:80px;right:80px;bottom:46px;display:flex;justify-content:space-between;align-items:baseline;font-size:20px;letter-spacing:.24em}.fi b{font:italic 500 46px 'Cormorant Garamond';letter-spacing:0}.ej{font-size:19px;letter-spacing:.06em;color:#5b5148}
+</style></head><body><script>
+var n=+(new URLSearchParams(location.search).get('n')||1),h='',A='../alejandra/img/',G='../giovanna/img/';
+var it=(f,t,x,p,pos)=>'<div class="it"><img src="'+f+'" style="object-position:'+(pos||'50% 45%')+'"><div class="b"><h3>'+t+'</h3><p>'+x+'</p><div class="pie">'+p+'<span>Consultar</span></div></div></div>';
+var tel=(c,st)=>'<div class="tel" style="'+st+'">'+c+'</div>';
+var tapa='<div class="tapa"><b>Tu negocio</b><img src="'+A+'hero.jpg"><h3>Catálogo <i>2027</i></h3><small>Servicios y precios</small></div>';
+if(n==1)h='<div class="a" style="left:80px;right:80px;top:96px"><div class="eb">CATÁLOGOS PARA TU NEGOCIO</div><h1 style="margin-top:26px">Dejá de mandar<br><i>foto por foto</i></h1></div>'+
+ tel(it(A+'peeling.jpg','Limpieza facial','Qué incluye, cuánto dura y para quién es.','$ 30.000')+it(A+'exosomas.jpg','Hidratación','Todo explicado, con su foto.','$ 35.000'),'left:560px;top:368px;transform:scale(.88) rotate(5deg)')+tel(tapa,'left:110px;top:352px;transform:scale(.88) rotate(-4deg)');
+if(n==2)h='<div class="a tx" style="top:400px"><h2>Cada cosa con <i>su foto y su precio</i></h2><p>Qué es, qué incluye y cuánto sale. Todo ordenado, con tu logo y tus colores.</p></div>'+tel(it(G+'g-color.jpg','Color','Qué incluye y cuánto dura.','$ 45.000','50% 30%')+it(G+'g-peinado.jpg','Peinado','Para fiestas y eventos.','$ 28.000','50% 30%'),'right:78px;top:215px;transform:scale(1.1) rotate(3deg)');
+if(n==3)h='<div class="a tx" style="top:400px"><h2>Lo mandás <i>en un toque</i></h2><p>Un solo archivo por WhatsApp, o un link en tu biografía. Lo miran tranquilas y te escriben sabiendo qué quieren.</p></div>'+
+ tel('<div class="wa"><header>Clienta</header><div class="m o">Hola, ¿me pasás precios?</div><div class="m"><div class="pdf"><b>PDF</b>Catálogo Tu negocio</div><div style="margin-top:10px">Hola, acá tenés todo.</div></div><div class="m o">Qué lindo, gracias.</div><div class="m o">Quiero la limpieza facial. ¿Tenés lugar el viernes?</div><div class="m">Sí, a las 16. ¿Te anoto?</div></div>','right:78px;top:215px;transform:scale(1.1) rotate(3deg)');
+if(n==4)h='<div class="a" style="left:80px;right:80px;top:110px"><h2>Sirve para <i>lo que vendas</i></h2><p style="margin-top:24px">Productos o servicios, muchos o pocos.</p></div>'+
+ [['foto-historia-25.jpg','Ropa','talles y precios','0% 64%'],[G+'g-peinado.jpg','Peluquería','trabajos y precios','50% 25%'],[A+'labios.jpg','Estética','tratamientos','50% 50%']].map((x,i)=>'<div class="mini" style="left:'+(80+i*315)+'px;top:'+(i==1?430:470)+'px"><img src="'+x[0]+'" style="object-position:'+x[3]+(i==0?';transform:scale(1.9);transform-origin:0% 78%':'')+'"><div style="position:relative;background:#FBF8F3;height:135px;padding-top:1px"><b>'+x[1]+'</b><span>'+x[2]+'</span></div></div>').join('')+
+ '<p class="a" style="left:80px;right:80px;top:1010px;text-align:center">También uñas, trenzas, joyería, comida,<br>decoración, calzado y lo que se te ocurra.</p>';
+if(n==5)h='<div class="a" style="inset:0;background:url(foto-compu-tamy-pagina.jpg) 50% 100%/0 no-repeat"></div><div class="a" style="left:80px;right:80px;top:120px;text-align:center"><div class="eb">DE UN DÍA PARA EL OTRO</div><h1 style="margin-top:28px">¿Querés <i>el tuyo?</i></h1><p style="margin-top:22px">Me pasás tus fotos y tus precios,<br>y al día siguiente lo tenés listo.</p></div>'+
+ '<div class="a" style="left:0;right:0;top:520px;height:520px;overflow:hidden">'+tel(tapa,'left:320px;top:0')+'</div>'+
+ '<div class="card a" style="left:80px;right:80px;top:1010px;padding:38px;text-align:center;font-size:40px;line-height:1.35">Escribime <b style="font-weight:500">CATÁLOGO</b><br>y te cuento cómo es</div>';
+document.body.innerHTML=h+'<div class="fi"><b>tamy</b>'+(n==4||n==5?'':'<span class="ej">Catálogo de ejemplo</span>')+'<span>'+(n==1?'DESLIZÁ →':n+' / 5')+'</span></div>';
+</script></body></html>
