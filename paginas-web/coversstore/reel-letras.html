@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=block">
+<style>*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#4C0E2B}
+.s{position:absolute;inset:0;overflow:hidden;text-align:center;font-family:"Bodoni Moda",serif}.v{color:#FCE2EA;background:radial-gradient(760px 820px at 50% 56%,#A23A66 0,#7A1C46 46%,#4C0E2B 100%)}.r{color:#741A42;background:radial-gradient(800px 900px at 50% 58%,#FFF1F5 0,#F8D8E2 55%,#EEB9CB 100%)}
+.h{position:absolute;left:40px;right:40px;font-size:112px;line-height:1.1;letter-spacing:-.01em;font-optical-sizing:none;font-variation-settings:"opsz" 30}.h i{font-size:1.14em}.h span{display:inline-block}
+img{position:absolute;left:0;right:0;margin:auto}.sh{filter:drop-shadow(0 12px 12px rgba(40,2,18,.35)) drop-shadow(0 60px 60px rgba(40,2,18,.4))}
+.ph{position:absolute;left:110px;top:560px;width:860px;height:1130px;border-radius:430px 430px 30px 30px;overflow:hidden}.ph div{position:absolute;inset:0;background:url(foto.webp) 50% 50%/cover}
+.ar{position:absolute;left:120px;right:120px;top:560px;bottom:0;border:2px solid rgba(252,226,234,.42);border-bottom:0;border-radius:420px 420px 0 0}.j{font:400 42px/1.5 Jost;letter-spacing:.01em}.h span b{display:inline-block;font-weight:400;white-space:pre}
+#s6{color:#F7DCE5;background:radial-gradient(700px 620px at 50% 43%,#84204D 0,#5E1236 55%,#430B26 100%)}
+#lw{position:absolute;left:230px;top:610px;width:620px;height:355px}#lw div{position:absolute;inset:0}
+.mk{-webkit-mask:url(logo-rosa.png) 50%/100% 100% no-repeat;mask:url(logo-rosa.png) 50%/100% 100% no-repeat}
+#lb{background:#D9A3B6}#lr{filter:drop-shadow(0 -1.5px 0 rgba(255,240,245,.55)) drop-shadow(0 3px 2px rgba(20,0,8,.75))}#lg2{filter:blur(16px)}
+#hz{position:absolute;left:0;top:500px;width:520px;height:580px;background:radial-gradient(closest-side,rgba(255,214,228,.24),transparent)}</style>
+<div class="s v" id="s1"><div class="h" style="top:740px;font-size:150px"><span>Tu iPhone</span><br><span>también</span><br><span><i>se viste</i></span></div></div>
+<div class="s r" id="s2"><div class="h" style="top:230px"><span>Un día,</span><br><span><i>estrellas</i></span></div><img class="sh" id="c2" src="estrellas.png" style="top:610px;height:1080px"></div>
+<div class="s v" id="s3"><div class="h" style="top:230px"><span>Otro día,</span><br><span><i>moños</i></span></div><img class="sh" id="c3" src="monos.png" style="top:600px;height:1100px"></div>
+<div class="s r" id="s4"><div class="h" style="top:230px"><span>Y otro día,</span><br><span><i>lo que quieras</i></span></div><div class="ph"><div id="c4"></div></div></div>
+<div class="s v" id="s5"><div class="ar"></div><div class="h" style="top:230px"><span>El outfit que tu</span><br><span><i>iPhone necesita</i></span></div><img class="sh" id="c5" src="fundas.png" style="top:640px;width:860px"></div>
+<div class="s" id="s6"><div id="hz"></div><div id="lw"><div id="lg2"><div class="mk" id="g2"></div></div><div id="lr"><div class="mk" id="lb"></div></div><div class="mk" id="g1"></div></div><div class="h" style="top:1030px;font-size:76px"><span><i>Elegí el tuyo</i></span><br><span>en la tienda online</span><br><span class="j" style="margin-top:34px">Envíos a todo el país</span></div></div>
+<script>
+const $=i=>document.getElementById(i),c=(x)=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-c(x),4),io=x=>{x=c(x);return x<.5?8*x**4:1-Math.pow(-2*x+2,4)/2};
+const T=[0,2.5,4.9,7.3,9.9,13.3],FIN=18.4,ST=.052,L=[];window.EV=[];
+T.forEach((a,i)=>{let t=a+[.25,.15,.15,.15,.15,1.6][i];if(i)EV.push(['paso',a-.3]);
+ document.querySelectorAll('#s'+(i+1)+' .h > span, #s'+(i+1)+' .h > i').forEach(sp=>{const box=sp.querySelector('i')||sp,tx=box.textContent;box.textContent='';const st=sp.classList.contains('j')?.022:ST;
+  [...tx].forEach(ch=>{const b=document.createElement('b');b.textContent=ch;box.append(b);L.push([b,t,i]);if(ch.trim()){if(!sp.classList.contains('j'))EV.push(['letra',t]);t+=st}});t+=.09})});
+EV.push(['luz',T[5]+.55]);
+window.seek=t=>{T.forEach((a,i)=>{const s=$('s'+(i+1)),k=i?io((t-a+.35)/.7):1;s.style.visibility=k>0&&t<(T[i+1]??99)+.4?'visible':'hidden';s.style.clipPath=`inset(${(1-k)*100}% 0 0 0)`;
+const l=t-a+.3,img=$('c'+(i+1));if(img){const p=eo(l/1.3);if(i==3)img.style.transform=`scale(${1.22-.05*l})`;else if(i==4)img.style.transform=`translateY(${(1-p)*260}px) scale(${.94+.02*l})`;else img.style.transform=`translateY(${(1-p)*500}px) rotate(${(i==1?-1:1)*(16*(1-p)+7-1.6*l)}deg)`}});
+for(const [b,a] of L){const p=eo((t-a)/.5);b.style.opacity=p;b.style.transform=`translateY(${(1-p)*34}px)`;b.style.filter=p<1&&p>0?`blur(${(1-p)*9}px)`:'none'}
+const u=t-T[5],ap=eo((u-.1)/1.1),sw=io((u-.45)/1.7),x=-35+170*sw,on=c((u-.45)/.25)*c((2.35-u)/.4),post=eo((u-1.5)/1);
+$('lw').style.opacity=ap;$('lw').style.transform=`scale(${.95+.05*ap+.006*Math.max(0,u-1)})`;
+$('lb').style.background=`linear-gradient(100deg,#FBE4EB ${x-14}%,#FFFFFF ${x}%,#B57A90 ${x+22}%)`;
+$('g1').style.background=`linear-gradient(100deg,transparent ${x-9}%,rgba(255,255,255,${on}) ${x}%,transparent ${x+9}%)`;
+$('g2').style.background=`linear-gradient(100deg,rgba(255,196,214,${.45*post}) ${x-30}%,rgba(255,226,236,${on}) ${x}%,transparent ${x+18}%)`;
+$('hz').style.opacity=on;$('hz').style.transform=`translateX(${230+6.2*x-260}px)`}
+seek(0)</script></html>
