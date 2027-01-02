@@ -789,3 +789,4 @@ Datos de Instagram del 2026-12-01, vistos sin sesión. Tamy frenó la búsqueda:
 - 2027-01-02 · @coversstore.ok: el reel para mandarles es 'REEL FINAL - Covers Store.mp4' (18 s, letras animadas con sonido y luz en el logo). Pendiente que Tamy lo apruebe y lo mande.
 - 2027-01-02 · @coversstore.ok: el reel para mandarles pasa a ser 'REEL FINAL 2 - Covers Store.mp4' (reemplaza a 'REEL FINAL'). Pendiente que Tamy lo apruebe y lo mande.
 - 2027-01-02 · @coversstore.ok: MANDADO el reel 'REEL FINAL 2' (Tamy lo aprobó: 'me encantó'). Están evaluando la propuesta de contenido mensual; avisan ellos. No escribirles de nuevo. Si piden publicarlo: cuando arranquen con un plan.
+- 2027-01-02 · @coversstore.ok: contestaron 'hermoso' al REEL FINAL 2. Tamy decidió dejarles usarlo en sus historias, sin compromiso (reemplaza lo anotado antes de 'publicarlo recién cuando arranquen'). Respuesta armada; siguen evaluando los precios. No insistir.
