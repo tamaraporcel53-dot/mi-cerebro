@@ -15,17 +15,24 @@ vec2 px=vec2(1.5/1080.,1.5/1920.);float T=texture(tx,tc).r*M;if(em>0.){g=mix(g,g
 float cu=smoothstep(.05,0.,e);g+=vec2(e1<e2?-1.:1.,0)*cu*1.3;
 vec3 n=normalize(vec3(-g*.62,1.));vec3 L=normalize(vec3(-.5,.62,.62));float df=dot(n,L)*.5+.5;
 float s1=pow(max(dot(n,normalize(L+vec3(0,0,1))),0.),18.),s2=pow(max(dot(n,normalize(vec3(.72,.15,1.))),0.),26.);
-vec3 b=mix(vec3(.55,.49,.49),vec3(.93,.90,.885),smoothstep(.28,.93,df));b+=vec3(1.,.985,.97)*s1*.25+vec3(.90,.93,1.)*s2*.12;
-b+=.026*vec3(sin(n.x*7.+h0*6.),sin(n.x*7.+h0*6.+2.1),sin(n.x*7.+h0*6.+4.2))*(1.-.5*s1);
+vec3 b=mix(vec3(.66,.59,.52),vec3(.945,.915,.87),smoothstep(.30,.97,df));b+=vec3(1.,.985,.955)*s1*.15+vec3(1.,.985,.955)*s2*.07;
+
 float LX=(uv.x-.28125)+(uv.y-.5)*.35-lz;b+=exp(-LX*LX*90.)*(.10+T*.55)*step(-5.,lz)*vec3(1.);
 if(em>0.)b=mix(b,b*vec3(.60,.54,.53),T*.62*em);
 b*=mix(1.,.80,cu);float a=smoothstep(-.0012,.0012,e);o=vec4(min(b,1.)*a+vec3(.30,.24,.24)*sh*(1.-a),a+sh*(1.-a));}`;
 const mk=(ty,s)=>{const q=gl.createShader(ty);gl.shaderSource(q,s);gl.compileShader(q);if(!gl.getShaderParameter(q,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(q);return q};
 const pr=gl.createProgram();gl.attachShader(pr,mk(gl.VERTEX_SHADER,`#version 300 es
 void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`));gl.attachShader(pr,mk(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
+if(!gl.getExtension('EXT_color_buffer_float'))throw 'sin float';
+const p2=gl.createProgram();gl.attachShader(p2,mk(gl.VERTEX_SHADER,`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}`));gl.attachShader(p2,mk(gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;uniform sampler2D a;uniform float n;out vec4 o;void main(){vec2 f=gl_FragCoord.xy;float d=(fract(52.9829189*fract(dot(f,vec2(.06711056,.00583715))))-.5)/255.;vec4 c=texelFetch(a,ivec2(f),0)*n;o=vec4(c.rgb+d*c.a,c.a);}`));gl.linkProgram(p2);
+const ft=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,ft);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA16F,1080,1920,0,gl.RGBA,gl.HALF_FLOAT,null);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);const fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ft,0);gl.bindFramebuffer(gl.FRAMEBUFFER,null);const un=gl.getUniformLocation(p2,'n');
 const U={};for(const k of['X','W','t','am','dir','em','ti','lz','gr','rv','tx'])U[k]=gl.getUniformLocation(pr,k);const TX={};
 return{cv,tex(name,draw){const m=document.createElement('canvas');m.width=1080;m.height=1920;const a=m.getContext('2d');a.fillStyle='#000';a.fillRect(0,0,1080,1920);const b=document.createElement('canvas');b.width=1080;b.height=1920;const x=b.getContext('2d');x.fillStyle='#fff';x.textAlign='center';draw(x);
 // r = letra nítida, g = relieve suave
 const s=document.createElement('canvas');s.width=1080;s.height=1920;const y=s.getContext('2d');y.filter='blur(5px)';y.drawImage(b,0,0);const A=x.getImageData(0,0,1080,1920),B=y.getImageData(0,0,1080,1920);for(let i=0;i<A.data.length;i+=4){A.data[i]=A.data[i+3];A.data[i+1]=B.data[i+3];A.data[i+2]=0;A.data[i+3]=255}
 const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,A);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);for(const w of[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T])gl.texParameteri(gl.TEXTURE_2D,w,gl.CLAMP_TO_EDGE);TX[name]=t},
-draw(u){gl.viewport(0,0,1080,1920);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);if(u.tx)gl.bindTexture(gl.TEXTURE_2D,TX[u.tx]);for(const k in U)if(k!='tx')gl.uniform1f(U[k],u[k]??({am:.05,gr:1,lz:-9,rv:9})[k]??0);gl.drawArrays(gl.TRIANGLES,0,3)}}})();
+draw(L){gl.viewport(0,0,1080,1920);gl.clearColor(0,0,0,0);gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(pr);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
+for(const u of L){gl.bindTexture(gl.TEXTURE_2D,u.tx?TX[u.tx]:null);for(const k in U)if(k!='tx')gl.uniform1f(U[k],u[k]??({am:.05,gr:1,lz:-9,rv:9})[k]??0);gl.drawArrays(gl.TRIANGLES,0,3)}
+gl.disable(gl.BLEND);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.clear(gl.COLOR_BUFFER_BIT);gl.useProgram(p2);gl.bindTexture(gl.TEXTURE_2D,ft);gl.uniform1f(un,1/L.length);gl.drawArrays(gl.TRIANGLES,0,3)}}})();
